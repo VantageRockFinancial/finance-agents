@@ -1,0 +1,4 @@
+account,department,metric,plan_return,actual_return,max_additional_spend
+6400,Marketing,pipeline $ per $1 spent,1.1,2.4,60000
+6410,Marketing,pipeline $ per $1 spent,1.5,0.6,0
+6420,Marketing,pipeline $ per $1 spent,0.8,0.9,10000

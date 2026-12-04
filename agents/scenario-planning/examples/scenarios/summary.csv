@@ -1,0 +1,5 @@
+Scenario,12m revenue,12m EBITDA,Lowest cash,Lowest cash month,Peak net leverage,Lowest headroom,Covenant breach,Cash floor breached
+Base,10274633.4446,1255511.3419,1936995.9986,2027-08,1.8x (2026-11),1.6x (2026-11),No,No
+Downside,9691144.0828,816318.8992,1223190.5085,2028-04,2.0x (2026-12),1.5x (2026-12),No,No
+Upside,10498211.0209,1423798.1836,1995223.1561,2027-03,1.8x (2026-11),1.6x (2026-11),No,No
+Launch delay,10034708.5306,1074919.8591,1637878.818,2028-04,1.9x (2026-11),1.6x (2026-11),No,No

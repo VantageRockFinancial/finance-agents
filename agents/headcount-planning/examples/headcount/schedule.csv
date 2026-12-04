@@ -1,0 +1,649 @@
+req_id,role,department,case,period,cost
+R-201,Account Executive,Sales,plan,2026-01,0.0
+R-201,Account Executive,Sales,plan,2026-02,0.0
+R-201,Account Executive,Sales,plan,2026-03,0.0
+R-201,Account Executive,Sales,plan,2026-04,0.0
+R-201,Account Executive,Sales,plan,2026-05,0.0
+R-201,Account Executive,Sales,plan,2026-06,0.0
+R-201,Account Executive,Sales,plan,2026-07,0.0
+R-201,Account Executive,Sales,plan,2026-08,0.0
+R-201,Account Executive,Sales,plan,2026-09,0.0
+R-201,Account Executive,Sales,plan,2026-10,0.0
+R-201,Account Executive,Sales,plan,2026-11,15850.0
+R-201,Account Executive,Sales,plan,2026-12,13350.0
+R-201,Account Executive,Sales,plan,2027-01,13350.0
+R-201,Account Executive,Sales,plan,2027-02,13350.0
+R-201,Account Executive,Sales,plan,2027-03,13350.0
+R-201,Account Executive,Sales,plan,2027-04,13350.0
+R-201,Account Executive,Sales,plan,2027-05,13350.0
+R-201,Account Executive,Sales,plan,2027-06,13350.0
+R-201,Account Executive,Sales,plan,2027-07,13350.0
+R-201,Account Executive,Sales,plan,2027-08,13350.0
+R-201,Account Executive,Sales,plan,2027-09,13350.0
+R-201,Account Executive,Sales,plan,2027-10,13350.0
+R-201,Account Executive,Sales,plan,2027-11,13350.0
+R-201,Account Executive,Sales,plan,2027-12,13350.0
+R-201,Account Executive,Sales,expected,2026-01,0.0
+R-201,Account Executive,Sales,expected,2026-02,0.0
+R-201,Account Executive,Sales,expected,2026-03,0.0
+R-201,Account Executive,Sales,expected,2026-04,0.0
+R-201,Account Executive,Sales,expected,2026-05,0.0
+R-201,Account Executive,Sales,expected,2026-06,0.0
+R-201,Account Executive,Sales,expected,2026-07,0.0
+R-201,Account Executive,Sales,expected,2026-08,0.0
+R-201,Account Executive,Sales,expected,2026-09,0.0
+R-201,Account Executive,Sales,expected,2026-10,0.0
+R-201,Account Executive,Sales,expected,2026-11,0.0
+R-201,Account Executive,Sales,expected,2026-12,9820.9677
+R-201,Account Executive,Sales,expected,2027-01,13350.0
+R-201,Account Executive,Sales,expected,2027-02,13350.0
+R-201,Account Executive,Sales,expected,2027-03,13350.0
+R-201,Account Executive,Sales,expected,2027-04,13350.0
+R-201,Account Executive,Sales,expected,2027-05,13350.0
+R-201,Account Executive,Sales,expected,2027-06,13350.0
+R-201,Account Executive,Sales,expected,2027-07,13350.0
+R-201,Account Executive,Sales,expected,2027-08,13350.0
+R-201,Account Executive,Sales,expected,2027-09,13350.0
+R-201,Account Executive,Sales,expected,2027-10,13350.0
+R-201,Account Executive,Sales,expected,2027-11,13350.0
+R-201,Account Executive,Sales,expected,2027-12,13350.0
+R-201,Account Executive,Sales,whatif,2026-01,0.0
+R-201,Account Executive,Sales,whatif,2026-02,0.0
+R-201,Account Executive,Sales,whatif,2026-03,0.0
+R-201,Account Executive,Sales,whatif,2026-04,0.0
+R-201,Account Executive,Sales,whatif,2026-05,0.0
+R-201,Account Executive,Sales,whatif,2026-06,0.0
+R-201,Account Executive,Sales,whatif,2026-07,0.0
+R-201,Account Executive,Sales,whatif,2026-08,0.0
+R-201,Account Executive,Sales,whatif,2026-09,0.0
+R-201,Account Executive,Sales,whatif,2026-10,0.0
+R-201,Account Executive,Sales,whatif,2026-11,8730.0
+R-201,Account Executive,Sales,whatif,2026-12,13350.0
+R-201,Account Executive,Sales,whatif,2027-01,13350.0
+R-201,Account Executive,Sales,whatif,2027-02,13350.0
+R-201,Account Executive,Sales,whatif,2027-03,13350.0
+R-201,Account Executive,Sales,whatif,2027-04,13350.0
+R-201,Account Executive,Sales,whatif,2027-05,13350.0
+R-201,Account Executive,Sales,whatif,2027-06,13350.0
+R-201,Account Executive,Sales,whatif,2027-07,13350.0
+R-201,Account Executive,Sales,whatif,2027-08,13350.0
+R-201,Account Executive,Sales,whatif,2027-09,13350.0
+R-201,Account Executive,Sales,whatif,2027-10,13350.0
+R-201,Account Executive,Sales,whatif,2027-11,13350.0
+R-201,Account Executive,Sales,whatif,2027-12,13350.0
+R-202,Account Executive,Sales,plan,2026-01,0.0
+R-202,Account Executive,Sales,plan,2026-02,0.0
+R-202,Account Executive,Sales,plan,2026-03,0.0
+R-202,Account Executive,Sales,plan,2026-04,0.0
+R-202,Account Executive,Sales,plan,2026-05,0.0
+R-202,Account Executive,Sales,plan,2026-06,0.0
+R-202,Account Executive,Sales,plan,2026-07,0.0
+R-202,Account Executive,Sales,plan,2026-08,0.0
+R-202,Account Executive,Sales,plan,2026-09,0.0
+R-202,Account Executive,Sales,plan,2026-10,0.0
+R-202,Account Executive,Sales,plan,2026-11,0.0
+R-202,Account Executive,Sales,plan,2026-12,15850.0
+R-202,Account Executive,Sales,plan,2027-01,13350.0
+R-202,Account Executive,Sales,plan,2027-02,13350.0
+R-202,Account Executive,Sales,plan,2027-03,13350.0
+R-202,Account Executive,Sales,plan,2027-04,13350.0
+R-202,Account Executive,Sales,plan,2027-05,13350.0
+R-202,Account Executive,Sales,plan,2027-06,13350.0
+R-202,Account Executive,Sales,plan,2027-07,13350.0
+R-202,Account Executive,Sales,plan,2027-08,13350.0
+R-202,Account Executive,Sales,plan,2027-09,13350.0
+R-202,Account Executive,Sales,plan,2027-10,13350.0
+R-202,Account Executive,Sales,plan,2027-11,13350.0
+R-202,Account Executive,Sales,plan,2027-12,13350.0
+R-202,Account Executive,Sales,expected,2026-01,0.0
+R-202,Account Executive,Sales,expected,2026-02,0.0
+R-202,Account Executive,Sales,expected,2026-03,0.0
+R-202,Account Executive,Sales,expected,2026-04,0.0
+R-202,Account Executive,Sales,expected,2026-05,0.0
+R-202,Account Executive,Sales,expected,2026-06,0.0
+R-202,Account Executive,Sales,expected,2026-07,0.0
+R-202,Account Executive,Sales,expected,2026-08,0.0
+R-202,Account Executive,Sales,expected,2026-09,0.0
+R-202,Account Executive,Sales,expected,2026-10,0.0
+R-202,Account Executive,Sales,expected,2026-11,0.0
+R-202,Account Executive,Sales,expected,2026-12,0.0
+R-202,Account Executive,Sales,expected,2027-01,11112.9032
+R-202,Account Executive,Sales,expected,2027-02,13350.0
+R-202,Account Executive,Sales,expected,2027-03,13350.0
+R-202,Account Executive,Sales,expected,2027-04,13350.0
+R-202,Account Executive,Sales,expected,2027-05,13350.0
+R-202,Account Executive,Sales,expected,2027-06,13350.0
+R-202,Account Executive,Sales,expected,2027-07,13350.0
+R-202,Account Executive,Sales,expected,2027-08,13350.0
+R-202,Account Executive,Sales,expected,2027-09,13350.0
+R-202,Account Executive,Sales,expected,2027-10,13350.0
+R-202,Account Executive,Sales,expected,2027-11,13350.0
+R-202,Account Executive,Sales,expected,2027-12,13350.0
+R-202,Account Executive,Sales,whatif,2026-01,0.0
+R-202,Account Executive,Sales,whatif,2026-02,0.0
+R-202,Account Executive,Sales,whatif,2026-03,0.0
+R-202,Account Executive,Sales,whatif,2026-04,0.0
+R-202,Account Executive,Sales,whatif,2026-05,0.0
+R-202,Account Executive,Sales,whatif,2026-06,0.0
+R-202,Account Executive,Sales,whatif,2026-07,0.0
+R-202,Account Executive,Sales,whatif,2026-08,0.0
+R-202,Account Executive,Sales,whatif,2026-09,0.0
+R-202,Account Executive,Sales,whatif,2026-10,0.0
+R-202,Account Executive,Sales,whatif,2026-11,0.0
+R-202,Account Executive,Sales,whatif,2026-12,9820.9677
+R-202,Account Executive,Sales,whatif,2027-01,13350.0
+R-202,Account Executive,Sales,whatif,2027-02,13350.0
+R-202,Account Executive,Sales,whatif,2027-03,13350.0
+R-202,Account Executive,Sales,whatif,2027-04,13350.0
+R-202,Account Executive,Sales,whatif,2027-05,13350.0
+R-202,Account Executive,Sales,whatif,2027-06,13350.0
+R-202,Account Executive,Sales,whatif,2027-07,13350.0
+R-202,Account Executive,Sales,whatif,2027-08,13350.0
+R-202,Account Executive,Sales,whatif,2027-09,13350.0
+R-202,Account Executive,Sales,whatif,2027-10,13350.0
+R-202,Account Executive,Sales,whatif,2027-11,13350.0
+R-202,Account Executive,Sales,whatif,2027-12,13350.0
+R-203,Sales Development Rep,Sales,plan,2026-01,0.0
+R-203,Sales Development Rep,Sales,plan,2026-02,0.0
+R-203,Sales Development Rep,Sales,plan,2026-03,0.0
+R-203,Sales Development Rep,Sales,plan,2026-04,0.0
+R-203,Sales Development Rep,Sales,plan,2026-05,0.0
+R-203,Sales Development Rep,Sales,plan,2026-06,0.0
+R-203,Sales Development Rep,Sales,plan,2026-07,0.0
+R-203,Sales Development Rep,Sales,plan,2026-08,0.0
+R-203,Sales Development Rep,Sales,plan,2026-09,0.0
+R-203,Sales Development Rep,Sales,plan,2026-10,0.0
+R-203,Sales Development Rep,Sales,plan,2026-11,0.0
+R-203,Sales Development Rep,Sales,plan,2026-12,0.0
+R-203,Sales Development Rep,Sales,plan,2027-01,9966.6667
+R-203,Sales Development Rep,Sales,plan,2027-02,8266.6667
+R-203,Sales Development Rep,Sales,plan,2027-03,8266.6667
+R-203,Sales Development Rep,Sales,plan,2027-04,8266.6667
+R-203,Sales Development Rep,Sales,plan,2027-05,8266.6667
+R-203,Sales Development Rep,Sales,plan,2027-06,8266.6667
+R-203,Sales Development Rep,Sales,plan,2027-07,8266.6667
+R-203,Sales Development Rep,Sales,plan,2027-08,8266.6667
+R-203,Sales Development Rep,Sales,plan,2027-09,8266.6667
+R-203,Sales Development Rep,Sales,plan,2027-10,8266.6667
+R-203,Sales Development Rep,Sales,plan,2027-11,8266.6667
+R-203,Sales Development Rep,Sales,plan,2027-12,8266.6667
+R-203,Sales Development Rep,Sales,expected,2026-01,0.0
+R-203,Sales Development Rep,Sales,expected,2026-02,0.0
+R-203,Sales Development Rep,Sales,expected,2026-03,0.0
+R-203,Sales Development Rep,Sales,expected,2026-04,0.0
+R-203,Sales Development Rep,Sales,expected,2026-05,0.0
+R-203,Sales Development Rep,Sales,expected,2026-06,0.0
+R-203,Sales Development Rep,Sales,expected,2026-07,0.0
+R-203,Sales Development Rep,Sales,expected,2026-08,0.0
+R-203,Sales Development Rep,Sales,expected,2026-09,0.0
+R-203,Sales Development Rep,Sales,expected,2026-10,0.0
+R-203,Sales Development Rep,Sales,expected,2026-11,0.0
+R-203,Sales Development Rep,Sales,expected,2026-12,0.0
+R-203,Sales Development Rep,Sales,expected,2027-01,9966.6667
+R-203,Sales Development Rep,Sales,expected,2027-02,8266.6667
+R-203,Sales Development Rep,Sales,expected,2027-03,8266.6667
+R-203,Sales Development Rep,Sales,expected,2027-04,8266.6667
+R-203,Sales Development Rep,Sales,expected,2027-05,8266.6667
+R-203,Sales Development Rep,Sales,expected,2027-06,8266.6667
+R-203,Sales Development Rep,Sales,expected,2027-07,8266.6667
+R-203,Sales Development Rep,Sales,expected,2027-08,8266.6667
+R-203,Sales Development Rep,Sales,expected,2027-09,8266.6667
+R-203,Sales Development Rep,Sales,expected,2027-10,8266.6667
+R-203,Sales Development Rep,Sales,expected,2027-11,8266.6667
+R-203,Sales Development Rep,Sales,expected,2027-12,8266.6667
+R-203,Sales Development Rep,Sales,whatif,2026-01,0.0
+R-203,Sales Development Rep,Sales,whatif,2026-02,0.0
+R-203,Sales Development Rep,Sales,whatif,2026-03,0.0
+R-203,Sales Development Rep,Sales,whatif,2026-04,0.0
+R-203,Sales Development Rep,Sales,whatif,2026-05,0.0
+R-203,Sales Development Rep,Sales,whatif,2026-06,0.0
+R-203,Sales Development Rep,Sales,whatif,2026-07,0.0
+R-203,Sales Development Rep,Sales,whatif,2026-08,0.0
+R-203,Sales Development Rep,Sales,whatif,2026-09,0.0
+R-203,Sales Development Rep,Sales,whatif,2026-10,0.0
+R-203,Sales Development Rep,Sales,whatif,2026-11,0.0
+R-203,Sales Development Rep,Sales,whatif,2026-12,9166.6667
+R-203,Sales Development Rep,Sales,whatif,2027-01,8266.6667
+R-203,Sales Development Rep,Sales,whatif,2027-02,8266.6667
+R-203,Sales Development Rep,Sales,whatif,2027-03,8266.6667
+R-203,Sales Development Rep,Sales,whatif,2027-04,8266.6667
+R-203,Sales Development Rep,Sales,whatif,2027-05,8266.6667
+R-203,Sales Development Rep,Sales,whatif,2027-06,8266.6667
+R-203,Sales Development Rep,Sales,whatif,2027-07,8266.6667
+R-203,Sales Development Rep,Sales,whatif,2027-08,8266.6667
+R-203,Sales Development Rep,Sales,whatif,2027-09,8266.6667
+R-203,Sales Development Rep,Sales,whatif,2027-10,8266.6667
+R-203,Sales Development Rep,Sales,whatif,2027-11,8266.6667
+R-203,Sales Development Rep,Sales,whatif,2027-12,8266.6667
+R-204,Senior Engineer,Engineering,plan,2026-01,0.0
+R-204,Senior Engineer,Engineering,plan,2026-02,0.0
+R-204,Senior Engineer,Engineering,plan,2026-03,0.0
+R-204,Senior Engineer,Engineering,plan,2026-04,0.0
+R-204,Senior Engineer,Engineering,plan,2026-05,0.0
+R-204,Senior Engineer,Engineering,plan,2026-06,0.0
+R-204,Senior Engineer,Engineering,plan,2026-07,0.0
+R-204,Senior Engineer,Engineering,plan,2026-08,0.0
+R-204,Senior Engineer,Engineering,plan,2026-09,0.0
+R-204,Senior Engineer,Engineering,plan,2026-10,0.0
+R-204,Senior Engineer,Engineering,plan,2026-11,13708.8889
+R-204,Senior Engineer,Engineering,plan,2026-12,19141.6667
+R-204,Senior Engineer,Engineering,plan,2027-01,19141.6667
+R-204,Senior Engineer,Engineering,plan,2027-02,19141.6667
+R-204,Senior Engineer,Engineering,plan,2027-03,19141.6667
+R-204,Senior Engineer,Engineering,plan,2027-04,19141.6667
+R-204,Senior Engineer,Engineering,plan,2027-05,19141.6667
+R-204,Senior Engineer,Engineering,plan,2027-06,19141.6667
+R-204,Senior Engineer,Engineering,plan,2027-07,19141.6667
+R-204,Senior Engineer,Engineering,plan,2027-08,19141.6667
+R-204,Senior Engineer,Engineering,plan,2027-09,19141.6667
+R-204,Senior Engineer,Engineering,plan,2027-10,19141.6667
+R-204,Senior Engineer,Engineering,plan,2027-11,19141.6667
+R-204,Senior Engineer,Engineering,plan,2027-12,19141.6667
+R-204,Senior Engineer,Engineering,expected,2026-01,0.0
+R-204,Senior Engineer,Engineering,expected,2026-02,0.0
+R-204,Senior Engineer,Engineering,expected,2026-03,0.0
+R-204,Senior Engineer,Engineering,expected,2026-04,0.0
+R-204,Senior Engineer,Engineering,expected,2026-05,0.0
+R-204,Senior Engineer,Engineering,expected,2026-06,0.0
+R-204,Senior Engineer,Engineering,expected,2026-07,0.0
+R-204,Senior Engineer,Engineering,expected,2026-08,0.0
+R-204,Senior Engineer,Engineering,expected,2026-09,0.0
+R-204,Senior Engineer,Engineering,expected,2026-10,0.0
+R-204,Senior Engineer,Engineering,expected,2026-11,0.0
+R-204,Senior Engineer,Engineering,expected,2026-12,22641.6667
+R-204,Senior Engineer,Engineering,expected,2027-01,19141.6667
+R-204,Senior Engineer,Engineering,expected,2027-02,19141.6667
+R-204,Senior Engineer,Engineering,expected,2027-03,19141.6667
+R-204,Senior Engineer,Engineering,expected,2027-04,19141.6667
+R-204,Senior Engineer,Engineering,expected,2027-05,19141.6667
+R-204,Senior Engineer,Engineering,expected,2027-06,19141.6667
+R-204,Senior Engineer,Engineering,expected,2027-07,19141.6667
+R-204,Senior Engineer,Engineering,expected,2027-08,19141.6667
+R-204,Senior Engineer,Engineering,expected,2027-09,19141.6667
+R-204,Senior Engineer,Engineering,expected,2027-10,19141.6667
+R-204,Senior Engineer,Engineering,expected,2027-11,19141.6667
+R-204,Senior Engineer,Engineering,expected,2027-12,19141.6667
+R-204,Senior Engineer,Engineering,whatif,2026-01,0.0
+R-204,Senior Engineer,Engineering,whatif,2026-02,0.0
+R-204,Senior Engineer,Engineering,whatif,2026-03,0.0
+R-204,Senior Engineer,Engineering,whatif,2026-04,0.0
+R-204,Senior Engineer,Engineering,whatif,2026-05,0.0
+R-204,Senior Engineer,Engineering,whatif,2026-06,0.0
+R-204,Senior Engineer,Engineering,whatif,2026-07,0.0
+R-204,Senior Engineer,Engineering,whatif,2026-08,0.0
+R-204,Senior Engineer,Engineering,whatif,2026-09,0.0
+R-204,Senior Engineer,Engineering,whatif,2026-10,0.0
+R-204,Senior Engineer,Engineering,whatif,2026-11,0.0
+R-204,Senior Engineer,Engineering,whatif,2026-12,22641.6667
+R-204,Senior Engineer,Engineering,whatif,2027-01,19141.6667
+R-204,Senior Engineer,Engineering,whatif,2027-02,19141.6667
+R-204,Senior Engineer,Engineering,whatif,2027-03,19141.6667
+R-204,Senior Engineer,Engineering,whatif,2027-04,19141.6667
+R-204,Senior Engineer,Engineering,whatif,2027-05,19141.6667
+R-204,Senior Engineer,Engineering,whatif,2027-06,19141.6667
+R-204,Senior Engineer,Engineering,whatif,2027-07,19141.6667
+R-204,Senior Engineer,Engineering,whatif,2027-08,19141.6667
+R-204,Senior Engineer,Engineering,whatif,2027-09,19141.6667
+R-204,Senior Engineer,Engineering,whatif,2027-10,19141.6667
+R-204,Senior Engineer,Engineering,whatif,2027-11,19141.6667
+R-204,Senior Engineer,Engineering,whatif,2027-12,19141.6667
+R-205,Engineer,Engineering,plan,2026-01,0.0
+R-205,Engineer,Engineering,plan,2026-02,0.0
+R-205,Engineer,Engineering,plan,2026-03,0.0
+R-205,Engineer,Engineering,plan,2026-04,0.0
+R-205,Engineer,Engineering,plan,2026-05,0.0
+R-205,Engineer,Engineering,plan,2026-06,0.0
+R-205,Engineer,Engineering,plan,2026-07,0.0
+R-205,Engineer,Engineering,plan,2026-08,0.0
+R-205,Engineer,Engineering,plan,2026-09,0.0
+R-205,Engineer,Engineering,plan,2026-10,0.0
+R-205,Engineer,Engineering,plan,2026-11,0.0
+R-205,Engineer,Engineering,plan,2026-12,0.0
+R-205,Engineer,Engineering,plan,2027-01,18493.5484
+R-205,Engineer,Engineering,plan,2027-02,16600.0
+R-205,Engineer,Engineering,plan,2027-03,16600.0
+R-205,Engineer,Engineering,plan,2027-04,16600.0
+R-205,Engineer,Engineering,plan,2027-05,16600.0
+R-205,Engineer,Engineering,plan,2027-06,16600.0
+R-205,Engineer,Engineering,plan,2027-07,16600.0
+R-205,Engineer,Engineering,plan,2027-08,16600.0
+R-205,Engineer,Engineering,plan,2027-09,16600.0
+R-205,Engineer,Engineering,plan,2027-10,16600.0
+R-205,Engineer,Engineering,plan,2027-11,16600.0
+R-205,Engineer,Engineering,plan,2027-12,16600.0
+R-205,Engineer,Engineering,expected,2026-01,0.0
+R-205,Engineer,Engineering,expected,2026-02,0.0
+R-205,Engineer,Engineering,expected,2026-03,0.0
+R-205,Engineer,Engineering,expected,2026-04,0.0
+R-205,Engineer,Engineering,expected,2026-05,0.0
+R-205,Engineer,Engineering,expected,2026-06,0.0
+R-205,Engineer,Engineering,expected,2026-07,0.0
+R-205,Engineer,Engineering,expected,2026-08,0.0
+R-205,Engineer,Engineering,expected,2026-09,0.0
+R-205,Engineer,Engineering,expected,2026-10,0.0
+R-205,Engineer,Engineering,expected,2026-11,0.0
+R-205,Engineer,Engineering,expected,2026-12,0.0
+R-205,Engineer,Engineering,expected,2027-01,0.0
+R-205,Engineer,Engineering,expected,2027-02,11800.0
+R-205,Engineer,Engineering,expected,2027-03,16600.0
+R-205,Engineer,Engineering,expected,2027-04,16600.0
+R-205,Engineer,Engineering,expected,2027-05,16600.0
+R-205,Engineer,Engineering,expected,2027-06,16600.0
+R-205,Engineer,Engineering,expected,2027-07,16600.0
+R-205,Engineer,Engineering,expected,2027-08,16600.0
+R-205,Engineer,Engineering,expected,2027-09,16600.0
+R-205,Engineer,Engineering,expected,2027-10,16600.0
+R-205,Engineer,Engineering,expected,2027-11,16600.0
+R-205,Engineer,Engineering,expected,2027-12,16600.0
+R-205,Engineer,Engineering,whatif,2026-01,0.0
+R-205,Engineer,Engineering,whatif,2026-02,0.0
+R-205,Engineer,Engineering,whatif,2026-03,0.0
+R-205,Engineer,Engineering,whatif,2026-04,0.0
+R-205,Engineer,Engineering,whatif,2026-05,0.0
+R-205,Engineer,Engineering,whatif,2026-06,0.0
+R-205,Engineer,Engineering,whatif,2026-07,0.0
+R-205,Engineer,Engineering,whatif,2026-08,0.0
+R-205,Engineer,Engineering,whatif,2026-09,0.0
+R-205,Engineer,Engineering,whatif,2026-10,0.0
+R-205,Engineer,Engineering,whatif,2026-11,0.0
+R-205,Engineer,Engineering,whatif,2026-12,0.0
+R-205,Engineer,Engineering,whatif,2027-01,0.0
+R-205,Engineer,Engineering,whatif,2027-02,11800.0
+R-205,Engineer,Engineering,whatif,2027-03,16600.0
+R-205,Engineer,Engineering,whatif,2027-04,16600.0
+R-205,Engineer,Engineering,whatif,2027-05,16600.0
+R-205,Engineer,Engineering,whatif,2027-06,16600.0
+R-205,Engineer,Engineering,whatif,2027-07,16600.0
+R-205,Engineer,Engineering,whatif,2027-08,16600.0
+R-205,Engineer,Engineering,whatif,2027-09,16600.0
+R-205,Engineer,Engineering,whatif,2027-10,16600.0
+R-205,Engineer,Engineering,whatif,2027-11,16600.0
+R-205,Engineer,Engineering,whatif,2027-12,16600.0
+R-206,Product Designer,Engineering,plan,2026-01,0.0
+R-206,Product Designer,Engineering,plan,2026-02,0.0
+R-206,Product Designer,Engineering,plan,2026-03,0.0
+R-206,Product Designer,Engineering,plan,2026-04,0.0
+R-206,Product Designer,Engineering,plan,2026-05,0.0
+R-206,Product Designer,Engineering,plan,2026-06,0.0
+R-206,Product Designer,Engineering,plan,2026-07,0.0
+R-206,Product Designer,Engineering,plan,2026-08,0.0
+R-206,Product Designer,Engineering,plan,2026-09,0.0
+R-206,Product Designer,Engineering,plan,2026-10,0.0
+R-206,Product Designer,Engineering,plan,2026-11,0.0
+R-206,Product Designer,Engineering,plan,2026-12,0.0
+R-206,Product Designer,Engineering,plan,2027-01,0.0
+R-206,Product Designer,Engineering,plan,2027-02,18575.0
+R-206,Product Designer,Engineering,plan,2027-03,15075.0
+R-206,Product Designer,Engineering,plan,2027-04,15075.0
+R-206,Product Designer,Engineering,plan,2027-05,15075.0
+R-206,Product Designer,Engineering,plan,2027-06,15075.0
+R-206,Product Designer,Engineering,plan,2027-07,15075.0
+R-206,Product Designer,Engineering,plan,2027-08,15075.0
+R-206,Product Designer,Engineering,plan,2027-09,15075.0
+R-206,Product Designer,Engineering,plan,2027-10,15075.0
+R-206,Product Designer,Engineering,plan,2027-11,15075.0
+R-206,Product Designer,Engineering,plan,2027-12,15075.0
+R-206,Product Designer,Engineering,expected,2026-01,0.0
+R-206,Product Designer,Engineering,expected,2026-02,0.0
+R-206,Product Designer,Engineering,expected,2026-03,0.0
+R-206,Product Designer,Engineering,expected,2026-04,0.0
+R-206,Product Designer,Engineering,expected,2026-05,0.0
+R-206,Product Designer,Engineering,expected,2026-06,0.0
+R-206,Product Designer,Engineering,expected,2026-07,0.0
+R-206,Product Designer,Engineering,expected,2026-08,0.0
+R-206,Product Designer,Engineering,expected,2026-09,0.0
+R-206,Product Designer,Engineering,expected,2026-10,0.0
+R-206,Product Designer,Engineering,expected,2026-11,0.0
+R-206,Product Designer,Engineering,expected,2026-12,0.0
+R-206,Product Designer,Engineering,expected,2027-01,0.0
+R-206,Product Designer,Engineering,expected,2027-02,18575.0
+R-206,Product Designer,Engineering,expected,2027-03,15075.0
+R-206,Product Designer,Engineering,expected,2027-04,15075.0
+R-206,Product Designer,Engineering,expected,2027-05,15075.0
+R-206,Product Designer,Engineering,expected,2027-06,15075.0
+R-206,Product Designer,Engineering,expected,2027-07,15075.0
+R-206,Product Designer,Engineering,expected,2027-08,15075.0
+R-206,Product Designer,Engineering,expected,2027-09,15075.0
+R-206,Product Designer,Engineering,expected,2027-10,15075.0
+R-206,Product Designer,Engineering,expected,2027-11,15075.0
+R-206,Product Designer,Engineering,expected,2027-12,15075.0
+R-206,Product Designer,Engineering,whatif,2026-01,0.0
+R-206,Product Designer,Engineering,whatif,2026-02,0.0
+R-206,Product Designer,Engineering,whatif,2026-03,0.0
+R-206,Product Designer,Engineering,whatif,2026-04,0.0
+R-206,Product Designer,Engineering,whatif,2026-05,0.0
+R-206,Product Designer,Engineering,whatif,2026-06,0.0
+R-206,Product Designer,Engineering,whatif,2026-07,0.0
+R-206,Product Designer,Engineering,whatif,2026-08,0.0
+R-206,Product Designer,Engineering,whatif,2026-09,0.0
+R-206,Product Designer,Engineering,whatif,2026-10,0.0
+R-206,Product Designer,Engineering,whatif,2026-11,0.0
+R-206,Product Designer,Engineering,whatif,2026-12,0.0
+R-206,Product Designer,Engineering,whatif,2027-01,0.0
+R-206,Product Designer,Engineering,whatif,2027-02,18575.0
+R-206,Product Designer,Engineering,whatif,2027-03,15075.0
+R-206,Product Designer,Engineering,whatif,2027-04,15075.0
+R-206,Product Designer,Engineering,whatif,2027-05,15075.0
+R-206,Product Designer,Engineering,whatif,2027-06,15075.0
+R-206,Product Designer,Engineering,whatif,2027-07,15075.0
+R-206,Product Designer,Engineering,whatif,2027-08,15075.0
+R-206,Product Designer,Engineering,whatif,2027-09,15075.0
+R-206,Product Designer,Engineering,whatif,2027-10,15075.0
+R-206,Product Designer,Engineering,whatif,2027-11,15075.0
+R-206,Product Designer,Engineering,whatif,2027-12,15075.0
+R-207,Demand Gen Manager,Marketing,plan,2026-01,0.0
+R-207,Demand Gen Manager,Marketing,plan,2026-02,0.0
+R-207,Demand Gen Manager,Marketing,plan,2026-03,0.0
+R-207,Demand Gen Manager,Marketing,plan,2026-04,0.0
+R-207,Demand Gen Manager,Marketing,plan,2026-05,0.0
+R-207,Demand Gen Manager,Marketing,plan,2026-06,0.0
+R-207,Demand Gen Manager,Marketing,plan,2026-07,0.0
+R-207,Demand Gen Manager,Marketing,plan,2026-08,0.0
+R-207,Demand Gen Manager,Marketing,plan,2026-09,0.0
+R-207,Demand Gen Manager,Marketing,plan,2026-10,0.0
+R-207,Demand Gen Manager,Marketing,plan,2026-11,0.0
+R-207,Demand Gen Manager,Marketing,plan,2026-12,0.0
+R-207,Demand Gen Manager,Marketing,plan,2027-01,15017.2043
+R-207,Demand Gen Manager,Marketing,plan,2027-02,13858.3333
+R-207,Demand Gen Manager,Marketing,plan,2027-03,13858.3333
+R-207,Demand Gen Manager,Marketing,plan,2027-04,13858.3333
+R-207,Demand Gen Manager,Marketing,plan,2027-05,13858.3333
+R-207,Demand Gen Manager,Marketing,plan,2027-06,13858.3333
+R-207,Demand Gen Manager,Marketing,plan,2027-07,13858.3333
+R-207,Demand Gen Manager,Marketing,plan,2027-08,13858.3333
+R-207,Demand Gen Manager,Marketing,plan,2027-09,13858.3333
+R-207,Demand Gen Manager,Marketing,plan,2027-10,13858.3333
+R-207,Demand Gen Manager,Marketing,plan,2027-11,13858.3333
+R-207,Demand Gen Manager,Marketing,plan,2027-12,13858.3333
+R-207,Demand Gen Manager,Marketing,expected,2026-01,0.0
+R-207,Demand Gen Manager,Marketing,expected,2026-02,0.0
+R-207,Demand Gen Manager,Marketing,expected,2026-03,0.0
+R-207,Demand Gen Manager,Marketing,expected,2026-04,0.0
+R-207,Demand Gen Manager,Marketing,expected,2026-05,0.0
+R-207,Demand Gen Manager,Marketing,expected,2026-06,0.0
+R-207,Demand Gen Manager,Marketing,expected,2026-07,0.0
+R-207,Demand Gen Manager,Marketing,expected,2026-08,0.0
+R-207,Demand Gen Manager,Marketing,expected,2026-09,0.0
+R-207,Demand Gen Manager,Marketing,expected,2026-10,0.0
+R-207,Demand Gen Manager,Marketing,expected,2026-11,0.0
+R-207,Demand Gen Manager,Marketing,expected,2026-12,0.0
+R-207,Demand Gen Manager,Marketing,expected,2027-01,15017.2043
+R-207,Demand Gen Manager,Marketing,expected,2027-02,13858.3333
+R-207,Demand Gen Manager,Marketing,expected,2027-03,13858.3333
+R-207,Demand Gen Manager,Marketing,expected,2027-04,13858.3333
+R-207,Demand Gen Manager,Marketing,expected,2027-05,13858.3333
+R-207,Demand Gen Manager,Marketing,expected,2027-06,13858.3333
+R-207,Demand Gen Manager,Marketing,expected,2027-07,13858.3333
+R-207,Demand Gen Manager,Marketing,expected,2027-08,13858.3333
+R-207,Demand Gen Manager,Marketing,expected,2027-09,13858.3333
+R-207,Demand Gen Manager,Marketing,expected,2027-10,13858.3333
+R-207,Demand Gen Manager,Marketing,expected,2027-11,13858.3333
+R-207,Demand Gen Manager,Marketing,expected,2027-12,13858.3333
+R-207,Demand Gen Manager,Marketing,whatif,2026-01,0.0
+R-207,Demand Gen Manager,Marketing,whatif,2026-02,0.0
+R-207,Demand Gen Manager,Marketing,whatif,2026-03,0.0
+R-207,Demand Gen Manager,Marketing,whatif,2026-04,0.0
+R-207,Demand Gen Manager,Marketing,whatif,2026-05,0.0
+R-207,Demand Gen Manager,Marketing,whatif,2026-06,0.0
+R-207,Demand Gen Manager,Marketing,whatif,2026-07,0.0
+R-207,Demand Gen Manager,Marketing,whatif,2026-08,0.0
+R-207,Demand Gen Manager,Marketing,whatif,2026-09,0.0
+R-207,Demand Gen Manager,Marketing,whatif,2026-10,0.0
+R-207,Demand Gen Manager,Marketing,whatif,2026-11,0.0
+R-207,Demand Gen Manager,Marketing,whatif,2026-12,0.0
+R-207,Demand Gen Manager,Marketing,whatif,2027-01,15017.2043
+R-207,Demand Gen Manager,Marketing,whatif,2027-02,13858.3333
+R-207,Demand Gen Manager,Marketing,whatif,2027-03,13858.3333
+R-207,Demand Gen Manager,Marketing,whatif,2027-04,13858.3333
+R-207,Demand Gen Manager,Marketing,whatif,2027-05,13858.3333
+R-207,Demand Gen Manager,Marketing,whatif,2027-06,13858.3333
+R-207,Demand Gen Manager,Marketing,whatif,2027-07,13858.3333
+R-207,Demand Gen Manager,Marketing,whatif,2027-08,13858.3333
+R-207,Demand Gen Manager,Marketing,whatif,2027-09,13858.3333
+R-207,Demand Gen Manager,Marketing,whatif,2027-10,13858.3333
+R-207,Demand Gen Manager,Marketing,whatif,2027-11,13858.3333
+R-207,Demand Gen Manager,Marketing,whatif,2027-12,13858.3333
+R-208,Senior Accountant,G&A,plan,2026-01,0.0
+R-208,Senior Accountant,G&A,plan,2026-02,0.0
+R-208,Senior Accountant,G&A,plan,2026-03,0.0
+R-208,Senior Accountant,G&A,plan,2026-04,0.0
+R-208,Senior Accountant,G&A,plan,2026-05,0.0
+R-208,Senior Accountant,G&A,plan,2026-06,0.0
+R-208,Senior Accountant,G&A,plan,2026-07,0.0
+R-208,Senior Accountant,G&A,plan,2026-08,0.0
+R-208,Senior Accountant,G&A,plan,2026-09,0.0
+R-208,Senior Accountant,G&A,plan,2026-10,0.0
+R-208,Senior Accountant,G&A,plan,2026-11,0.0
+R-208,Senior Accountant,G&A,plan,2026-12,14325.0
+R-208,Senior Accountant,G&A,plan,2027-01,11825.0
+R-208,Senior Accountant,G&A,plan,2027-02,11825.0
+R-208,Senior Accountant,G&A,plan,2027-03,11825.0
+R-208,Senior Accountant,G&A,plan,2027-04,11825.0
+R-208,Senior Accountant,G&A,plan,2027-05,11825.0
+R-208,Senior Accountant,G&A,plan,2027-06,11825.0
+R-208,Senior Accountant,G&A,plan,2027-07,11825.0
+R-208,Senior Accountant,G&A,plan,2027-08,11825.0
+R-208,Senior Accountant,G&A,plan,2027-09,11825.0
+R-208,Senior Accountant,G&A,plan,2027-10,11825.0
+R-208,Senior Accountant,G&A,plan,2027-11,11825.0
+R-208,Senior Accountant,G&A,plan,2027-12,11825.0
+R-208,Senior Accountant,G&A,expected,2026-01,0.0
+R-208,Senior Accountant,G&A,expected,2026-02,0.0
+R-208,Senior Accountant,G&A,expected,2026-03,0.0
+R-208,Senior Accountant,G&A,expected,2026-04,0.0
+R-208,Senior Accountant,G&A,expected,2026-05,0.0
+R-208,Senior Accountant,G&A,expected,2026-06,0.0
+R-208,Senior Accountant,G&A,expected,2026-07,0.0
+R-208,Senior Accountant,G&A,expected,2026-08,0.0
+R-208,Senior Accountant,G&A,expected,2026-09,0.0
+R-208,Senior Accountant,G&A,expected,2026-10,0.0
+R-208,Senior Accountant,G&A,expected,2026-11,0.0
+R-208,Senior Accountant,G&A,expected,2026-12,14325.0
+R-208,Senior Accountant,G&A,expected,2027-01,11825.0
+R-208,Senior Accountant,G&A,expected,2027-02,11825.0
+R-208,Senior Accountant,G&A,expected,2027-03,11825.0
+R-208,Senior Accountant,G&A,expected,2027-04,11825.0
+R-208,Senior Accountant,G&A,expected,2027-05,11825.0
+R-208,Senior Accountant,G&A,expected,2027-06,11825.0
+R-208,Senior Accountant,G&A,expected,2027-07,11825.0
+R-208,Senior Accountant,G&A,expected,2027-08,11825.0
+R-208,Senior Accountant,G&A,expected,2027-09,11825.0
+R-208,Senior Accountant,G&A,expected,2027-10,11825.0
+R-208,Senior Accountant,G&A,expected,2027-11,11825.0
+R-208,Senior Accountant,G&A,expected,2027-12,11825.0
+R-208,Senior Accountant,G&A,whatif,2026-01,0.0
+R-208,Senior Accountant,G&A,whatif,2026-02,0.0
+R-208,Senior Accountant,G&A,whatif,2026-03,0.0
+R-208,Senior Accountant,G&A,whatif,2026-04,0.0
+R-208,Senior Accountant,G&A,whatif,2026-05,0.0
+R-208,Senior Accountant,G&A,whatif,2026-06,0.0
+R-208,Senior Accountant,G&A,whatif,2026-07,0.0
+R-208,Senior Accountant,G&A,whatif,2026-08,0.0
+R-208,Senior Accountant,G&A,whatif,2026-09,0.0
+R-208,Senior Accountant,G&A,whatif,2026-10,0.0
+R-208,Senior Accountant,G&A,whatif,2026-11,0.0
+R-208,Senior Accountant,G&A,whatif,2026-12,14325.0
+R-208,Senior Accountant,G&A,whatif,2027-01,11825.0
+R-208,Senior Accountant,G&A,whatif,2027-02,11825.0
+R-208,Senior Accountant,G&A,whatif,2027-03,11825.0
+R-208,Senior Accountant,G&A,whatif,2027-04,11825.0
+R-208,Senior Accountant,G&A,whatif,2027-05,11825.0
+R-208,Senior Accountant,G&A,whatif,2027-06,11825.0
+R-208,Senior Accountant,G&A,whatif,2027-07,11825.0
+R-208,Senior Accountant,G&A,whatif,2027-08,11825.0
+R-208,Senior Accountant,G&A,whatif,2027-09,11825.0
+R-208,Senior Accountant,G&A,whatif,2027-10,11825.0
+R-208,Senior Accountant,G&A,whatif,2027-11,11825.0
+R-208,Senior Accountant,G&A,whatif,2027-12,11825.0
+R-209,Customer Success Manager,Sales,plan,2026-01,0.0
+R-209,Customer Success Manager,Sales,plan,2026-02,0.0
+R-209,Customer Success Manager,Sales,plan,2026-03,0.0
+R-209,Customer Success Manager,Sales,plan,2026-04,0.0
+R-209,Customer Success Manager,Sales,plan,2026-05,0.0
+R-209,Customer Success Manager,Sales,plan,2026-06,0.0
+R-209,Customer Success Manager,Sales,plan,2026-07,0.0
+R-209,Customer Success Manager,Sales,plan,2026-08,0.0
+R-209,Customer Success Manager,Sales,plan,2026-09,0.0
+R-209,Customer Success Manager,Sales,plan,2026-10,0.0
+R-209,Customer Success Manager,Sales,plan,2026-11,0.0
+R-209,Customer Success Manager,Sales,plan,2026-12,0.0
+R-209,Customer Success Manager,Sales,plan,2027-01,0.0
+R-209,Customer Success Manager,Sales,plan,2027-02,0.0
+R-209,Customer Success Manager,Sales,plan,2027-03,13308.3333
+R-209,Customer Success Manager,Sales,plan,2027-04,10808.3333
+R-209,Customer Success Manager,Sales,plan,2027-05,10808.3333
+R-209,Customer Success Manager,Sales,plan,2027-06,10808.3333
+R-209,Customer Success Manager,Sales,plan,2027-07,10808.3333
+R-209,Customer Success Manager,Sales,plan,2027-08,10808.3333
+R-209,Customer Success Manager,Sales,plan,2027-09,10808.3333
+R-209,Customer Success Manager,Sales,plan,2027-10,10808.3333
+R-209,Customer Success Manager,Sales,plan,2027-11,10808.3333
+R-209,Customer Success Manager,Sales,plan,2027-12,10808.3333
+R-209,Customer Success Manager,Sales,expected,2026-01,0.0
+R-209,Customer Success Manager,Sales,expected,2026-02,0.0
+R-209,Customer Success Manager,Sales,expected,2026-03,0.0
+R-209,Customer Success Manager,Sales,expected,2026-04,0.0
+R-209,Customer Success Manager,Sales,expected,2026-05,0.0
+R-209,Customer Success Manager,Sales,expected,2026-06,0.0
+R-209,Customer Success Manager,Sales,expected,2026-07,0.0
+R-209,Customer Success Manager,Sales,expected,2026-08,0.0
+R-209,Customer Success Manager,Sales,expected,2026-09,0.0
+R-209,Customer Success Manager,Sales,expected,2026-10,0.0
+R-209,Customer Success Manager,Sales,expected,2026-11,0.0
+R-209,Customer Success Manager,Sales,expected,2026-12,0.0
+R-209,Customer Success Manager,Sales,expected,2027-01,0.0
+R-209,Customer Success Manager,Sales,expected,2027-02,0.0
+R-209,Customer Success Manager,Sales,expected,2027-03,13308.3333
+R-209,Customer Success Manager,Sales,expected,2027-04,10808.3333
+R-209,Customer Success Manager,Sales,expected,2027-05,10808.3333
+R-209,Customer Success Manager,Sales,expected,2027-06,10808.3333
+R-209,Customer Success Manager,Sales,expected,2027-07,10808.3333
+R-209,Customer Success Manager,Sales,expected,2027-08,10808.3333
+R-209,Customer Success Manager,Sales,expected,2027-09,10808.3333
+R-209,Customer Success Manager,Sales,expected,2027-10,10808.3333
+R-209,Customer Success Manager,Sales,expected,2027-11,10808.3333
+R-209,Customer Success Manager,Sales,expected,2027-12,10808.3333
+R-209,Customer Success Manager,Sales,whatif,2026-01,0.0
+R-209,Customer Success Manager,Sales,whatif,2026-02,0.0
+R-209,Customer Success Manager,Sales,whatif,2026-03,0.0
+R-209,Customer Success Manager,Sales,whatif,2026-04,0.0
+R-209,Customer Success Manager,Sales,whatif,2026-05,0.0
+R-209,Customer Success Manager,Sales,whatif,2026-06,0.0
+R-209,Customer Success Manager,Sales,whatif,2026-07,0.0
+R-209,Customer Success Manager,Sales,whatif,2026-08,0.0
+R-209,Customer Success Manager,Sales,whatif,2026-09,0.0
+R-209,Customer Success Manager,Sales,whatif,2026-10,0.0
+R-209,Customer Success Manager,Sales,whatif,2026-11,0.0
+R-209,Customer Success Manager,Sales,whatif,2026-12,0.0
+R-209,Customer Success Manager,Sales,whatif,2027-01,0.0
+R-209,Customer Success Manager,Sales,whatif,2027-02,13308.3333
+R-209,Customer Success Manager,Sales,whatif,2027-03,10808.3333
+R-209,Customer Success Manager,Sales,whatif,2027-04,10808.3333
+R-209,Customer Success Manager,Sales,whatif,2027-05,10808.3333
+R-209,Customer Success Manager,Sales,whatif,2027-06,10808.3333
+R-209,Customer Success Manager,Sales,whatif,2027-07,10808.3333
+R-209,Customer Success Manager,Sales,whatif,2027-08,10808.3333
+R-209,Customer Success Manager,Sales,whatif,2027-09,10808.3333
+R-209,Customer Success Manager,Sales,whatif,2027-10,10808.3333
+R-209,Customer Success Manager,Sales,whatif,2027-11,10808.3333
+R-209,Customer Success Manager,Sales,whatif,2027-12,10808.3333

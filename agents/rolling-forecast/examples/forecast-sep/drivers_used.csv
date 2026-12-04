@@ -1,0 +1,16 @@
+driver,value,source,unit,meaning
+horizon_months,18,input,months,How many months to forecast after the last actual month
+recurring_revenue_accounts,4000,input,accounts,"Accounts that hold recurring revenue, separated by ';'. Auto: revenue accounts whose name contains subscription, recurring, SaaS, ARR or MRR"
+expansion_rate_monthly,0.011,input,rate,Monthly growth of existing recurring revenue from upsell and seats
+churn_rate_monthly,0.009,input,rate,Monthly share of recurring revenue lost
+win_rate,0.27,input,rate,Share of pipeline value expected to close
+use_pipeline_probability,0.0,default,flag,1 = weight each deal by its own probability (win_rate where a deal has none)
+ramp_months,1,input,months,Months from close to first revenue
+new_mrr_monthly,3000.0,input,$,New recurring revenue per month not yet in the pipeline
+price_increase_pct,0.03,input,rate,One-off price increase on the recurring base
+price_increase_period,2027-01,input,YYYY-MM,Month the price increase takes effect
+services_revenue_monthly,80000.0,input,$,Monthly non-recurring revenue. Auto: average of the last 3 months
+services_growth_monthly,0.0,input,rate,Monthly growth of non-recurring revenue
+gross_margin_pct,0.7622,auto: 2026-07..2026-09,rate,Gross margin on total revenue. Auto: the last 3 months combined
+opex_monthly,500931.07,auto: avg 2026-07..2026-09,$,Operating expenses per month before new hires. Auto: average of the last 3 months
+opex_growth_monthly,0.004,input,rate,Monthly growth of the opex base

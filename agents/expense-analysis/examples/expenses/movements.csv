@@ -1,0 +1,4 @@
+account,account_name,current,average,prior_month,change_vs_avg,change_pct,trend_per_month,flagged,run_rate_change,one_off,annualised_run_rate,drivers,needs_decision
+5100,Services delivery,90833.27,59244.4283,54599.23,31588.8417,53.3195,3177.1868,True,31588.8417,0.0,379066.1,Services team payroll +$22K (run-rate); Delivery partners +$9.5K (run-rate),True
+6300,Software subscriptions,34896.87,29671.0533,29300.67,5225.8167,17.6125,516.0514,True,5225.8167,0.0,62709.8,CloudCRM Inc. +$5.3K (run-rate),True
+6200,Contractors,71581.72,29485.4867,27360.04,42096.2333,142.7693,4076.4939,True,1096.2333,41000.0,13154.8,Brightpath Consulting +$41K (one-off); Kestrel Dev Partners +$658 (run-rate),False

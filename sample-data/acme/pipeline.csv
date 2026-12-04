@@ -1,0 +1,11 @@
+deal,customer,acv,expected_close,probability
+D-1041,Harlow Logistics,96000,2026-11,0.6
+D-1047,Brookfield Dental Group,54000,2026-11,0.7
+D-1052,Meridian Freight,132000,2026-11,0.5
+D-1055,Oakline Retail,38000,2026-12,0.4
+D-1058,Summit Health Partners,210000,2027-02,0.3
+D-1060,Granite Ridge Builders,44000,2026-12,0.5
+D-1063,Calder Insurance,120000,2027-01,0.35
+D-1066,Northgate Schools,66000,2027-03,0.25
+D-1069,Pinecrest Manufacturing,88000,2027-02,0.3
+D-1071,Bayside Clinics,48000,2027-04,0.2

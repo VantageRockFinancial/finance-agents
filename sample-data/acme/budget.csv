@@ -1,0 +1,253 @@
+period,account,account_name,category,department,amount
+2026-01,4000,Subscription revenue,revenue,,618665.41
+2026-01,4100,Professional services revenue,revenue,,80000.0
+2026-01,5000,Hosting and infrastructure,cogs,Engineering,68794.15
+2026-01,5100,Services delivery,cogs,Services,59200.0
+2026-01,5200,Customer support,cogs,Support,40672.29
+2026-01,6000,Salaries,opex,Engineering,109374.14
+2026-01,6000,Salaries,opex,G&A,34708.87
+2026-01,6000,Salaries,opex,Marketing,28903.8
+2026-01,6000,Salaries,opex,Sales,60076.08
+2026-01,6050,Payroll taxes and benefits,opex,Engineering,24062.31
+2026-01,6050,Payroll taxes and benefits,opex,G&A,7635.95
+2026-01,6050,Payroll taxes and benefits,opex,Marketing,6358.84
+2026-01,6050,Payroll taxes and benefits,opex,Sales,13216.73
+2026-01,6200,Contractors,opex,Engineering,22000.0
+2026-01,6300,Software subscriptions,opex,G&A,31000.0
+2026-01,6400,Paid search,opex,Marketing,40000.0
+2026-01,6410,Events and sponsorships,opex,Marketing,28000.0
+2026-01,6420,Content marketing,opex,Marketing,15000.0
+2026-01,6500,Rent and facilities,opex,G&A,36200.0
+2026-01,6600,Travel,opex,Sales,17000.0
+2026-01,6700,Professional fees,opex,G&A,12000.0
+2026-02,4000,Subscription revenue,revenue,,628254.73
+2026-02,4100,Professional services revenue,revenue,,80000.0
+2026-02,5000,Hosting and infrastructure,cogs,Engineering,69860.46
+2026-02,5100,Services delivery,cogs,Services,59200.0
+2026-02,5200,Customer support,cogs,Support,41302.71
+2026-02,6000,Salaries,opex,Engineering,110249.13
+2026-02,6000,Salaries,opex,G&A,34986.54
+2026-02,6000,Salaries,opex,Marketing,29135.03
+2026-02,6000,Salaries,opex,Sales,60556.69
+2026-02,6050,Payroll taxes and benefits,opex,Engineering,24254.81
+2026-02,6050,Payroll taxes and benefits,opex,G&A,7697.04
+2026-02,6050,Payroll taxes and benefits,opex,Marketing,6409.71
+2026-02,6050,Payroll taxes and benefits,opex,Sales,13322.47
+2026-02,6200,Contractors,opex,Engineering,22000.0
+2026-02,6300,Software subscriptions,opex,G&A,31000.0
+2026-02,6400,Paid search,opex,Marketing,40000.0
+2026-02,6410,Events and sponsorships,opex,Marketing,28000.0
+2026-02,6420,Content marketing,opex,Marketing,15000.0
+2026-02,6500,Rent and facilities,opex,G&A,36200.0
+2026-02,6600,Travel,opex,Sales,17000.0
+2026-02,6700,Professional fees,opex,G&A,12000.0
+2026-03,4000,Subscription revenue,revenue,,637992.67
+2026-03,4100,Professional services revenue,revenue,,80000.0
+2026-03,5000,Hosting and infrastructure,cogs,Engineering,70943.3
+2026-03,5100,Services delivery,cogs,Services,59200.0
+2026-03,5200,Customer support,cogs,Support,41942.9
+2026-03,6000,Salaries,opex,Engineering,111131.12
+2026-03,6000,Salaries,opex,G&A,35266.43
+2026-03,6000,Salaries,opex,Marketing,29368.11
+2026-03,6000,Salaries,opex,Sales,61041.15
+2026-03,6050,Payroll taxes and benefits,opex,Engineering,24448.85
+2026-03,6050,Payroll taxes and benefits,opex,G&A,7758.62
+2026-03,6050,Payroll taxes and benefits,opex,Marketing,6460.99
+2026-03,6050,Payroll taxes and benefits,opex,Sales,13429.05
+2026-03,6200,Contractors,opex,Engineering,22000.0
+2026-03,6300,Software subscriptions,opex,G&A,31000.0
+2026-03,6400,Paid search,opex,Marketing,40000.0
+2026-03,6410,Events and sponsorships,opex,Marketing,28000.0
+2026-03,6420,Content marketing,opex,Marketing,15000.0
+2026-03,6500,Rent and facilities,opex,G&A,36200.0
+2026-03,6600,Travel,opex,Sales,17000.0
+2026-03,6700,Professional fees,opex,G&A,40000.0
+2026-04,4000,Subscription revenue,revenue,,647881.56
+2026-04,4100,Professional services revenue,revenue,,80000.0
+2026-04,5000,Hosting and infrastructure,cogs,Engineering,72042.92
+2026-04,5100,Services delivery,cogs,Services,59200.0
+2026-04,5200,Customer support,cogs,Support,42593.02
+2026-04,6000,Salaries,opex,Engineering,112020.17
+2026-04,6000,Salaries,opex,G&A,35548.56
+2026-04,6000,Salaries,opex,Marketing,29603.05
+2026-04,6000,Salaries,opex,Sales,61529.48
+2026-04,6050,Payroll taxes and benefits,opex,Engineering,24644.44
+2026-04,6050,Payroll taxes and benefits,opex,G&A,7820.69
+2026-04,6050,Payroll taxes and benefits,opex,Marketing,6512.67
+2026-04,6050,Payroll taxes and benefits,opex,Sales,13536.48
+2026-04,6200,Contractors,opex,Engineering,22000.0
+2026-04,6300,Software subscriptions,opex,G&A,31000.0
+2026-04,6400,Paid search,opex,Marketing,40000.0
+2026-04,6410,Events and sponsorships,opex,Marketing,28000.0
+2026-04,6420,Content marketing,opex,Marketing,15000.0
+2026-04,6500,Rent and facilities,opex,G&A,36200.0
+2026-04,6600,Travel,opex,Sales,17000.0
+2026-04,6700,Professional fees,opex,G&A,12000.0
+2026-05,4000,Subscription revenue,revenue,,657923.72
+2026-05,4100,Professional services revenue,revenue,,80000.0
+2026-05,5000,Hosting and infrastructure,cogs,Engineering,73159.59
+2026-05,5100,Services delivery,cogs,Services,59200.0
+2026-05,5200,Customer support,cogs,Support,43253.21
+2026-05,6000,Salaries,opex,Engineering,112916.34
+2026-05,6000,Salaries,opex,G&A,35832.95
+2026-05,6000,Salaries,opex,Marketing,29839.88
+2026-05,6000,Salaries,opex,Sales,62021.71
+2026-05,6050,Payroll taxes and benefits,opex,Engineering,24841.59
+2026-05,6050,Payroll taxes and benefits,opex,G&A,7883.25
+2026-05,6050,Payroll taxes and benefits,opex,Marketing,6564.77
+2026-05,6050,Payroll taxes and benefits,opex,Sales,13644.77
+2026-05,6200,Contractors,opex,Engineering,22000.0
+2026-05,6300,Software subscriptions,opex,G&A,31000.0
+2026-05,6400,Paid search,opex,Marketing,40000.0
+2026-05,6410,Events and sponsorships,opex,Marketing,28000.0
+2026-05,6420,Content marketing,opex,Marketing,15000.0
+2026-05,6500,Rent and facilities,opex,G&A,36200.0
+2026-05,6600,Travel,opex,Sales,17000.0
+2026-05,6700,Professional fees,opex,G&A,12000.0
+2026-06,4000,Subscription revenue,revenue,,668121.54
+2026-06,4100,Professional services revenue,revenue,,80000.0
+2026-06,5000,Hosting and infrastructure,cogs,Engineering,74293.56
+2026-06,5100,Services delivery,cogs,Services,59200.0
+2026-06,5200,Customer support,cogs,Support,43923.63
+2026-06,6000,Salaries,opex,Engineering,113819.67
+2026-06,6000,Salaries,opex,G&A,36119.61
+2026-06,6000,Salaries,opex,Marketing,30078.59
+2026-06,6000,Salaries,opex,Sales,62517.89
+2026-06,6050,Payroll taxes and benefits,opex,Engineering,25040.33
+2026-06,6050,Payroll taxes and benefits,opex,G&A,7946.32
+2026-06,6050,Payroll taxes and benefits,opex,Marketing,6617.29
+2026-06,6050,Payroll taxes and benefits,opex,Sales,13753.93
+2026-06,6200,Contractors,opex,Engineering,22000.0
+2026-06,6300,Software subscriptions,opex,G&A,31000.0
+2026-06,6400,Paid search,opex,Marketing,40000.0
+2026-06,6410,Events and sponsorships,opex,Marketing,28000.0
+2026-06,6420,Content marketing,opex,Marketing,15000.0
+2026-06,6500,Rent and facilities,opex,G&A,36200.0
+2026-06,6600,Travel,opex,Sales,17000.0
+2026-06,6700,Professional fees,opex,G&A,12000.0
+2026-07,4000,Subscription revenue,revenue,,678477.43
+2026-07,4100,Professional services revenue,revenue,,80000.0
+2026-07,5000,Hosting and infrastructure,cogs,Engineering,75445.11
+2026-07,5100,Services delivery,cogs,Services,59200.0
+2026-07,5200,Customer support,cogs,Support,44604.45
+2026-07,6000,Salaries,opex,Engineering,114730.22
+2026-07,6000,Salaries,opex,G&A,36408.57
+2026-07,6000,Salaries,opex,Marketing,30319.22
+2026-07,6000,Salaries,opex,Sales,77018.03
+2026-07,6050,Payroll taxes and benefits,opex,Engineering,25240.65
+2026-07,6050,Payroll taxes and benefits,opex,G&A,8009.89
+2026-07,6050,Payroll taxes and benefits,opex,Marketing,6670.23
+2026-07,6050,Payroll taxes and benefits,opex,Sales,16943.96
+2026-07,6200,Contractors,opex,Engineering,22000.0
+2026-07,6300,Software subscriptions,opex,G&A,31000.0
+2026-07,6400,Paid search,opex,Marketing,40000.0
+2026-07,6410,Events and sponsorships,opex,Marketing,28000.0
+2026-07,6420,Content marketing,opex,Marketing,15000.0
+2026-07,6500,Rent and facilities,opex,G&A,36200.0
+2026-07,6600,Travel,opex,Sales,17000.0
+2026-07,6700,Professional fees,opex,G&A,12000.0
+2026-08,4000,Subscription revenue,revenue,,690993.83
+2026-08,4100,Professional services revenue,revenue,,80000.0
+2026-08,5000,Hosting and infrastructure,cogs,Engineering,76614.51
+2026-08,5100,Services delivery,cogs,Services,59200.0
+2026-08,5200,Customer support,cogs,Support,45295.82
+2026-08,6000,Salaries,opex,Engineering,115648.07
+2026-08,6000,Salaries,opex,G&A,36699.84
+2026-08,6000,Salaries,opex,Marketing,30561.78
+2026-08,6000,Salaries,opex,Sales,77522.17
+2026-08,6050,Payroll taxes and benefits,opex,Engineering,25442.57
+2026-08,6050,Payroll taxes and benefits,opex,G&A,8073.97
+2026-08,6050,Payroll taxes and benefits,opex,Marketing,6723.59
+2026-08,6050,Payroll taxes and benefits,opex,Sales,17054.87
+2026-08,6200,Contractors,opex,Engineering,22000.0
+2026-08,6300,Software subscriptions,opex,G&A,31000.0
+2026-08,6400,Paid search,opex,Marketing,40000.0
+2026-08,6410,Events and sponsorships,opex,Marketing,28000.0
+2026-08,6420,Content marketing,opex,Marketing,15000.0
+2026-08,6500,Rent and facilities,opex,G&A,36200.0
+2026-08,6600,Travel,opex,Sales,17000.0
+2026-08,6700,Professional fees,opex,G&A,12000.0
+2026-09,4000,Subscription revenue,revenue,,701673.23
+2026-09,4100,Professional services revenue,revenue,,80000.0
+2026-09,5000,Hosting and infrastructure,cogs,Engineering,77802.03
+2026-09,5100,Services delivery,cogs,Services,59200.0
+2026-09,5200,Customer support,cogs,Support,45997.9
+2026-09,6000,Salaries,opex,Engineering,116573.25
+2026-09,6000,Salaries,opex,G&A,36993.44
+2026-09,6000,Salaries,opex,Marketing,30806.27
+2026-09,6000,Salaries,opex,Sales,78030.35
+2026-09,6050,Payroll taxes and benefits,opex,Engineering,25646.12
+2026-09,6050,Payroll taxes and benefits,opex,G&A,8138.56
+2026-09,6050,Payroll taxes and benefits,opex,Marketing,6777.38
+2026-09,6050,Payroll taxes and benefits,opex,Sales,17166.67
+2026-09,6200,Contractors,opex,Engineering,22000.0
+2026-09,6300,Software subscriptions,opex,G&A,31000.0
+2026-09,6400,Paid search,opex,Marketing,40000.0
+2026-09,6410,Events and sponsorships,opex,Marketing,28000.0
+2026-09,6420,Content marketing,opex,Marketing,15000.0
+2026-09,6500,Rent and facilities,opex,G&A,36200.0
+2026-09,6600,Travel,opex,Sales,17000.0
+2026-09,6700,Professional fees,opex,G&A,12000.0
+2026-10,4000,Subscription revenue,revenue,,712518.17
+2026-10,4100,Professional services revenue,revenue,,80000.0
+2026-10,5000,Hosting and infrastructure,cogs,Engineering,79007.97
+2026-10,5100,Services delivery,cogs,Services,59200.0
+2026-10,5200,Customer support,cogs,Support,46710.87
+2026-10,6000,Salaries,opex,Engineering,117505.84
+2026-10,6000,Salaries,opex,G&A,37289.39
+2026-10,6000,Salaries,opex,Marketing,31052.72
+2026-10,6000,Salaries,opex,Sales,78542.59
+2026-10,6050,Payroll taxes and benefits,opex,Engineering,25851.28
+2026-10,6050,Payroll taxes and benefits,opex,G&A,8203.67
+2026-10,6050,Payroll taxes and benefits,opex,Marketing,6831.6
+2026-10,6050,Payroll taxes and benefits,opex,Sales,17279.37
+2026-10,6200,Contractors,opex,Engineering,22000.0
+2026-10,6300,Software subscriptions,opex,G&A,31000.0
+2026-10,6400,Paid search,opex,Marketing,40000.0
+2026-10,6410,Events and sponsorships,opex,Marketing,28000.0
+2026-10,6420,Content marketing,opex,Marketing,15000.0
+2026-10,6500,Rent and facilities,opex,G&A,36200.0
+2026-10,6600,Travel,opex,Sales,17000.0
+2026-10,6700,Professional fees,opex,G&A,12000.0
+2026-11,4000,Subscription revenue,revenue,,723531.2
+2026-11,4100,Professional services revenue,revenue,,80000.0
+2026-11,5000,Hosting and infrastructure,cogs,Engineering,80232.59
+2026-11,5100,Services delivery,cogs,Services,59200.0
+2026-11,5200,Customer support,cogs,Support,47434.89
+2026-11,6000,Salaries,opex,Engineering,118445.88
+2026-11,6000,Salaries,opex,G&A,37587.7
+2026-11,6000,Salaries,opex,Marketing,31301.14
+2026-11,6000,Salaries,opex,Sales,79058.93
+2026-11,6050,Payroll taxes and benefits,opex,Engineering,26058.09
+2026-11,6050,Payroll taxes and benefits,opex,G&A,8269.3
+2026-11,6050,Payroll taxes and benefits,opex,Marketing,6886.25
+2026-11,6050,Payroll taxes and benefits,opex,Sales,17392.96
+2026-11,6200,Contractors,opex,Engineering,22000.0
+2026-11,6300,Software subscriptions,opex,G&A,31000.0
+2026-11,6400,Paid search,opex,Marketing,40000.0
+2026-11,6410,Events and sponsorships,opex,Marketing,28000.0
+2026-11,6420,Content marketing,opex,Marketing,15000.0
+2026-11,6500,Rent and facilities,opex,G&A,36200.0
+2026-11,6600,Travel,opex,Sales,17000.0
+2026-11,6700,Professional fees,opex,G&A,12000.0
+2026-12,4000,Subscription revenue,revenue,,734714.93
+2026-12,4100,Professional services revenue,revenue,,80000.0
+2026-12,5000,Hosting and infrastructure,cogs,Engineering,81476.19
+2026-12,5100,Services delivery,cogs,Services,59200.0
+2026-12,5200,Customer support,cogs,Support,48170.13
+2026-12,6000,Salaries,opex,Engineering,119393.45
+2026-12,6000,Salaries,opex,G&A,37888.4
+2026-12,6000,Salaries,opex,Marketing,31551.55
+2026-12,6000,Salaries,opex,Sales,79579.4
+2026-12,6050,Payroll taxes and benefits,opex,Engineering,26266.56
+2026-12,6050,Payroll taxes and benefits,opex,G&A,8335.45
+2026-12,6050,Payroll taxes and benefits,opex,Marketing,6941.34
+2026-12,6050,Payroll taxes and benefits,opex,Sales,17507.46
+2026-12,6200,Contractors,opex,Engineering,22000.0
+2026-12,6300,Software subscriptions,opex,G&A,31000.0
+2026-12,6400,Paid search,opex,Marketing,40000.0
+2026-12,6410,Events and sponsorships,opex,Marketing,28000.0
+2026-12,6420,Content marketing,opex,Marketing,15000.0
+2026-12,6500,Rent and facilities,opex,G&A,36200.0
+2026-12,6600,Travel,opex,Sales,17000.0
+2026-12,6700,Professional fees,opex,G&A,12000.0

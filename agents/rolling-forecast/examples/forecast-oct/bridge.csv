@@ -1,0 +1,12 @@
+step,ebitda,change
+Prior version,2068856.5942,0.0
+New actuals: recurring revenue run-rate,2173977.7228,105121.1286
+Driver: expansion_rate_monthly,2262861.6358,88883.913
+Driver: churn_rate_monthly,2352691.1714,89829.5356
+Driver: win_rate,2375673.0216,22981.8501
+Driver: price_increase_pct,2459198.3445,83525.3229
+Driver: services_revenue_monthly,2485113.1445,25914.8
+Recalculated from actuals: gross_margin_pct,2344094.475,-141018.6695
+Recalculated from actuals: opex_monthly,1902731.8519,-441362.6231
+Pipeline changes,1922708.6075,19976.7556
+New version,1922708.6075,-146147.9867

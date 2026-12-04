@@ -1,0 +1,9 @@
+scenario,driver,value,note
+Downside,churn_rate_monthly,0.013,Churn back to 2024 levels
+Downside,win_rate,0.2,
+Downside,slip_largest_deals,2.0,Two largest deals slip
+Downside,slip_months,3.0,...by a quarter
+Downside,services_revenue_monthly,65000.0,Implementations pushed
+Upside,win_rate,0.36,
+Upside,expansion_rate_monthly,0.015,
+Launch delay,new_mrr_monthly,0.0,New product launch slips 60 days: no self-serve adds

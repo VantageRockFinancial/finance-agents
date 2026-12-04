@@ -1,0 +1,707 @@
+date,period,account,account_name,category,department,vendor,memo,amount
+2025-01-28,2025-01,4000,Subscription revenue,revenue,,Subscription billing run,Monthly billing 2025-01,520500.39
+2025-01-28,2025-01,4100,Professional services revenue,revenue,,Implementation projects,Services billed 2025-01,69125.19
+2025-01-28,2025-01,5000,Hosting and infrastructure,cogs,Engineering,Skyhost Cloud,Skyhost Cloud 2025-01,49974.98
+2025-01-28,2025-01,5000,Hosting and infrastructure,cogs,Engineering,EdgeCDN Networks,EdgeCDN Networks 2025-01,10970.12
+2025-01-28,2025-01,5100,Services delivery,cogs,Services,Services team payroll,Services team payroll 2025-01,40387.34
+2025-01-28,2025-01,5100,Services delivery,cogs,Services,Delivery partners,Delivery partners 2025-01,17308.86
+2025-01-28,2025-01,5200,Customer support,cogs,Support,Support team payroll,Support team payroll 2025-01,27183.95
+2025-01-28,2025-01,5200,Customer support,cogs,Support,HelpDesk Pro,HelpDesk Pro 2025-01,4797.17
+2025-01-28,2025-01,6000,Salaries,opex,Sales,Payroll,Sales payroll 2025-01,55396.04
+2025-01-28,2025-01,6050,Payroll taxes and benefits,opex,Sales,Payroll,Sales taxes and benefits 2025-01,12187.13
+2025-01-28,2025-01,6000,Salaries,opex,Marketing,Payroll,Marketing payroll 2025-01,25983.33
+2025-01-28,2025-01,6050,Payroll taxes and benefits,opex,Marketing,Payroll,Marketing taxes and benefits 2025-01,5716.33
+2025-01-28,2025-01,6000,Salaries,opex,Engineering,Payroll,Engineering payroll 2025-01,100160.92
+2025-01-28,2025-01,6050,Payroll taxes and benefits,opex,Engineering,Payroll,Engineering taxes and benefits 2025-01,22035.4
+2025-01-28,2025-01,6000,Salaries,opex,G&A,Payroll,G&A payroll 2025-01,31870.8
+2025-01-28,2025-01,6050,Payroll taxes and benefits,opex,G&A,Payroll,G&A taxes and benefits 2025-01,7011.58
+2025-01-28,2025-01,6200,Contractors,opex,Engineering,Kestrel Dev Partners,Kestrel Dev Partners 2025-01,14249.68
+2025-01-28,2025-01,6200,Contractors,opex,Engineering,Freelance engineers,Freelance engineers 2025-01,9499.79
+2025-01-28,2025-01,6300,Software subscriptions,opex,G&A,CloudCRM Inc.,CloudCRM Inc. 2025-01,13211.64
+2025-01-28,2025-01,6300,Software subscriptions,opex,G&A,OfficeSuite Online,OfficeSuite Online 2025-01,7339.8
+2025-01-28,2025-01,6300,Software subscriptions,opex,G&A,Ledgerly Accounting,Ledgerly Accounting 2025-01,4403.88
+2025-01-28,2025-01,6300,Software subscriptions,opex,G&A,DesignHub,DesignHub 2025-01,4403.88
+2025-01-28,2025-01,6400,Paid search,opex,Marketing,SearchAds Platform,SearchAds Platform 2025-01,37646.93
+2025-01-28,2025-01,6410,Events and sponsorships,opex,Marketing,Trade show deposits,Trade show deposits 2025-01,7513.07
+2025-01-28,2025-01,6410,Events and sponsorships,opex,Marketing,Event travel,Event travel 2025-01,3219.89
+2025-01-28,2025-01,6420,Content marketing,opex,Marketing,Wordsmith Agency,Wordsmith Agency 2025-01,9450.54
+2025-01-28,2025-01,6420,Content marketing,opex,Marketing,Stock media,Stock media 2025-01,4050.23
+2025-01-28,2025-01,6500,Rent and facilities,opex,G&A,Harborview Properties,Harborview Properties 2025-01,29325.0
+2025-01-28,2025-01,6500,Rent and facilities,opex,G&A,Utilities,Utilities 2025-01,5175.0
+2025-01-28,2025-01,6600,Travel,opex,Sales,Corporate card - travel,Corporate card - travel 2025-01,16846.46
+2025-01-28,2025-01,6700,Professional fees,opex,G&A,Ashford & Lane LLP,Ashford & Lane LLP 2025-01,6555.47
+2025-01-28,2025-01,6700,Professional fees,opex,G&A,Brightline Audit,Brightline Audit 2025-01,5363.56
+2025-02-28,2025-02,4000,Subscription revenue,revenue,,Subscription billing run,Monthly billing 2025-02,529940.76
+2025-02-28,2025-02,4100,Professional services revenue,revenue,,Implementation projects,Services billed 2025-02,73855.7
+2025-02-28,2025-02,5000,Hosting and infrastructure,cogs,Engineering,Skyhost Cloud,Skyhost Cloud 2025-02,48972.44
+2025-02-28,2025-02,5000,Hosting and infrastructure,cogs,Engineering,EdgeCDN Networks,EdgeCDN Networks 2025-02,10750.05
+2025-02-28,2025-02,5100,Services delivery,cogs,Services,Services team payroll,Services team payroll 2025-02,40970.5
+2025-02-28,2025-02,5100,Services delivery,cogs,Services,Delivery partners,Delivery partners 2025-02,17558.78
+2025-02-28,2025-02,5200,Customer support,cogs,Support,Support team payroll,Support team payroll 2025-02,27971.85
+2025-02-28,2025-02,5200,Customer support,cogs,Support,HelpDesk Pro,HelpDesk Pro 2025-02,4936.21
+2025-02-28,2025-02,6000,Salaries,opex,Sales,Payroll,Sales payroll 2025-02,54982.17
+2025-02-28,2025-02,6050,Payroll taxes and benefits,opex,Sales,Payroll,Sales taxes and benefits 2025-02,12096.08
+2025-02-28,2025-02,6000,Salaries,opex,Marketing,Payroll,Marketing payroll 2025-02,26363.66
+2025-02-28,2025-02,6050,Payroll taxes and benefits,opex,Marketing,Payroll,Marketing taxes and benefits 2025-02,5800.01
+2025-02-28,2025-02,6000,Salaries,opex,Engineering,Payroll,Engineering payroll 2025-02,103000.96
+2025-02-28,2025-02,6050,Payroll taxes and benefits,opex,Engineering,Payroll,Engineering taxes and benefits 2025-02,22660.21
+2025-02-28,2025-02,6000,Salaries,opex,G&A,Payroll,G&A payroll 2025-02,33081.58
+2025-02-28,2025-02,6050,Payroll taxes and benefits,opex,G&A,Payroll,G&A taxes and benefits 2025-02,7277.95
+2025-02-28,2025-02,6200,Contractors,opex,Engineering,Kestrel Dev Partners,Kestrel Dev Partners 2025-02,16264.41
+2025-02-28,2025-02,6200,Contractors,opex,Engineering,Freelance engineers,Freelance engineers 2025-02,10842.94
+2025-02-28,2025-02,6300,Software subscriptions,opex,G&A,CloudCRM Inc.,CloudCRM Inc. 2025-02,13186.88
+2025-02-28,2025-02,6300,Software subscriptions,opex,G&A,OfficeSuite Online,OfficeSuite Online 2025-02,7326.04
+2025-02-28,2025-02,6300,Software subscriptions,opex,G&A,Ledgerly Accounting,Ledgerly Accounting 2025-02,4395.63
+2025-02-28,2025-02,6300,Software subscriptions,opex,G&A,DesignHub,DesignHub 2025-02,4395.62
+2025-02-28,2025-02,6400,Paid search,opex,Marketing,SearchAds Platform,SearchAds Platform 2025-02,37700.38
+2025-02-28,2025-02,6410,Events and sponsorships,opex,Marketing,Trade show deposits,Trade show deposits 2025-02,5751.08
+2025-02-28,2025-02,6410,Events and sponsorships,opex,Marketing,Event travel,Event travel 2025-02,2464.75
+2025-02-28,2025-02,6420,Content marketing,opex,Marketing,Wordsmith Agency,Wordsmith Agency 2025-02,10431.15
+2025-02-28,2025-02,6420,Content marketing,opex,Marketing,Stock media,Stock media 2025-02,4470.5
+2025-02-28,2025-02,6500,Rent and facilities,opex,G&A,Harborview Properties,Harborview Properties 2025-02,29325.0
+2025-02-28,2025-02,6500,Rent and facilities,opex,G&A,Utilities,Utilities 2025-02,5175.0
+2025-02-28,2025-02,6600,Travel,opex,Sales,Corporate card - travel,Corporate card - travel 2025-02,14514.15
+2025-02-28,2025-02,6700,Professional fees,opex,G&A,Ashford & Lane LLP,Ashford & Lane LLP 2025-02,4948.54
+2025-02-28,2025-02,6700,Professional fees,opex,G&A,Brightline Audit,Brightline Audit 2025-02,4048.8
+2025-03-28,2025-03,4000,Subscription revenue,revenue,,Subscription billing run,Monthly billing 2025-03,537957.9
+2025-03-28,2025-03,4100,Professional services revenue,revenue,,Implementation projects,Services billed 2025-03,75223.3
+2025-03-28,2025-03,5000,Hosting and infrastructure,cogs,Engineering,Skyhost Cloud,Skyhost Cloud 2025-03,48625.92
+2025-03-28,2025-03,5000,Hosting and infrastructure,cogs,Engineering,EdgeCDN Networks,EdgeCDN Networks 2025-03,10673.98
+2025-03-28,2025-03,5100,Services delivery,cogs,Services,Services team payroll,Services team payroll 2025-03,39729.27
+2025-03-28,2025-03,5100,Services delivery,cogs,Services,Delivery partners,Delivery partners 2025-03,17026.83
+2025-03-28,2025-03,5200,Customer support,cogs,Support,Support team payroll,Support team payroll 2025-03,30112.12
+2025-03-28,2025-03,5200,Customer support,cogs,Support,HelpDesk Pro,HelpDesk Pro 2025-03,5313.9
+2025-03-28,2025-03,6000,Salaries,opex,Sales,Payroll,Sales payroll 2025-03,56509.4
+2025-03-28,2025-03,6050,Payroll taxes and benefits,opex,Sales,Payroll,Sales taxes and benefits 2025-03,12432.07
+2025-03-28,2025-03,6000,Salaries,opex,Marketing,Payroll,Marketing payroll 2025-03,26377.25
+2025-03-28,2025-03,6050,Payroll taxes and benefits,opex,Marketing,Payroll,Marketing taxes and benefits 2025-03,5802.99
+2025-03-28,2025-03,6000,Salaries,opex,Engineering,Payroll,Engineering payroll 2025-03,102913.98
+2025-03-28,2025-03,6050,Payroll taxes and benefits,opex,Engineering,Payroll,Engineering taxes and benefits 2025-03,22641.08
+2025-03-28,2025-03,6000,Salaries,opex,G&A,Payroll,G&A payroll 2025-03,33010.68
+2025-03-28,2025-03,6050,Payroll taxes and benefits,opex,G&A,Payroll,G&A taxes and benefits 2025-03,7262.35
+2025-03-28,2025-03,6200,Contractors,opex,Engineering,Kestrel Dev Partners,Kestrel Dev Partners 2025-03,14466.05
+2025-03-28,2025-03,6200,Contractors,opex,Engineering,Freelance engineers,Freelance engineers 2025-03,9644.04
+2025-03-28,2025-03,6300,Software subscriptions,opex,G&A,CloudCRM Inc.,CloudCRM Inc. 2025-03,13324.54
+2025-03-28,2025-03,6300,Software subscriptions,opex,G&A,OfficeSuite Online,OfficeSuite Online 2025-03,7402.52
+2025-03-28,2025-03,6300,Software subscriptions,opex,G&A,Ledgerly Accounting,Ledgerly Accounting 2025-03,4441.51
+2025-03-28,2025-03,6300,Software subscriptions,opex,G&A,DesignHub,DesignHub 2025-03,4441.51
+2025-03-28,2025-03,6400,Paid search,opex,Marketing,SearchAds Platform,SearchAds Platform 2025-03,37734.14
+2025-03-28,2025-03,6410,Events and sponsorships,opex,Marketing,Trade show deposits,Trade show deposits 2025-03,36186.51
+2025-03-28,2025-03,6410,Events and sponsorships,opex,Marketing,Event travel,Event travel 2025-03,15508.5
+2025-03-28,2025-03,6420,Content marketing,opex,Marketing,Wordsmith Agency,Wordsmith Agency 2025-03,10088.13
+2025-03-28,2025-03,6420,Content marketing,opex,Marketing,Stock media,Stock media 2025-03,4323.48
+2025-03-28,2025-03,6500,Rent and facilities,opex,G&A,Harborview Properties,Harborview Properties 2025-03,29325.0
+2025-03-28,2025-03,6500,Rent and facilities,opex,G&A,Utilities,Utilities 2025-03,5175.0
+2025-03-28,2025-03,6600,Travel,opex,Sales,Corporate card - travel,Corporate card - travel 2025-03,13962.5
+2025-03-28,2025-03,6700,Professional fees,opex,G&A,Ashford & Lane LLP,Ashford & Lane LLP 2025-03,22349.16
+2025-03-28,2025-03,6700,Professional fees,opex,G&A,Brightline Audit,Brightline Audit 2025-03,18285.67
+2025-04-28,2025-04,4000,Subscription revenue,revenue,,Subscription billing run,Monthly billing 2025-04,543493.94
+2025-04-28,2025-04,4100,Professional services revenue,revenue,,Implementation projects,Services billed 2025-04,73024.64
+2025-04-28,2025-04,5000,Hosting and infrastructure,cogs,Engineering,Skyhost Cloud,Skyhost Cloud 2025-04,48193.84
+2025-04-28,2025-04,5000,Hosting and infrastructure,cogs,Engineering,EdgeCDN Networks,EdgeCDN Networks 2025-04,10579.13
+2025-04-28,2025-04,5100,Services delivery,cogs,Services,Services team payroll,Services team payroll 2025-04,42602.59
+2025-04-28,2025-04,5100,Services delivery,cogs,Services,Delivery partners,Delivery partners 2025-04,18258.26
+2025-04-28,2025-04,5200,Customer support,cogs,Support,Support team payroll,Support team payroll 2025-04,29812.16
+2025-04-28,2025-04,5200,Customer support,cogs,Support,HelpDesk Pro,HelpDesk Pro 2025-04,5260.97
+2025-04-28,2025-04,6000,Salaries,opex,Sales,Payroll,Sales payroll 2025-04,56310.08
+2025-04-28,2025-04,6050,Payroll taxes and benefits,opex,Sales,Payroll,Sales taxes and benefits 2025-04,12388.22
+2025-04-28,2025-04,6000,Salaries,opex,Marketing,Payroll,Marketing payroll 2025-04,26758.79
+2025-04-28,2025-04,6050,Payroll taxes and benefits,opex,Marketing,Payroll,Marketing taxes and benefits 2025-04,5886.93
+2025-04-28,2025-04,6000,Salaries,opex,Engineering,Payroll,Engineering payroll 2025-04,101597.9
+2025-04-28,2025-04,6050,Payroll taxes and benefits,opex,Engineering,Payroll,Engineering taxes and benefits 2025-04,22351.54
+2025-04-28,2025-04,6000,Salaries,opex,G&A,Payroll,G&A payroll 2025-04,32811.77
+2025-04-28,2025-04,6050,Payroll taxes and benefits,opex,G&A,Payroll,G&A taxes and benefits 2025-04,7218.59
+2025-04-28,2025-04,6200,Contractors,opex,Engineering,Kestrel Dev Partners,Kestrel Dev Partners 2025-04,14368.69
+2025-04-28,2025-04,6200,Contractors,opex,Engineering,Freelance engineers,Freelance engineers 2025-04,9579.13
+2025-04-28,2025-04,6300,Software subscriptions,opex,G&A,CloudCRM Inc.,CloudCRM Inc. 2025-04,13128.6
+2025-04-28,2025-04,6300,Software subscriptions,opex,G&A,OfficeSuite Online,OfficeSuite Online 2025-04,7293.66
+2025-04-28,2025-04,6300,Software subscriptions,opex,G&A,Ledgerly Accounting,Ledgerly Accounting 2025-04,4376.2
+2025-04-28,2025-04,6300,Software subscriptions,opex,G&A,DesignHub,DesignHub 2025-04,4376.2
+2025-04-28,2025-04,6400,Paid search,opex,Marketing,SearchAds Platform,SearchAds Platform 2025-04,40632.72
+2025-04-28,2025-04,6410,Events and sponsorships,opex,Marketing,Trade show deposits,Trade show deposits 2025-04,8413.98
+2025-04-28,2025-04,6410,Events and sponsorships,opex,Marketing,Event travel,Event travel 2025-04,3605.99
+2025-04-28,2025-04,6420,Content marketing,opex,Marketing,Wordsmith Agency,Wordsmith Agency 2025-04,9466.06
+2025-04-28,2025-04,6420,Content marketing,opex,Marketing,Stock media,Stock media 2025-04,4056.88
+2025-04-28,2025-04,6500,Rent and facilities,opex,G&A,Harborview Properties,Harborview Properties 2025-04,29325.0
+2025-04-28,2025-04,6500,Rent and facilities,opex,G&A,Utilities,Utilities 2025-04,5175.0
+2025-04-28,2025-04,6600,Travel,opex,Sales,Corporate card - travel,Corporate card - travel 2025-04,19252.95
+2025-04-28,2025-04,6700,Professional fees,opex,G&A,Ashford & Lane LLP,Ashford & Lane LLP 2025-04,6712.61
+2025-04-28,2025-04,6700,Professional fees,opex,G&A,Brightline Audit,Brightline Audit 2025-04,5492.13
+2025-05-28,2025-05,4000,Subscription revenue,revenue,,Subscription billing run,Monthly billing 2025-05,548486.13
+2025-05-28,2025-05,4100,Professional services revenue,revenue,,Implementation projects,Services billed 2025-05,68466.42
+2025-05-28,2025-05,5000,Hosting and infrastructure,cogs,Engineering,Skyhost Cloud,Skyhost Cloud 2025-05,53218.0
+2025-05-28,2025-05,5000,Hosting and infrastructure,cogs,Engineering,EdgeCDN Networks,EdgeCDN Networks 2025-05,11682.0
+2025-05-28,2025-05,5100,Services delivery,cogs,Services,Services team payroll,Services team payroll 2025-05,37335.04
+2025-05-28,2025-05,5100,Services delivery,cogs,Services,Delivery partners,Delivery partners 2025-05,16000.73
+2025-05-28,2025-05,5200,Customer support,cogs,Support,Support team payroll,Support team payroll 2025-05,29765.77
+2025-05-28,2025-05,5200,Customer support,cogs,Support,HelpDesk Pro,HelpDesk Pro 2025-05,5252.78
+2025-05-28,2025-05,6000,Salaries,opex,Sales,Payroll,Sales payroll 2025-05,56218.21
+2025-05-28,2025-05,6050,Payroll taxes and benefits,opex,Sales,Payroll,Sales taxes and benefits 2025-05,12368.01
+2025-05-28,2025-05,6000,Salaries,opex,Marketing,Payroll,Marketing payroll 2025-05,27249.06
+2025-05-28,2025-05,6050,Payroll taxes and benefits,opex,Marketing,Payroll,Marketing taxes and benefits 2025-05,5994.79
+2025-05-28,2025-05,6000,Salaries,opex,Engineering,Payroll,Engineering payroll 2025-05,103332.47
+2025-05-28,2025-05,6050,Payroll taxes and benefits,opex,Engineering,Payroll,Engineering taxes and benefits 2025-05,22733.14
+2025-05-28,2025-05,6000,Salaries,opex,G&A,Payroll,G&A payroll 2025-05,32722.87
+2025-05-28,2025-05,6050,Payroll taxes and benefits,opex,G&A,Payroll,G&A taxes and benefits 2025-05,7199.03
+2025-05-28,2025-05,6200,Contractors,opex,Engineering,Kestrel Dev Partners,Kestrel Dev Partners 2025-05,16184.84
+2025-05-28,2025-05,6200,Contractors,opex,Engineering,Freelance engineers,Freelance engineers 2025-05,10789.89
+2025-05-28,2025-05,6300,Software subscriptions,opex,G&A,CloudCRM Inc.,CloudCRM Inc. 2025-05,13271.08
+2025-05-28,2025-05,6300,Software subscriptions,opex,G&A,OfficeSuite Online,OfficeSuite Online 2025-05,7372.82
+2025-05-28,2025-05,6300,Software subscriptions,opex,G&A,Ledgerly Accounting,Ledgerly Accounting 2025-05,4423.69
+2025-05-28,2025-05,6300,Software subscriptions,opex,G&A,DesignHub,DesignHub 2025-05,4423.71
+2025-05-28,2025-05,6400,Paid search,opex,Marketing,SearchAds Platform,SearchAds Platform 2025-05,37809.53
+2025-05-28,2025-05,6410,Events and sponsorships,opex,Marketing,Trade show deposits,Trade show deposits 2025-05,6101.68
+2025-05-28,2025-05,6410,Events and sponsorships,opex,Marketing,Event travel,Event travel 2025-05,2615.0
+2025-05-28,2025-05,6420,Content marketing,opex,Marketing,Wordsmith Agency,Wordsmith Agency 2025-05,10216.11
+2025-05-28,2025-05,6420,Content marketing,opex,Marketing,Stock media,Stock media 2025-05,4378.34
+2025-05-28,2025-05,6500,Rent and facilities,opex,G&A,Harborview Properties,Harborview Properties 2025-05,29325.0
+2025-05-28,2025-05,6500,Rent and facilities,opex,G&A,Utilities,Utilities 2025-05,5175.0
+2025-05-28,2025-05,6600,Travel,opex,Sales,Corporate card - travel,Corporate card - travel 2025-05,12039.3
+2025-05-28,2025-05,6700,Professional fees,opex,G&A,Ashford & Lane LLP,Ashford & Lane LLP 2025-05,6203.86
+2025-05-28,2025-05,6700,Professional fees,opex,G&A,Brightline Audit,Brightline Audit 2025-05,5075.88
+2025-06-28,2025-06,4000,Subscription revenue,revenue,,Subscription billing run,Monthly billing 2025-06,565331.88
+2025-06-28,2025-06,4100,Professional services revenue,revenue,,Implementation projects,Services billed 2025-06,82398.22
+2025-06-28,2025-06,5000,Hosting and infrastructure,cogs,Engineering,Skyhost Cloud,Skyhost Cloud 2025-06,56906.43
+2025-06-28,2025-06,5000,Hosting and infrastructure,cogs,Engineering,EdgeCDN Networks,EdgeCDN Networks 2025-06,12491.65
+2025-06-28,2025-06,5100,Services delivery,cogs,Services,Services team payroll,Services team payroll 2025-06,40132.29
+2025-06-28,2025-06,5100,Services delivery,cogs,Services,Delivery partners,Delivery partners 2025-06,17199.56
+2025-06-28,2025-06,5200,Customer support,cogs,Support,Support team payroll,Support team payroll 2025-06,28672.03
+2025-06-28,2025-06,5200,Customer support,cogs,Support,HelpDesk Pro,HelpDesk Pro 2025-06,5059.77
+2025-06-28,2025-06,6000,Salaries,opex,Sales,Payroll,Sales payroll 2025-06,57438.44
+2025-06-28,2025-06,6050,Payroll taxes and benefits,opex,Sales,Payroll,Sales taxes and benefits 2025-06,12636.46
+2025-06-28,2025-06,6000,Salaries,opex,Marketing,Payroll,Marketing payroll 2025-06,26873.94
+2025-06-28,2025-06,6050,Payroll taxes and benefits,opex,Marketing,Payroll,Marketing taxes and benefits 2025-06,5912.27
+2025-06-28,2025-06,6000,Salaries,opex,Engineering,Payroll,Engineering payroll 2025-06,103168.58
+2025-06-28,2025-06,6050,Payroll taxes and benefits,opex,Engineering,Payroll,Engineering taxes and benefits 2025-06,22697.09
+2025-06-28,2025-06,6000,Salaries,opex,G&A,Payroll,G&A payroll 2025-06,33775.22
+2025-06-28,2025-06,6050,Payroll taxes and benefits,opex,G&A,Payroll,G&A taxes and benefits 2025-06,7430.55
+2025-06-28,2025-06,6200,Contractors,opex,Engineering,Kestrel Dev Partners,Kestrel Dev Partners 2025-06,14449.96
+2025-06-28,2025-06,6200,Contractors,opex,Engineering,Freelance engineers,Freelance engineers 2025-06,9633.31
+2025-06-28,2025-06,6300,Software subscriptions,opex,G&A,CloudCRM Inc.,CloudCRM Inc. 2025-06,13425.87
+2025-06-28,2025-06,6300,Software subscriptions,opex,G&A,OfficeSuite Online,OfficeSuite Online 2025-06,7458.81
+2025-06-28,2025-06,6300,Software subscriptions,opex,G&A,Ledgerly Accounting,Ledgerly Accounting 2025-06,4475.29
+2025-06-28,2025-06,6300,Software subscriptions,opex,G&A,DesignHub,DesignHub 2025-06,4475.29
+2025-06-28,2025-06,6400,Paid search,opex,Marketing,SearchAds Platform,SearchAds Platform 2025-06,41647.61
+2025-06-28,2025-06,6410,Events and sponsorships,opex,Marketing,Trade show deposits,Trade show deposits 2025-06,7723.34
+2025-06-28,2025-06,6410,Events and sponsorships,opex,Marketing,Event travel,Event travel 2025-06,3310.0
+2025-06-28,2025-06,6420,Content marketing,opex,Marketing,Wordsmith Agency,Wordsmith Agency 2025-06,10170.16
+2025-06-28,2025-06,6420,Content marketing,opex,Marketing,Stock media,Stock media 2025-06,4358.64
+2025-06-28,2025-06,6500,Rent and facilities,opex,G&A,Harborview Properties,Harborview Properties 2025-06,29325.0
+2025-06-28,2025-06,6500,Rent and facilities,opex,G&A,Utilities,Utilities 2025-06,5175.0
+2025-06-28,2025-06,6600,Travel,opex,Sales,Corporate card - travel,Corporate card - travel 2025-06,17603.46
+2025-06-28,2025-06,6700,Professional fees,opex,G&A,Ashford & Lane LLP,Ashford & Lane LLP 2025-06,5561.58
+2025-06-28,2025-06,6700,Professional fees,opex,G&A,Brightline Audit,Brightline Audit 2025-06,4550.39
+2025-07-28,2025-07,4000,Subscription revenue,revenue,,Subscription billing run,Monthly billing 2025-07,567514.52
+2025-07-28,2025-07,4100,Professional services revenue,revenue,,Implementation projects,Services billed 2025-07,78954.51
+2025-07-28,2025-07,5000,Hosting and infrastructure,cogs,Engineering,Skyhost Cloud,Skyhost Cloud 2025-07,51119.35
+2025-07-28,2025-07,5000,Hosting and infrastructure,cogs,Engineering,EdgeCDN Networks,EdgeCDN Networks 2025-07,11221.32
+2025-07-28,2025-07,5100,Services delivery,cogs,Services,Services team payroll,Services team payroll 2025-07,42515.33
+2025-07-28,2025-07,5100,Services delivery,cogs,Services,Delivery partners,Delivery partners 2025-07,18220.86
+2025-07-28,2025-07,5200,Customer support,cogs,Support,Support team payroll,Support team payroll 2025-07,30025.28
+2025-07-28,2025-07,5200,Customer support,cogs,Support,HelpDesk Pro,HelpDesk Pro 2025-07,5298.58
+2025-07-28,2025-07,6000,Salaries,opex,Sales,Payroll,Sales payroll 2025-07,57714.17
+2025-07-28,2025-07,6050,Payroll taxes and benefits,opex,Sales,Payroll,Sales taxes and benefits 2025-07,12697.12
+2025-07-28,2025-07,6000,Salaries,opex,Marketing,Payroll,Marketing payroll 2025-07,27343.08
+2025-07-28,2025-07,6050,Payroll taxes and benefits,opex,Marketing,Payroll,Marketing taxes and benefits 2025-07,6015.48
+2025-07-28,2025-07,6000,Salaries,opex,Engineering,Payroll,Engineering payroll 2025-07,104357.14
+2025-07-28,2025-07,6050,Payroll taxes and benefits,opex,Engineering,Payroll,Engineering taxes and benefits 2025-07,22958.57
+2025-07-28,2025-07,6000,Salaries,opex,G&A,Payroll,G&A payroll 2025-07,33780.66
+2025-07-28,2025-07,6050,Payroll taxes and benefits,opex,G&A,Payroll,G&A taxes and benefits 2025-07,7431.75
+2025-07-28,2025-07,6200,Contractors,opex,Engineering,Kestrel Dev Partners,Kestrel Dev Partners 2025-07,13852.67
+2025-07-28,2025-07,6200,Contractors,opex,Engineering,Freelance engineers,Freelance engineers 2025-07,9235.12
+2025-07-28,2025-07,6300,Software subscriptions,opex,G&A,CloudCRM Inc.,CloudCRM Inc. 2025-07,13389.69
+2025-07-28,2025-07,6300,Software subscriptions,opex,G&A,OfficeSuite Online,OfficeSuite Online 2025-07,7438.72
+2025-07-28,2025-07,6300,Software subscriptions,opex,G&A,Ledgerly Accounting,Ledgerly Accounting 2025-07,4463.23
+2025-07-28,2025-07,6300,Software subscriptions,opex,G&A,DesignHub,DesignHub 2025-07,4463.23
+2025-07-28,2025-07,6400,Paid search,opex,Marketing,SearchAds Platform,SearchAds Platform 2025-07,40438.04
+2025-07-28,2025-07,6410,Events and sponsorships,opex,Marketing,Trade show deposits,Trade show deposits 2025-07,5050.33
+2025-07-28,2025-07,6410,Events and sponsorships,opex,Marketing,Event travel,Event travel 2025-07,2164.43
+2025-07-28,2025-07,6420,Content marketing,opex,Marketing,Wordsmith Agency,Wordsmith Agency 2025-07,9039.94
+2025-07-28,2025-07,6420,Content marketing,opex,Marketing,Stock media,Stock media 2025-07,3874.26
+2025-07-28,2025-07,6500,Rent and facilities,opex,G&A,Harborview Properties,Harborview Properties 2025-07,29325.0
+2025-07-28,2025-07,6500,Rent and facilities,opex,G&A,Utilities,Utilities 2025-07,5175.0
+2025-07-28,2025-07,6600,Travel,opex,Sales,Corporate card - travel,Corporate card - travel 2025-07,15279.19
+2025-07-28,2025-07,6700,Professional fees,opex,G&A,Ashford & Lane LLP,Ashford & Lane LLP 2025-07,5462.41
+2025-07-28,2025-07,6700,Professional fees,opex,G&A,Brightline Audit,Brightline Audit 2025-07,4469.24
+2025-08-28,2025-08,4000,Subscription revenue,revenue,,Subscription billing run,Monthly billing 2025-08,574700.72
+2025-08-28,2025-08,4100,Professional services revenue,revenue,,Implementation projects,Services billed 2025-08,74588.69
+2025-08-28,2025-08,5000,Hosting and infrastructure,cogs,Engineering,Skyhost Cloud,Skyhost Cloud 2025-08,52393.95
+2025-08-28,2025-08,5000,Hosting and infrastructure,cogs,Engineering,EdgeCDN Networks,EdgeCDN Networks 2025-08,11501.11
+2025-08-28,2025-08,5100,Services delivery,cogs,Services,Services team payroll,Services team payroll 2025-08,40744.26
+2025-08-28,2025-08,5100,Services delivery,cogs,Services,Delivery partners,Delivery partners 2025-08,17461.82
+2025-08-28,2025-08,5200,Customer support,cogs,Support,Support team payroll,Support team payroll 2025-08,31704.45
+2025-08-28,2025-08,5200,Customer support,cogs,Support,HelpDesk Pro,HelpDesk Pro 2025-08,5594.9
+2025-08-28,2025-08,6000,Salaries,opex,Sales,Payroll,Sales payroll 2025-08,59364.1
+2025-08-28,2025-08,6050,Payroll taxes and benefits,opex,Sales,Payroll,Sales taxes and benefits 2025-08,13060.1
+2025-08-28,2025-08,6000,Salaries,opex,Marketing,Payroll,Marketing payroll 2025-08,27676.43
+2025-08-28,2025-08,6050,Payroll taxes and benefits,opex,Marketing,Payroll,Marketing taxes and benefits 2025-08,6088.81
+2025-08-28,2025-08,6000,Salaries,opex,Engineering,Payroll,Engineering payroll 2025-08,106239.74
+2025-08-28,2025-08,6050,Payroll taxes and benefits,opex,Engineering,Payroll,Engineering taxes and benefits 2025-08,23372.74
+2025-08-28,2025-08,6000,Salaries,opex,G&A,Payroll,G&A payroll 2025-08,34694.29
+2025-08-28,2025-08,6050,Payroll taxes and benefits,opex,G&A,Payroll,G&A taxes and benefits 2025-08,7632.74
+2025-08-28,2025-08,6200,Contractors,opex,Engineering,Kestrel Dev Partners,Kestrel Dev Partners 2025-08,15152.42
+2025-08-28,2025-08,6200,Contractors,opex,Engineering,Freelance engineers,Freelance engineers 2025-08,10101.62
+2025-08-28,2025-08,6300,Software subscriptions,opex,G&A,CloudCRM Inc.,CloudCRM Inc. 2025-08,13126.27
+2025-08-28,2025-08,6300,Software subscriptions,opex,G&A,OfficeSuite Online,OfficeSuite Online 2025-08,7292.37
+2025-08-28,2025-08,6300,Software subscriptions,opex,G&A,Ledgerly Accounting,Ledgerly Accounting 2025-08,4375.42
+2025-08-28,2025-08,6300,Software subscriptions,opex,G&A,DesignHub,DesignHub 2025-08,4375.43
+2025-08-28,2025-08,6400,Paid search,opex,Marketing,SearchAds Platform,SearchAds Platform 2025-08,40617.89
+2025-08-28,2025-08,6410,Events and sponsorships,opex,Marketing,Trade show deposits,Trade show deposits 2025-08,6065.59
+2025-08-28,2025-08,6410,Events and sponsorships,opex,Marketing,Event travel,Event travel 2025-08,2599.54
+2025-08-28,2025-08,6420,Content marketing,opex,Marketing,Wordsmith Agency,Wordsmith Agency 2025-08,10258.6
+2025-08-28,2025-08,6420,Content marketing,opex,Marketing,Stock media,Stock media 2025-08,4396.55
+2025-08-28,2025-08,6500,Rent and facilities,opex,G&A,Harborview Properties,Harborview Properties 2025-08,29325.0
+2025-08-28,2025-08,6500,Rent and facilities,opex,G&A,Utilities,Utilities 2025-08,5175.0
+2025-08-28,2025-08,6600,Travel,opex,Sales,Corporate card - travel,Corporate card - travel 2025-08,16512.29
+2025-08-28,2025-08,6700,Professional fees,opex,G&A,Ashford & Lane LLP,Ashford & Lane LLP 2025-08,5103.29
+2025-08-28,2025-08,6700,Professional fees,opex,G&A,Brightline Audit,Brightline Audit 2025-08,4175.42
+2025-09-28,2025-09,4000,Subscription revenue,revenue,,Subscription billing run,Monthly billing 2025-09,588583.62
+2025-09-28,2025-09,4100,Professional services revenue,revenue,,Implementation projects,Services billed 2025-09,81810.46
+2025-09-28,2025-09,5000,Hosting and infrastructure,cogs,Engineering,Skyhost Cloud,Skyhost Cloud 2025-09,55177.37
+2025-09-28,2025-09,5000,Hosting and infrastructure,cogs,Engineering,EdgeCDN Networks,EdgeCDN Networks 2025-09,12112.11
+2025-09-28,2025-09,5100,Services delivery,cogs,Services,Services team payroll,Services team payroll 2025-09,35064.1
+2025-09-28,2025-09,5100,Services delivery,cogs,Services,Delivery partners,Delivery partners 2025-09,15027.47
+2025-09-28,2025-09,5200,Customer support,cogs,Support,Support team payroll,Support team payroll 2025-09,30820.58
+2025-09-28,2025-09,5200,Customer support,cogs,Support,HelpDesk Pro,HelpDesk Pro 2025-09,5438.93
+2025-09-28,2025-09,6000,Salaries,opex,Sales,Payroll,Sales payroll 2025-09,57396.49
+2025-09-28,2025-09,6050,Payroll taxes and benefits,opex,Sales,Payroll,Sales taxes and benefits 2025-09,12627.23
+2025-09-28,2025-09,6000,Salaries,opex,Marketing,Payroll,Marketing payroll 2025-09,27756.29
+2025-09-28,2025-09,6050,Payroll taxes and benefits,opex,Marketing,Payroll,Marketing taxes and benefits 2025-09,6106.38
+2025-09-28,2025-09,6000,Salaries,opex,Engineering,Payroll,Engineering payroll 2025-09,107317.19
+2025-09-28,2025-09,6050,Payroll taxes and benefits,opex,Engineering,Payroll,Engineering taxes and benefits 2025-09,23609.78
+2025-09-28,2025-09,6000,Salaries,opex,G&A,Payroll,G&A payroll 2025-09,33990.56
+2025-09-28,2025-09,6050,Payroll taxes and benefits,opex,G&A,Payroll,G&A taxes and benefits 2025-09,7477.92
+2025-09-28,2025-09,6200,Contractors,opex,Engineering,Kestrel Dev Partners,Kestrel Dev Partners 2025-09,14241.26
+2025-09-28,2025-09,6200,Contractors,opex,Engineering,Freelance engineers,Freelance engineers 2025-09,9494.17
+2025-09-28,2025-09,6300,Software subscriptions,opex,G&A,CloudCRM Inc.,CloudCRM Inc. 2025-09,13242.51
+2025-09-28,2025-09,6300,Software subscriptions,opex,G&A,OfficeSuite Online,OfficeSuite Online 2025-09,7356.95
+2025-09-28,2025-09,6300,Software subscriptions,opex,G&A,Ledgerly Accounting,Ledgerly Accounting 2025-09,4414.17
+2025-09-28,2025-09,6300,Software subscriptions,opex,G&A,DesignHub,DesignHub 2025-09,4414.16
+2025-09-28,2025-09,6400,Paid search,opex,Marketing,SearchAds Platform,SearchAds Platform 2025-09,39455.84
+2025-09-28,2025-09,6410,Events and sponsorships,opex,Marketing,Trade show deposits,Trade show deposits 2025-09,40592.08
+2025-09-28,2025-09,6410,Events and sponsorships,opex,Marketing,Event travel,Event travel 2025-09,17396.6
+2025-09-28,2025-09,6420,Content marketing,opex,Marketing,Wordsmith Agency,Wordsmith Agency 2025-09,9924.91
+2025-09-28,2025-09,6420,Content marketing,opex,Marketing,Stock media,Stock media 2025-09,4253.53
+2025-09-28,2025-09,6500,Rent and facilities,opex,G&A,Harborview Properties,Harborview Properties 2025-09,29325.0
+2025-09-28,2025-09,6500,Rent and facilities,opex,G&A,Utilities,Utilities 2025-09,5175.0
+2025-09-28,2025-09,6600,Travel,opex,Sales,Corporate card - travel,Corporate card - travel 2025-09,18438.19
+2025-09-28,2025-09,6700,Professional fees,opex,G&A,Ashford & Lane LLP,Ashford & Lane LLP 2025-09,5808.17
+2025-09-28,2025-09,6700,Professional fees,opex,G&A,Brightline Audit,Brightline Audit 2025-09,4752.14
+2025-10-28,2025-10,4000,Subscription revenue,revenue,,Subscription billing run,Monthly billing 2025-10,590390.03
+2025-10-28,2025-10,4100,Professional services revenue,revenue,,Implementation projects,Services billed 2025-10,79325.67
+2025-10-28,2025-10,5000,Hosting and infrastructure,cogs,Engineering,Skyhost Cloud,Skyhost Cloud 2025-10,56651.99
+2025-10-28,2025-10,5000,Hosting and infrastructure,cogs,Engineering,EdgeCDN Networks,EdgeCDN Networks 2025-10,12435.8
+2025-10-28,2025-10,5100,Services delivery,cogs,Services,Services team payroll,Services team payroll 2025-10,40876.86
+2025-10-28,2025-10,5100,Services delivery,cogs,Services,Delivery partners,Delivery partners 2025-10,17518.65
+2025-10-28,2025-10,5200,Customer support,cogs,Support,Support team payroll,Support team payroll 2025-10,31446.32
+2025-10-28,2025-10,5200,Customer support,cogs,Support,HelpDesk Pro,HelpDesk Pro 2025-10,5549.35
+2025-10-28,2025-10,6000,Salaries,opex,Sales,Payroll,Sales payroll 2025-10,59564.33
+2025-10-28,2025-10,6050,Payroll taxes and benefits,opex,Sales,Payroll,Sales taxes and benefits 2025-10,13104.15
+2025-10-28,2025-10,6000,Salaries,opex,Marketing,Payroll,Marketing payroll 2025-10,27945.43
+2025-10-28,2025-10,6050,Payroll taxes and benefits,opex,Marketing,Payroll,Marketing taxes and benefits 2025-10,6147.99
+2025-10-28,2025-10,6000,Salaries,opex,Engineering,Payroll,Engineering payroll 2025-10,108599.58
+2025-10-28,2025-10,6050,Payroll taxes and benefits,opex,Engineering,Payroll,Engineering taxes and benefits 2025-10,23891.91
+2025-10-28,2025-10,6000,Salaries,opex,G&A,Payroll,G&A payroll 2025-10,34401.25
+2025-10-28,2025-10,6050,Payroll taxes and benefits,opex,G&A,Payroll,G&A taxes and benefits 2025-10,7568.27
+2025-10-28,2025-10,6200,Contractors,opex,Engineering,Kestrel Dev Partners,Kestrel Dev Partners 2025-10,14270.66
+2025-10-28,2025-10,6200,Contractors,opex,Engineering,Freelance engineers,Freelance engineers 2025-10,9513.77
+2025-10-28,2025-10,6300,Software subscriptions,opex,G&A,CloudCRM Inc.,CloudCRM Inc. 2025-10,13188.28
+2025-10-28,2025-10,6300,Software subscriptions,opex,G&A,OfficeSuite Online,OfficeSuite Online 2025-10,7326.82
+2025-10-28,2025-10,6300,Software subscriptions,opex,G&A,Ledgerly Accounting,Ledgerly Accounting 2025-10,4396.09
+2025-10-28,2025-10,6300,Software subscriptions,opex,G&A,DesignHub,DesignHub 2025-10,4396.1
+2025-10-28,2025-10,6400,Paid search,opex,Marketing,SearchAds Platform,SearchAds Platform 2025-10,41103.64
+2025-10-28,2025-10,6410,Events and sponsorships,opex,Marketing,Trade show deposits,Trade show deposits 2025-10,4544.24
+2025-10-28,2025-10,6410,Events and sponsorships,opex,Marketing,Event travel,Event travel 2025-10,1947.53
+2025-10-28,2025-10,6420,Content marketing,opex,Marketing,Wordsmith Agency,Wordsmith Agency 2025-10,9897.68
+2025-10-28,2025-10,6420,Content marketing,opex,Marketing,Stock media,Stock media 2025-10,4241.87
+2025-10-28,2025-10,6500,Rent and facilities,opex,G&A,Harborview Properties,Harborview Properties 2025-10,29325.0
+2025-10-28,2025-10,6500,Rent and facilities,opex,G&A,Utilities,Utilities 2025-10,5175.0
+2025-10-28,2025-10,6600,Travel,opex,Sales,Corporate card - travel,Corporate card - travel 2025-10,16672.62
+2025-10-28,2025-10,6700,Professional fees,opex,G&A,Ashford & Lane LLP,Ashford & Lane LLP 2025-10,5426.64
+2025-10-28,2025-10,6700,Professional fees,opex,G&A,Brightline Audit,Brightline Audit 2025-10,4439.97
+2025-11-28,2025-11,4000,Subscription revenue,revenue,,Subscription billing run,Monthly billing 2025-11,600175.7
+2025-11-28,2025-11,4100,Professional services revenue,revenue,,Implementation projects,Services billed 2025-11,79356.96
+2025-11-28,2025-11,5000,Hosting and infrastructure,cogs,Engineering,Skyhost Cloud,Skyhost Cloud 2025-11,56060.9
+2025-11-28,2025-11,5000,Hosting and infrastructure,cogs,Engineering,EdgeCDN Networks,EdgeCDN Networks 2025-11,12306.05
+2025-11-28,2025-11,5100,Services delivery,cogs,Services,Services team payroll,Services team payroll 2025-11,39587.27
+2025-11-28,2025-11,5100,Services delivery,cogs,Services,Delivery partners,Delivery partners 2025-11,16965.98
+2025-11-28,2025-11,5200,Customer support,cogs,Support,Support team payroll,Support team payroll 2025-11,31115.42
+2025-11-28,2025-11,5200,Customer support,cogs,Support,HelpDesk Pro,HelpDesk Pro 2025-11,5490.96
+2025-11-28,2025-11,6000,Salaries,opex,Sales,Payroll,Sales payroll 2025-11,59253.7
+2025-11-28,2025-11,6050,Payroll taxes and benefits,opex,Sales,Payroll,Sales taxes and benefits 2025-11,13035.81
+2025-11-28,2025-11,6000,Salaries,opex,Marketing,Payroll,Marketing payroll 2025-11,28263.36
+2025-11-28,2025-11,6050,Payroll taxes and benefits,opex,Marketing,Payroll,Marketing taxes and benefits 2025-11,6217.94
+2025-11-28,2025-11,6000,Salaries,opex,Engineering,Payroll,Engineering payroll 2025-11,106941.69
+2025-11-28,2025-11,6050,Payroll taxes and benefits,opex,Engineering,Payroll,Engineering taxes and benefits 2025-11,23527.17
+2025-11-28,2025-11,6000,Salaries,opex,G&A,Payroll,G&A payroll 2025-11,34883.76
+2025-11-28,2025-11,6050,Payroll taxes and benefits,opex,G&A,Payroll,G&A taxes and benefits 2025-11,7674.43
+2025-11-28,2025-11,6200,Contractors,opex,Engineering,Kestrel Dev Partners,Kestrel Dev Partners 2025-11,13644.11
+2025-11-28,2025-11,6200,Contractors,opex,Engineering,Freelance engineers,Freelance engineers 2025-11,9096.07
+2025-11-28,2025-11,6300,Software subscriptions,opex,G&A,CloudCRM Inc.,CloudCRM Inc. 2025-11,13222.32
+2025-11-28,2025-11,6300,Software subscriptions,opex,G&A,OfficeSuite Online,OfficeSuite Online 2025-11,7345.73
+2025-11-28,2025-11,6300,Software subscriptions,opex,G&A,Ledgerly Accounting,Ledgerly Accounting 2025-11,4407.44
+2025-11-28,2025-11,6300,Software subscriptions,opex,G&A,DesignHub,DesignHub 2025-11,4407.44
+2025-11-28,2025-11,6400,Paid search,opex,Marketing,SearchAds Platform,SearchAds Platform 2025-11,42722.28
+2025-11-28,2025-11,6410,Events and sponsorships,opex,Marketing,Trade show deposits,Trade show deposits 2025-11,5680.37
+2025-11-28,2025-11,6410,Events and sponsorships,opex,Marketing,Event travel,Event travel 2025-11,2434.45
+2025-11-28,2025-11,6420,Content marketing,opex,Marketing,Wordsmith Agency,Wordsmith Agency 2025-11,10207.81
+2025-11-28,2025-11,6420,Content marketing,opex,Marketing,Stock media,Stock media 2025-11,4374.78
+2025-11-28,2025-11,6500,Rent and facilities,opex,G&A,Harborview Properties,Harborview Properties 2025-11,29325.0
+2025-11-28,2025-11,6500,Rent and facilities,opex,G&A,Utilities,Utilities 2025-11,5175.0
+2025-11-28,2025-11,6600,Travel,opex,Sales,Corporate card - travel,Corporate card - travel 2025-11,18519.62
+2025-11-28,2025-11,6700,Professional fees,opex,G&A,Ashford & Lane LLP,Ashford & Lane LLP 2025-11,6569.23
+2025-11-28,2025-11,6700,Professional fees,opex,G&A,Brightline Audit,Brightline Audit 2025-11,5374.82
+2025-12-28,2025-12,4000,Subscription revenue,revenue,,Subscription billing run,Monthly billing 2025-12,611080.45
+2025-12-28,2025-12,4100,Professional services revenue,revenue,,Implementation projects,Services billed 2025-12,82231.26
+2025-12-28,2025-12,5000,Hosting and infrastructure,cogs,Engineering,Skyhost Cloud,Skyhost Cloud 2025-12,55550.18
+2025-12-28,2025-12,5000,Hosting and infrastructure,cogs,Engineering,EdgeCDN Networks,EdgeCDN Networks 2025-12,12193.94
+2025-12-28,2025-12,5100,Services delivery,cogs,Services,Services team payroll,Services team payroll 2025-12,42430.17
+2025-12-28,2025-12,5100,Services delivery,cogs,Services,Delivery partners,Delivery partners 2025-12,18184.36
+2025-12-28,2025-12,5200,Customer support,cogs,Support,Support team payroll,Support team payroll 2025-12,34043.77
+2025-12-28,2025-12,5200,Customer support,cogs,Support,HelpDesk Pro,HelpDesk Pro 2025-12,6007.72
+2025-12-28,2025-12,6000,Salaries,opex,Sales,Payroll,Sales payroll 2025-12,59599.29
+2025-12-28,2025-12,6050,Payroll taxes and benefits,opex,Sales,Payroll,Sales taxes and benefits 2025-12,13111.84
+2025-12-28,2025-12,6000,Salaries,opex,Marketing,Payroll,Marketing payroll 2025-12,28674.4
+2025-12-28,2025-12,6050,Payroll taxes and benefits,opex,Marketing,Payroll,Marketing taxes and benefits 2025-12,6308.37
+2025-12-28,2025-12,6000,Salaries,opex,Engineering,Payroll,Engineering payroll 2025-12,108506.09
+2025-12-28,2025-12,6050,Payroll taxes and benefits,opex,Engineering,Payroll,Engineering taxes and benefits 2025-12,23871.34
+2025-12-28,2025-12,6000,Salaries,opex,G&A,Payroll,G&A payroll 2025-12,34433.4
+2025-12-28,2025-12,6050,Payroll taxes and benefits,opex,G&A,Payroll,G&A taxes and benefits 2025-12,7575.35
+2025-12-28,2025-12,6200,Contractors,opex,Engineering,Kestrel Dev Partners,Kestrel Dev Partners 2025-12,13434.35
+2025-12-28,2025-12,6200,Contractors,opex,Engineering,Freelance engineers,Freelance engineers 2025-12,8956.24
+2025-12-28,2025-12,6300,Software subscriptions,opex,G&A,CloudCRM Inc.,CloudCRM Inc. 2025-12,13256.11
+2025-12-28,2025-12,6300,Software subscriptions,opex,G&A,OfficeSuite Online,OfficeSuite Online 2025-12,7364.51
+2025-12-28,2025-12,6300,Software subscriptions,opex,G&A,Ledgerly Accounting,Ledgerly Accounting 2025-12,4418.7
+2025-12-28,2025-12,6300,Software subscriptions,opex,G&A,DesignHub,DesignHub 2025-12,4418.71
+2025-12-28,2025-12,6400,Paid search,opex,Marketing,SearchAds Platform,SearchAds Platform 2025-12,43934.11
+2025-12-28,2025-12,6410,Events and sponsorships,opex,Marketing,Trade show deposits,Trade show deposits 2025-12,5875.31
+2025-12-28,2025-12,6410,Events and sponsorships,opex,Marketing,Event travel,Event travel 2025-12,2517.99
+2025-12-28,2025-12,6420,Content marketing,opex,Marketing,Wordsmith Agency,Wordsmith Agency 2025-12,10009.92
+2025-12-28,2025-12,6420,Content marketing,opex,Marketing,Stock media,Stock media 2025-12,4289.96
+2025-12-28,2025-12,6500,Rent and facilities,opex,G&A,Harborview Properties,Harborview Properties 2025-12,29325.0
+2025-12-28,2025-12,6500,Rent and facilities,opex,G&A,Utilities,Utilities 2025-12,5175.0
+2025-12-28,2025-12,6600,Travel,opex,Sales,Corporate card - travel,Corporate card - travel 2025-12,14503.79
+2025-12-28,2025-12,6700,Professional fees,opex,G&A,Ashford & Lane LLP,Ashford & Lane LLP 2025-12,5762.41
+2025-12-28,2025-12,6700,Professional fees,opex,G&A,Brightline Audit,Brightline Audit 2025-12,4714.7
+2026-01-28,2026-01,4000,Subscription revenue,revenue,,Subscription billing run,Monthly billing 2026-01,618765.17
+2026-01-28,2026-01,4100,Professional services revenue,revenue,,Implementation projects,Services billed 2026-01,75197.5
+2026-01-28,2026-01,5000,Hosting and infrastructure,cogs,Engineering,Skyhost Cloud,Skyhost Cloud 2026-01,59259.64
+2026-01-28,2026-01,5000,Hosting and infrastructure,cogs,Engineering,EdgeCDN Networks,EdgeCDN Networks 2026-01,13008.21
+2026-01-28,2026-01,5100,Services delivery,cogs,Services,Services team payroll,Services team payroll 2026-01,44738.93
+2026-01-28,2026-01,5100,Services delivery,cogs,Services,Delivery partners,Delivery partners 2026-01,19173.83
+2026-01-28,2026-01,5200,Customer support,cogs,Support,Support team payroll,Support team payroll 2026-01,30960.58
+2026-01-28,2026-01,5200,Customer support,cogs,Support,HelpDesk Pro,HelpDesk Pro 2026-01,5463.63
+2026-01-28,2026-01,6000,Salaries,opex,Sales,Payroll,Sales payroll 2026-01,60886.7
+2026-01-28,2026-01,6050,Payroll taxes and benefits,opex,Sales,Payroll,Sales taxes and benefits 2026-01,13395.07
+2026-01-28,2026-01,6000,Salaries,opex,Marketing,Payroll,Marketing payroll 2026-01,28527.32
+2026-01-28,2026-01,6050,Payroll taxes and benefits,opex,Marketing,Payroll,Marketing taxes and benefits 2026-01,6276.01
+2026-01-28,2026-01,6000,Salaries,opex,Engineering,Payroll,Engineering payroll 2026-01,110253.72
+2026-01-28,2026-01,6050,Payroll taxes and benefits,opex,Engineering,Payroll,Engineering taxes and benefits 2026-01,24255.82
+2026-01-28,2026-01,6000,Salaries,opex,G&A,Payroll,G&A payroll 2026-01,34672.06
+2026-01-28,2026-01,6050,Payroll taxes and benefits,opex,G&A,Payroll,G&A taxes and benefits 2026-01,7627.85
+2026-01-28,2026-01,6200,Contractors,opex,Engineering,Kestrel Dev Partners,Kestrel Dev Partners 2026-01,14534.24
+2026-01-28,2026-01,6200,Contractors,opex,Engineering,Freelance engineers,Freelance engineers 2026-01,9689.49
+2026-01-28,2026-01,6300,Software subscriptions,opex,G&A,CloudCRM Inc.,CloudCRM Inc. 2026-01,13494.2
+2026-01-28,2026-01,6300,Software subscriptions,opex,G&A,OfficeSuite Online,OfficeSuite Online 2026-01,7496.78
+2026-01-28,2026-01,6300,Software subscriptions,opex,G&A,Ledgerly Accounting,Ledgerly Accounting 2026-01,4498.07
+2026-01-28,2026-01,6300,Software subscriptions,opex,G&A,DesignHub,DesignHub 2026-01,4498.07
+2026-01-28,2026-01,6400,Paid search,opex,Marketing,SearchAds Platform,SearchAds Platform 2026-01,43628.67
+2026-01-28,2026-01,6410,Events and sponsorships,opex,Marketing,Trade show deposits,Trade show deposits 2026-01,4832.12
+2026-01-28,2026-01,6410,Events and sponsorships,opex,Marketing,Event travel,Event travel 2026-01,2070.91
+2026-01-28,2026-01,6420,Content marketing,opex,Marketing,Wordsmith Agency,Wordsmith Agency 2026-01,9536.41
+2026-01-28,2026-01,6420,Content marketing,opex,Marketing,Stock media,Stock media 2026-01,4087.04
+2026-01-28,2026-01,6500,Rent and facilities,opex,G&A,Harborview Properties,Harborview Properties 2026-01,30770.0
+2026-01-28,2026-01,6500,Rent and facilities,opex,G&A,Utilities,Utilities 2026-01,5430.0
+2026-01-28,2026-01,6600,Travel,opex,Sales,Corporate card - travel,Corporate card - travel 2026-01,15809.3
+2026-01-28,2026-01,6700,Professional fees,opex,G&A,Ashford & Lane LLP,Ashford & Lane LLP 2026-01,5502.04
+2026-01-28,2026-01,6700,Professional fees,opex,G&A,Brightline Audit,Brightline Audit 2026-01,4501.67
+2026-02-28,2026-02,4000,Subscription revenue,revenue,,Subscription billing run,Monthly billing 2026-02,628726.8
+2026-02-28,2026-02,4100,Professional services revenue,revenue,,Implementation projects,Services billed 2026-02,80494.22
+2026-02-28,2026-02,5000,Hosting and infrastructure,cogs,Engineering,Skyhost Cloud,Skyhost Cloud 2026-02,57905.55
+2026-02-28,2026-02,5000,Hosting and infrastructure,cogs,Engineering,EdgeCDN Networks,EdgeCDN Networks 2026-02,12710.98
+2026-02-28,2026-02,5100,Services delivery,cogs,Services,Services team payroll,Services team payroll 2026-02,46449.38
+2026-02-28,2026-02,5100,Services delivery,cogs,Services,Delivery partners,Delivery partners 2026-02,19906.87
+2026-02-28,2026-02,5200,Customer support,cogs,Support,Support team payroll,Support team payroll 2026-02,33545.22
+2026-02-28,2026-02,5200,Customer support,cogs,Support,HelpDesk Pro,HelpDesk Pro 2026-02,5919.74
+2026-02-28,2026-02,6000,Salaries,opex,Sales,Payroll,Sales payroll 2026-02,61060.67
+2026-02-28,2026-02,6050,Payroll taxes and benefits,opex,Sales,Payroll,Sales taxes and benefits 2026-02,13433.35
+2026-02-28,2026-02,6000,Salaries,opex,Marketing,Payroll,Marketing payroll 2026-02,29044.84
+2026-02-28,2026-02,6050,Payroll taxes and benefits,opex,Marketing,Payroll,Marketing taxes and benefits 2026-02,6389.86
+2026-02-28,2026-02,6000,Salaries,opex,Engineering,Payroll,Engineering payroll 2026-02,112545.51
+2026-02-28,2026-02,6050,Payroll taxes and benefits,opex,Engineering,Payroll,Engineering taxes and benefits 2026-02,24760.01
+2026-02-28,2026-02,6000,Salaries,opex,G&A,Payroll,G&A payroll 2026-02,35172.07
+2026-02-28,2026-02,6050,Payroll taxes and benefits,opex,G&A,Payroll,G&A taxes and benefits 2026-02,7737.86
+2026-02-28,2026-02,6200,Contractors,opex,Engineering,Kestrel Dev Partners,Kestrel Dev Partners 2026-02,15764.61
+2026-02-28,2026-02,6200,Contractors,opex,Engineering,Freelance engineers,Freelance engineers 2026-02,10509.74
+2026-02-28,2026-02,6300,Software subscriptions,opex,G&A,CloudCRM Inc.,CloudCRM Inc. 2026-02,13292.16
+2026-02-28,2026-02,6300,Software subscriptions,opex,G&A,OfficeSuite Online,OfficeSuite Online 2026-02,7384.53
+2026-02-28,2026-02,6300,Software subscriptions,opex,G&A,Ledgerly Accounting,Ledgerly Accounting 2026-02,4430.72
+2026-02-28,2026-02,6300,Software subscriptions,opex,G&A,DesignHub,DesignHub 2026-02,4430.73
+2026-02-28,2026-02,6400,Paid search,opex,Marketing,SearchAds Platform,SearchAds Platform 2026-02,41767.75
+2026-02-28,2026-02,6410,Events and sponsorships,opex,Marketing,Trade show deposits,Trade show deposits 2026-02,9918.35
+2026-02-28,2026-02,6410,Events and sponsorships,opex,Marketing,Event travel,Event travel 2026-02,4250.72
+2026-02-28,2026-02,6420,Content marketing,opex,Marketing,Wordsmith Agency,Wordsmith Agency 2026-02,10155.1
+2026-02-28,2026-02,6420,Content marketing,opex,Marketing,Stock media,Stock media 2026-02,4352.18
+2026-02-28,2026-02,6500,Rent and facilities,opex,G&A,Harborview Properties,Harborview Properties 2026-02,30770.0
+2026-02-28,2026-02,6500,Rent and facilities,opex,G&A,Utilities,Utilities 2026-02,5430.0
+2026-02-28,2026-02,6600,Travel,opex,Sales,Corporate card - travel,Corporate card - travel 2026-02,16848.42
+2026-02-28,2026-02,6700,Professional fees,opex,G&A,Ashford & Lane LLP,Ashford & Lane LLP 2026-02,5214.92
+2026-02-28,2026-02,6700,Professional fees,opex,G&A,Brightline Audit,Brightline Audit 2026-02,4266.76
+2026-03-28,2026-03,4000,Subscription revenue,revenue,,Subscription billing run,Monthly billing 2026-03,636389.19
+2026-03-28,2026-03,4100,Professional services revenue,revenue,,Implementation projects,Services billed 2026-03,77155.29
+2026-03-28,2026-03,5000,Hosting and infrastructure,cogs,Engineering,Skyhost Cloud,Skyhost Cloud 2026-03,58211.03
+2026-03-28,2026-03,5000,Hosting and infrastructure,cogs,Engineering,EdgeCDN Networks,EdgeCDN Networks 2026-03,12778.03
+2026-03-28,2026-03,5100,Services delivery,cogs,Services,Services team payroll,Services team payroll 2026-03,43034.16
+2026-03-28,2026-03,5100,Services delivery,cogs,Services,Delivery partners,Delivery partners 2026-03,18443.21
+2026-03-28,2026-03,5200,Customer support,cogs,Support,Support team payroll,Support team payroll 2026-03,32862.06
+2026-03-28,2026-03,5200,Customer support,cogs,Support,HelpDesk Pro,HelpDesk Pro 2026-03,5799.19
+2026-03-28,2026-03,6000,Salaries,opex,Sales,Payroll,Sales payroll 2026-03,61393.19
+2026-03-28,2026-03,6050,Payroll taxes and benefits,opex,Sales,Payroll,Sales taxes and benefits 2026-03,13506.5
+2026-03-28,2026-03,6000,Salaries,opex,Marketing,Payroll,Marketing payroll 2026-03,29628.96
+2026-03-28,2026-03,6050,Payroll taxes and benefits,opex,Marketing,Payroll,Marketing taxes and benefits 2026-03,6518.37
+2026-03-28,2026-03,6000,Salaries,opex,Engineering,Payroll,Engineering payroll 2026-03,110699.78
+2026-03-28,2026-03,6050,Payroll taxes and benefits,opex,Engineering,Payroll,Engineering taxes and benefits 2026-03,24353.95
+2026-03-28,2026-03,6000,Salaries,opex,G&A,Payroll,G&A payroll 2026-03,35714.88
+2026-03-28,2026-03,6050,Payroll taxes and benefits,opex,G&A,Payroll,G&A taxes and benefits 2026-03,7857.27
+2026-03-28,2026-03,6200,Contractors,opex,Engineering,Kestrel Dev Partners,Kestrel Dev Partners 2026-03,14622.07
+2026-03-28,2026-03,6200,Contractors,opex,Engineering,Freelance engineers,Freelance engineers 2026-03,9748.04
+2026-03-28,2026-03,6300,Software subscriptions,opex,G&A,CloudCRM Inc.,CloudCRM Inc. 2026-03,13092.21
+2026-03-28,2026-03,6300,Software subscriptions,opex,G&A,OfficeSuite Online,OfficeSuite Online 2026-03,7273.45
+2026-03-28,2026-03,6300,Software subscriptions,opex,G&A,Ledgerly Accounting,Ledgerly Accounting 2026-03,4364.07
+2026-03-28,2026-03,6300,Software subscriptions,opex,G&A,DesignHub,DesignHub 2026-03,4364.07
+2026-03-28,2026-03,6400,Paid search,opex,Marketing,SearchAds Platform,SearchAds Platform 2026-03,45545.35
+2026-03-28,2026-03,6410,Events and sponsorships,opex,Marketing,Trade show deposits,Trade show deposits 2026-03,27582.16
+2026-03-28,2026-03,6410,Events and sponsorships,opex,Marketing,Event travel,Event travel 2026-03,11820.93
+2026-03-28,2026-03,6420,Content marketing,opex,Marketing,Wordsmith Agency,Wordsmith Agency 2026-03,10415.57
+2026-03-28,2026-03,6420,Content marketing,opex,Marketing,Stock media,Stock media 2026-03,4463.81
+2026-03-28,2026-03,6500,Rent and facilities,opex,G&A,Harborview Properties,Harborview Properties 2026-03,30770.0
+2026-03-28,2026-03,6500,Rent and facilities,opex,G&A,Utilities,Utilities 2026-03,5430.0
+2026-03-28,2026-03,6600,Travel,opex,Sales,Corporate card - travel,Corporate card - travel 2026-03,14604.38
+2026-03-28,2026-03,6700,Professional fees,opex,G&A,Ashford & Lane LLP,Ashford & Lane LLP 2026-03,21514.77
+2026-03-28,2026-03,6700,Professional fees,opex,G&A,Brightline Audit,Brightline Audit 2026-03,17602.99
+2026-04-28,2026-04,4000,Subscription revenue,revenue,,Subscription billing run,Monthly billing 2026-04,645771.83
+2026-04-28,2026-04,4100,Professional services revenue,revenue,,Implementation projects,Services billed 2026-04,79470.45
+2026-04-28,2026-04,5000,Hosting and infrastructure,cogs,Engineering,Skyhost Cloud,Skyhost Cloud 2026-04,58754.66
+2026-04-28,2026-04,5000,Hosting and infrastructure,cogs,Engineering,EdgeCDN Networks,EdgeCDN Networks 2026-04,12897.36
+2026-04-28,2026-04,5100,Services delivery,cogs,Services,Services team payroll,Services team payroll 2026-04,42284.43
+2026-04-28,2026-04,5100,Services delivery,cogs,Services,Delivery partners,Delivery partners 2026-04,18121.9
+2026-04-28,2026-04,5200,Customer support,cogs,Support,Support team payroll,Support team payroll 2026-04,33251.26
+2026-04-28,2026-04,5200,Customer support,cogs,Support,HelpDesk Pro,HelpDesk Pro 2026-04,5867.87
+2026-04-28,2026-04,6000,Salaries,opex,Sales,Payroll,Sales payroll 2026-04,62292.78
+2026-04-28,2026-04,6050,Payroll taxes and benefits,opex,Sales,Payroll,Sales taxes and benefits 2026-04,13704.41
+2026-04-28,2026-04,6000,Salaries,opex,Marketing,Payroll,Marketing payroll 2026-04,28921.68
+2026-04-28,2026-04,6050,Payroll taxes and benefits,opex,Marketing,Payroll,Marketing taxes and benefits 2026-04,6362.77
+2026-04-28,2026-04,6000,Salaries,opex,Engineering,Payroll,Engineering payroll 2026-04,113180.89
+2026-04-28,2026-04,6050,Payroll taxes and benefits,opex,Engineering,Payroll,Engineering taxes and benefits 2026-04,24899.8
+2026-04-28,2026-04,6000,Salaries,opex,G&A,Payroll,G&A payroll 2026-04,35730.55
+2026-04-28,2026-04,6050,Payroll taxes and benefits,opex,G&A,Payroll,G&A taxes and benefits 2026-04,7860.72
+2026-04-28,2026-04,6200,Contractors,opex,Engineering,Kestrel Dev Partners,Kestrel Dev Partners 2026-04,18742.29
+2026-04-28,2026-04,6200,Contractors,opex,Engineering,Freelance engineers,Freelance engineers 2026-04,12494.86
+2026-04-28,2026-04,6300,Software subscriptions,opex,G&A,CloudCRM Inc.,CloudCRM Inc. 2026-04,13548.21
+2026-04-28,2026-04,6300,Software subscriptions,opex,G&A,OfficeSuite Online,OfficeSuite Online 2026-04,7526.78
+2026-04-28,2026-04,6300,Software subscriptions,opex,G&A,Ledgerly Accounting,Ledgerly Accounting 2026-04,4516.07
+2026-04-28,2026-04,6300,Software subscriptions,opex,G&A,DesignHub,DesignHub 2026-04,4516.08
+2026-04-28,2026-04,6400,Paid search,opex,Marketing,SearchAds Platform,SearchAds Platform 2026-04,42182.72
+2026-04-28,2026-04,6410,Events and sponsorships,opex,Marketing,Trade show deposits,Trade show deposits 2026-04,4499.33
+2026-04-28,2026-04,6410,Events and sponsorships,opex,Marketing,Event travel,Event travel 2026-04,1928.28
+2026-04-28,2026-04,6420,Content marketing,opex,Marketing,Wordsmith Agency,Wordsmith Agency 2026-04,10420.05
+2026-04-28,2026-04,6420,Content marketing,opex,Marketing,Stock media,Stock media 2026-04,4465.74
+2026-04-28,2026-04,6500,Rent and facilities,opex,G&A,Harborview Properties,Harborview Properties 2026-04,30770.0
+2026-04-28,2026-04,6500,Rent and facilities,opex,G&A,Utilities,Utilities 2026-04,5430.0
+2026-04-28,2026-04,6600,Travel,opex,Sales,Corporate card - travel,Corporate card - travel 2026-04,18337.15
+2026-04-28,2026-04,6700,Professional fees,opex,G&A,Ashford & Lane LLP,Ashford & Lane LLP 2026-04,7643.92
+2026-04-28,2026-04,6700,Professional fees,opex,G&A,Brightline Audit,Brightline Audit 2026-04,6254.12
+2026-05-28,2026-05,4000,Subscription revenue,revenue,,Subscription billing run,Monthly billing 2026-05,654775.78
+2026-05-28,2026-05,4100,Professional services revenue,revenue,,Implementation projects,Services billed 2026-05,80857.24
+2026-05-28,2026-05,5000,Hosting and infrastructure,cogs,Engineering,Skyhost Cloud,Skyhost Cloud 2026-05,59701.36
+2026-05-28,2026-05,5000,Hosting and infrastructure,cogs,Engineering,EdgeCDN Networks,EdgeCDN Networks 2026-05,13105.18
+2026-05-28,2026-05,5100,Services delivery,cogs,Services,Services team payroll,Services team payroll 2026-05,44019.63
+2026-05-28,2026-05,5100,Services delivery,cogs,Services,Delivery partners,Delivery partners 2026-05,18865.56
+2026-05-28,2026-05,5200,Customer support,cogs,Support,Support team payroll,Support team payroll 2026-05,35460.38
+2026-05-28,2026-05,5200,Customer support,cogs,Support,HelpDesk Pro,HelpDesk Pro 2026-05,6257.71
+2026-05-28,2026-05,6000,Salaries,opex,Sales,Payroll,Sales payroll 2026-05,63497.86
+2026-05-28,2026-05,6050,Payroll taxes and benefits,opex,Sales,Payroll,Sales taxes and benefits 2026-05,13969.53
+2026-05-28,2026-05,6000,Salaries,opex,Marketing,Payroll,Marketing payroll 2026-05,29693.14
+2026-05-28,2026-05,6050,Payroll taxes and benefits,opex,Marketing,Payroll,Marketing taxes and benefits 2026-05,6532.49
+2026-05-28,2026-05,6000,Salaries,opex,Engineering,Payroll,Engineering payroll 2026-05,112061.51
+2026-05-28,2026-05,6050,Payroll taxes and benefits,opex,Engineering,Payroll,Engineering taxes and benefits 2026-05,24653.53
+2026-05-28,2026-05,6000,Salaries,opex,G&A,Payroll,G&A payroll 2026-05,37020.23
+2026-05-28,2026-05,6050,Payroll taxes and benefits,opex,G&A,Payroll,G&A taxes and benefits 2026-05,8144.45
+2026-05-28,2026-05,6200,Contractors,opex,Engineering,Kestrel Dev Partners,Kestrel Dev Partners 2026-05,19615.8
+2026-05-28,2026-05,6200,Contractors,opex,Engineering,Freelance engineers,Freelance engineers 2026-05,13077.2
+2026-05-28,2026-05,6300,Software subscriptions,opex,G&A,CloudCRM Inc.,CloudCRM Inc. 2026-05,13032.37
+2026-05-28,2026-05,6300,Software subscriptions,opex,G&A,OfficeSuite Online,OfficeSuite Online 2026-05,7240.2
+2026-05-28,2026-05,6300,Software subscriptions,opex,G&A,Ledgerly Accounting,Ledgerly Accounting 2026-05,4344.12
+2026-05-28,2026-05,6300,Software subscriptions,opex,G&A,DesignHub,DesignHub 2026-05,4344.13
+2026-05-28,2026-05,6400,Paid search,opex,Marketing,SearchAds Platform,SearchAds Platform 2026-05,42618.31
+2026-05-28,2026-05,6410,Events and sponsorships,opex,Marketing,Trade show deposits,Trade show deposits 2026-05,5514.52
+2026-05-28,2026-05,6410,Events and sponsorships,opex,Marketing,Event travel,Event travel 2026-05,2363.36
+2026-05-28,2026-05,6420,Content marketing,opex,Marketing,Wordsmith Agency,Wordsmith Agency 2026-05,9765.27
+2026-05-28,2026-05,6420,Content marketing,opex,Marketing,Stock media,Stock media 2026-05,4185.12
+2026-05-28,2026-05,6500,Rent and facilities,opex,G&A,Harborview Properties,Harborview Properties 2026-05,30770.0
+2026-05-28,2026-05,6500,Rent and facilities,opex,G&A,Utilities,Utilities 2026-05,5430.0
+2026-05-28,2026-05,6600,Travel,opex,Sales,Corporate card - travel,Corporate card - travel 2026-05,13825.07
+2026-05-28,2026-05,6700,Professional fees,opex,G&A,Ashford & Lane LLP,Ashford & Lane LLP 2026-05,6304.13
+2026-05-28,2026-05,6700,Professional fees,opex,G&A,Brightline Audit,Brightline Audit 2026-05,5157.92
+2026-06-28,2026-06,4000,Subscription revenue,revenue,,Subscription billing run,Monthly billing 2026-06,664801.59
+2026-06-28,2026-06,4100,Professional services revenue,revenue,,Implementation projects,Services billed 2026-06,81941.95
+2026-06-28,2026-06,5000,Hosting and infrastructure,cogs,Engineering,Skyhost Cloud,Skyhost Cloud 2026-06,60066.17
+2026-06-28,2026-06,5000,Hosting and infrastructure,cogs,Engineering,EdgeCDN Networks,EdgeCDN Networks 2026-06,13185.26
+2026-06-28,2026-06,5100,Services delivery,cogs,Services,Services team payroll,Services team payroll 2026-06,36776.91
+2026-06-28,2026-06,5100,Services delivery,cogs,Services,Delivery partners,Delivery partners 2026-06,15761.53
+2026-06-28,2026-06,5200,Customer support,cogs,Support,Support team payroll,Support team payroll 2026-06,34716.35
+2026-06-28,2026-06,5200,Customer support,cogs,Support,HelpDesk Pro,HelpDesk Pro 2026-06,6126.42
+2026-06-28,2026-06,6000,Salaries,opex,Sales,Payroll,Sales payroll 2026-06,62585.41
+2026-06-28,2026-06,6050,Payroll taxes and benefits,opex,Sales,Payroll,Sales taxes and benefits 2026-06,13768.79
+2026-06-28,2026-06,6000,Salaries,opex,Marketing,Payroll,Marketing payroll 2026-06,29926.43
+2026-06-28,2026-06,6050,Payroll taxes and benefits,opex,Marketing,Payroll,Marketing taxes and benefits 2026-06,6583.81
+2026-06-28,2026-06,6000,Salaries,opex,Engineering,Payroll,Engineering payroll 2026-06,113191.96
+2026-06-28,2026-06,6050,Payroll taxes and benefits,opex,Engineering,Payroll,Engineering taxes and benefits 2026-06,24902.23
+2026-06-28,2026-06,6000,Salaries,opex,G&A,Payroll,G&A payroll 2026-06,37729.22
+2026-06-28,2026-06,6050,Payroll taxes and benefits,opex,G&A,Payroll,G&A taxes and benefits 2026-06,8300.43
+2026-06-28,2026-06,6200,Contractors,opex,Engineering,Kestrel Dev Partners,Kestrel Dev Partners 2026-06,15759.44
+2026-06-28,2026-06,6200,Contractors,opex,Engineering,Freelance engineers,Freelance engineers 2026-06,10506.3
+2026-06-28,2026-06,6300,Software subscriptions,opex,G&A,CloudCRM Inc.,CloudCRM Inc. 2026-06,13616.31
+2026-06-28,2026-06,6300,Software subscriptions,opex,G&A,OfficeSuite Online,OfficeSuite Online 2026-06,7564.62
+2026-06-28,2026-06,6300,Software subscriptions,opex,G&A,Ledgerly Accounting,Ledgerly Accounting 2026-06,4538.77
+2026-06-28,2026-06,6300,Software subscriptions,opex,G&A,DesignHub,DesignHub 2026-06,4538.77
+2026-06-28,2026-06,6400,Paid search,opex,Marketing,SearchAds Platform,SearchAds Platform 2026-06,47308.95
+2026-06-28,2026-06,6410,Events and sponsorships,opex,Marketing,Trade show deposits,Trade show deposits 2026-06,8546.03
+2026-06-28,2026-06,6410,Events and sponsorships,opex,Marketing,Event travel,Event travel 2026-06,3662.58
+2026-06-28,2026-06,6420,Content marketing,opex,Marketing,Wordsmith Agency,Wordsmith Agency 2026-06,9938.49
+2026-06-28,2026-06,6420,Content marketing,opex,Marketing,Stock media,Stock media 2026-06,4259.36
+2026-06-28,2026-06,6500,Rent and facilities,opex,G&A,Harborview Properties,Harborview Properties 2026-06,30770.0
+2026-06-28,2026-06,6500,Rent and facilities,opex,G&A,Utilities,Utilities 2026-06,5430.0
+2026-06-28,2026-06,6600,Travel,opex,Sales,Corporate card - travel,Corporate card - travel 2026-06,16738.14
+2026-06-28,2026-06,6700,Professional fees,opex,G&A,Ashford & Lane LLP,Ashford & Lane LLP 2026-06,5038.3
+2026-06-28,2026-06,6700,Professional fees,opex,G&A,Brightline Audit,Brightline Audit 2026-06,4122.24
+2026-07-28,2026-07,4000,Subscription revenue,revenue,,Subscription billing run,Monthly billing 2026-07,673705.04
+2026-07-28,2026-07,4100,Professional services revenue,revenue,,Implementation projects,Services billed 2026-07,78504.78
+2026-07-28,2026-07,5000,Hosting and infrastructure,cogs,Engineering,Skyhost Cloud,Skyhost Cloud 2026-07,65077.87
+2026-07-28,2026-07,5000,Hosting and infrastructure,cogs,Engineering,EdgeCDN Networks,EdgeCDN Networks 2026-07,14285.39
+2026-07-28,2026-07,5100,Services delivery,cogs,Services,Services team payroll,Services team payroll 2026-07,40772.63
+2026-07-28,2026-07,5100,Services delivery,cogs,Services,Delivery partners,Delivery partners 2026-07,17473.98
+2026-07-28,2026-07,5200,Customer support,cogs,Support,Support team payroll,Support team payroll 2026-07,34681.85
+2026-07-28,2026-07,5200,Customer support,cogs,Support,HelpDesk Pro,HelpDesk Pro 2026-07,6120.33
+2026-07-28,2026-07,6000,Salaries,opex,Sales,Payroll,Sales payroll 2026-07,63557.9
+2026-07-28,2026-07,6050,Payroll taxes and benefits,opex,Sales,Payroll,Sales taxes and benefits 2026-07,13982.74
+2026-07-28,2026-07,6000,Salaries,opex,Marketing,Payroll,Marketing payroll 2026-07,30287.17
+2026-07-28,2026-07,6050,Payroll taxes and benefits,opex,Marketing,Payroll,Marketing taxes and benefits 2026-07,6663.18
+2026-07-28,2026-07,6000,Salaries,opex,Engineering,Payroll,Engineering payroll 2026-07,114381.24
+2026-07-28,2026-07,6050,Payroll taxes and benefits,opex,Engineering,Payroll,Engineering taxes and benefits 2026-07,25163.87
+2026-07-28,2026-07,6000,Salaries,opex,G&A,Payroll,G&A payroll 2026-07,37364.81
+2026-07-28,2026-07,6050,Payroll taxes and benefits,opex,G&A,Payroll,G&A taxes and benefits 2026-07,8220.26
+2026-07-28,2026-07,6200,Contractors,opex,Engineering,Kestrel Dev Partners,Kestrel Dev Partners 2026-07,17590.33
+2026-07-28,2026-07,6200,Contractors,opex,Engineering,Freelance engineers,Freelance engineers 2026-07,11726.88
+2026-07-28,2026-07,6300,Software subscriptions,opex,G&A,CloudCRM Inc.,CloudCRM Inc. 2026-07,13383.09
+2026-07-28,2026-07,6300,Software subscriptions,opex,G&A,OfficeSuite Online,OfficeSuite Online 2026-07,7435.05
+2026-07-28,2026-07,6300,Software subscriptions,opex,G&A,Ledgerly Accounting,Ledgerly Accounting 2026-07,4461.03
+2026-07-28,2026-07,6300,Software subscriptions,opex,G&A,DesignHub,DesignHub 2026-07,4461.03
+2026-07-28,2026-07,6400,Paid search,opex,Marketing,SearchAds Platform,SearchAds Platform 2026-07,44655.78
+2026-07-28,2026-07,6410,Events and sponsorships,opex,Marketing,Trade show deposits,Trade show deposits 2026-07,8036.12
+2026-07-28,2026-07,6410,Events and sponsorships,opex,Marketing,Event travel,Event travel 2026-07,3444.05
+2026-07-28,2026-07,6420,Content marketing,opex,Marketing,Wordsmith Agency,Wordsmith Agency 2026-07,10153.58
+2026-07-28,2026-07,6420,Content marketing,opex,Marketing,Stock media,Stock media 2026-07,4351.53
+2026-07-28,2026-07,6500,Rent and facilities,opex,G&A,Harborview Properties,Harborview Properties 2026-07,30770.0
+2026-07-28,2026-07,6500,Rent and facilities,opex,G&A,Utilities,Utilities 2026-07,5430.0
+2026-07-28,2026-07,6600,Travel,opex,Sales,Corporate card - travel,Corporate card - travel 2026-07,16998.28
+2026-07-28,2026-07,6700,Professional fees,opex,G&A,Ashford & Lane LLP,Ashford & Lane LLP 2026-07,6958.85
+2026-07-28,2026-07,6700,Professional fees,opex,G&A,Brightline Audit,Brightline Audit 2026-07,5693.6
+2026-08-28,2026-08,4000,Subscription revenue,revenue,,Subscription billing run,Monthly billing 2026-08,675573.51
+2026-08-28,2026-08,4100,Professional services revenue,revenue,,Implementation projects,Services billed 2026-08,71785.0
+2026-08-28,2026-08,5000,Hosting and infrastructure,cogs,Engineering,Skyhost Cloud,Skyhost Cloud 2026-08,62118.06
+2026-08-28,2026-08,5000,Hosting and infrastructure,cogs,Engineering,EdgeCDN Networks,EdgeCDN Networks 2026-08,13635.67
+2026-08-28,2026-08,5100,Services delivery,cogs,Services,Services team payroll,Services team payroll 2026-08,46753.54
+2026-08-28,2026-08,5100,Services delivery,cogs,Services,Delivery partners,Delivery partners 2026-08,20037.23
+2026-08-28,2026-08,5200,Customer support,cogs,Support,Support team payroll,Support team payroll 2026-08,36847.3
+2026-08-28,2026-08,5200,Customer support,cogs,Support,HelpDesk Pro,HelpDesk Pro 2026-08,6502.46
+2026-08-28,2026-08,6000,Salaries,opex,Sales,Payroll,Sales payroll 2026-08,63087.0
+2026-08-28,2026-08,6050,Payroll taxes and benefits,opex,Sales,Payroll,Sales taxes and benefits 2026-08,13879.14
+2026-08-28,2026-08,6000,Salaries,opex,Marketing,Payroll,Marketing payroll 2026-08,30464.73
+2026-08-28,2026-08,6050,Payroll taxes and benefits,opex,Marketing,Payroll,Marketing taxes and benefits 2026-08,6702.24
+2026-08-28,2026-08,6000,Salaries,opex,Engineering,Payroll,Engineering payroll 2026-08,116885.83
+2026-08-28,2026-08,6050,Payroll taxes and benefits,opex,Engineering,Payroll,Engineering taxes and benefits 2026-08,25714.88
+2026-08-28,2026-08,6000,Salaries,opex,G&A,Payroll,G&A payroll 2026-08,36714.82
+2026-08-28,2026-08,6050,Payroll taxes and benefits,opex,G&A,Payroll,G&A taxes and benefits 2026-08,8077.26
+2026-08-28,2026-08,6200,Contractors,opex,Engineering,Kestrel Dev Partners,Kestrel Dev Partners 2026-08,18023.87
+2026-08-28,2026-08,6200,Contractors,opex,Engineering,Freelance engineers,Freelance engineers 2026-08,12015.91
+2026-08-28,2026-08,6300,Software subscriptions,opex,G&A,CloudCRM Inc.,CloudCRM Inc. 2026-08,13346.56
+2026-08-28,2026-08,6300,Software subscriptions,opex,G&A,OfficeSuite Online,OfficeSuite Online 2026-08,7414.76
+2026-08-28,2026-08,6300,Software subscriptions,opex,G&A,Ledgerly Accounting,Ledgerly Accounting 2026-08,4448.85
+2026-08-28,2026-08,6300,Software subscriptions,opex,G&A,DesignHub,DesignHub 2026-08,4448.85
+2026-08-28,2026-08,6400,Paid search,opex,Marketing,SearchAds Platform,SearchAds Platform 2026-08,46410.23
+2026-08-28,2026-08,6410,Events and sponsorships,opex,Marketing,Trade show deposits,Trade show deposits 2026-08,8875.77
+2026-08-28,2026-08,6410,Events and sponsorships,opex,Marketing,Event travel,Event travel 2026-08,3803.9
+2026-08-28,2026-08,6420,Content marketing,opex,Marketing,Wordsmith Agency,Wordsmith Agency 2026-08,9973.23
+2026-08-28,2026-08,6420,Content marketing,opex,Marketing,Stock media,Stock media 2026-08,4274.24
+2026-08-28,2026-08,6500,Rent and facilities,opex,G&A,Harborview Properties,Harborview Properties 2026-08,30770.0
+2026-08-28,2026-08,6500,Rent and facilities,opex,G&A,Utilities,Utilities 2026-08,5430.0
+2026-08-28,2026-08,6600,Travel,opex,Sales,Corporate card - travel,Corporate card - travel 2026-08,18476.24
+2026-08-28,2026-08,6700,Professional fees,opex,G&A,Ashford & Lane LLP,Ashford & Lane LLP 2026-08,5666.97
+2026-08-28,2026-08,6700,Professional fees,opex,G&A,Brightline Audit,Brightline Audit 2026-08,4636.61
+2026-09-28,2026-09,4000,Subscription revenue,revenue,,Subscription billing run,Monthly billing 2026-09,685041.45
+2026-09-28,2026-09,4100,Professional services revenue,revenue,,Implementation projects,Services billed 2026-09,73595.24
+2026-09-28,2026-09,5000,Hosting and infrastructure,cogs,Engineering,Skyhost Cloud,Skyhost Cloud 2026-09,63557.42
+2026-09-28,2026-09,5000,Hosting and infrastructure,cogs,Engineering,EdgeCDN Networks,EdgeCDN Networks 2026-09,13951.63
+2026-09-28,2026-09,5100,Services delivery,cogs,Services,Services team payroll,Services team payroll 2026-09,38219.46
+2026-09-28,2026-09,5100,Services delivery,cogs,Services,Delivery partners,Delivery partners 2026-09,16379.77
+2026-09-28,2026-09,5200,Customer support,cogs,Support,Support team payroll,Support team payroll 2026-09,34488.86
+2026-09-28,2026-09,5200,Customer support,cogs,Support,HelpDesk Pro,HelpDesk Pro 2026-09,6086.27
+2026-09-28,2026-09,6000,Salaries,opex,Sales,Payroll,Sales payroll 2026-09,78433.66
+2026-09-28,2026-09,6050,Payroll taxes and benefits,opex,Sales,Payroll,Sales taxes and benefits 2026-09,17255.41
+2026-09-28,2026-09,6000,Salaries,opex,Marketing,Payroll,Marketing payroll 2026-09,30547.97
+2026-09-28,2026-09,6050,Payroll taxes and benefits,opex,Marketing,Payroll,Marketing taxes and benefits 2026-09,6720.55
+2026-09-28,2026-09,6000,Salaries,opex,Engineering,Payroll,Engineering payroll 2026-09,118037.41
+2026-09-28,2026-09,6050,Payroll taxes and benefits,opex,Engineering,Payroll,Engineering taxes and benefits 2026-09,25968.23
+2026-09-28,2026-09,6000,Salaries,opex,G&A,Payroll,G&A payroll 2026-09,36994.52
+2026-09-28,2026-09,6050,Payroll taxes and benefits,opex,G&A,Payroll,G&A taxes and benefits 2026-09,8138.79
+2026-09-28,2026-09,6200,Contractors,opex,Engineering,Kestrel Dev Partners,Kestrel Dev Partners 2026-09,16416.02
+2026-09-28,2026-09,6200,Contractors,opex,Engineering,Freelance engineers,Freelance engineers 2026-09,10944.02
+2026-09-28,2026-09,6300,Software subscriptions,opex,G&A,CloudCRM Inc.,CloudCRM Inc. 2026-09,13185.3
+2026-09-28,2026-09,6300,Software subscriptions,opex,G&A,OfficeSuite Online,OfficeSuite Online 2026-09,7325.17
+2026-09-28,2026-09,6300,Software subscriptions,opex,G&A,Ledgerly Accounting,Ledgerly Accounting 2026-09,4395.1
+2026-09-28,2026-09,6300,Software subscriptions,opex,G&A,DesignHub,DesignHub 2026-09,4395.1
+2026-09-28,2026-09,6400,Paid search,opex,Marketing,SearchAds Platform,SearchAds Platform 2026-09,46913.13
+2026-09-28,2026-09,6410,Events and sponsorships,opex,Marketing,Trade show deposits,Trade show deposits 2026-09,6003.38
+2026-09-28,2026-09,6410,Events and sponsorships,opex,Marketing,Event travel,Event travel 2026-09,2572.88
+2026-09-28,2026-09,6420,Content marketing,opex,Marketing,Wordsmith Agency,Wordsmith Agency 2026-09,8972.63
+2026-09-28,2026-09,6420,Content marketing,opex,Marketing,Stock media,Stock media 2026-09,3845.41
+2026-09-28,2026-09,6500,Rent and facilities,opex,G&A,Harborview Properties,Harborview Properties 2026-09,30770.0
+2026-09-28,2026-09,6500,Rent and facilities,opex,G&A,Utilities,Utilities 2026-09,5430.0
+2026-09-28,2026-09,6600,Travel,opex,Sales,Corporate card - travel,Corporate card - travel 2026-09,15962.07
+2026-09-28,2026-09,6700,Professional fees,opex,G&A,Ashford & Lane LLP,Ashford & Lane LLP 2026-09,4869.81
+2026-09-28,2026-09,6700,Professional fees,opex,G&A,Brightline Audit,Brightline Audit 2026-09,3984.39
+2026-10-28,2026-10,4000,Subscription revenue,revenue,,Subscription billing run,Monthly billing 2026-10,694565.83
+2026-10-28,2026-10,4100,Professional services revenue,revenue,,Implementation projects,Services billed 2026-10,116000.0
+2026-10-28,2026-10,5000,Hosting and infrastructure,cogs,Engineering,Skyhost Cloud,Skyhost Cloud 2026-10,66182.69
+2026-10-28,2026-10,5000,Hosting and infrastructure,cogs,Engineering,EdgeCDN Networks,EdgeCDN Networks 2026-10,14527.91
+2026-10-28,2026-10,5100,Services delivery,cogs,Services,Services team payroll,Services team payroll 2026-10,63583.29
+2026-10-28,2026-10,5100,Services delivery,cogs,Services,Delivery partners,Delivery partners 2026-10,27249.98
+2026-10-28,2026-10,5200,Customer support,cogs,Support,Support team payroll,Support team payroll 2026-10,36396.58
+2026-10-28,2026-10,5200,Customer support,cogs,Support,HelpDesk Pro,HelpDesk Pro 2026-10,6422.93
+2026-10-28,2026-10,6000,Salaries,opex,Sales,Payroll,Sales payroll 2026-10,79218.0
+2026-10-28,2026-10,6050,Payroll taxes and benefits,opex,Sales,Payroll,Sales taxes and benefits 2026-10,17427.96
+2026-10-28,2026-10,6000,Salaries,opex,Marketing,Payroll,Marketing payroll 2026-10,30693.29
+2026-10-28,2026-10,6050,Payroll taxes and benefits,opex,Marketing,Payroll,Marketing taxes and benefits 2026-10,6752.52
+2026-10-28,2026-10,6000,Salaries,opex,Engineering,Payroll,Engineering payroll 2026-10,119548.27
+2026-10-28,2026-10,6050,Payroll taxes and benefits,opex,Engineering,Payroll,Engineering taxes and benefits 2026-10,26300.62
+2026-10-28,2026-10,6000,Salaries,opex,G&A,Payroll,G&A payroll 2026-10,38547.77
+2026-10-28,2026-10,6050,Payroll taxes and benefits,opex,G&A,Payroll,G&A taxes and benefits 2026-10,8480.51
+2026-10-28,2026-10,6200,Contractors,opex,Engineering,Brightpath Consulting,Systems migration - ERP cutover (one-off),41000.0
+2026-10-28,2026-10,6200,Contractors,opex,Engineering,Kestrel Dev Partners,Kestrel Dev Partners 2026-10,18349.03
+2026-10-28,2026-10,6200,Contractors,opex,Engineering,Freelance engineers,Freelance engineers 2026-10,12232.69
+2026-10-28,2026-10,6300,Software subscriptions,opex,G&A,CloudCRM Inc.,9 additional Sales seats,5400.0
+2026-10-28,2026-10,6300,Software subscriptions,opex,G&A,CloudCRM Inc.,CloudCRM Inc. 2026-10,13273.59
+2026-10-28,2026-10,6300,Software subscriptions,opex,G&A,OfficeSuite Online,OfficeSuite Online 2026-10,7374.22
+2026-10-28,2026-10,6300,Software subscriptions,opex,G&A,Ledgerly Accounting,Ledgerly Accounting 2026-10,4424.53
+2026-10-28,2026-10,6300,Software subscriptions,opex,G&A,DesignHub,DesignHub 2026-10,4424.53
+2026-10-28,2026-10,6400,Paid search,opex,Marketing,SearchAds Platform,SearchAds Platform 2026-10,47906.84
+2026-10-28,2026-10,6410,Events and sponsorships,opex,Marketing,Trade show deposits,Trade show deposits 2026-10,8473.28
+2026-10-28,2026-10,6410,Events and sponsorships,opex,Marketing,Event travel,Event travel 2026-10,3631.4
+2026-10-28,2026-10,6420,Content marketing,opex,Marketing,Wordsmith Agency,Wordsmith Agency 2026-10,9763.45
+2026-10-28,2026-10,6420,Content marketing,opex,Marketing,Stock media,Stock media 2026-10,4184.33
+2026-10-28,2026-10,6500,Rent and facilities,opex,G&A,Harborview Properties,Harborview Properties 2026-10,30770.0
+2026-10-28,2026-10,6500,Rent and facilities,opex,G&A,Utilities,Utilities 2026-10,5430.0
+2026-10-28,2026-10,6600,Travel,opex,Sales,Corporate card - travel,Corporate card - travel 2026-10,15641.15
+2026-10-28,2026-10,6700,Professional fees,opex,G&A,Ashford & Lane LLP,Ashford & Lane LLP 2026-10,6075.77
+2026-10-28,2026-10,6700,Professional fees,opex,G&A,Brightline Audit,Brightline Audit 2026-10,4971.09

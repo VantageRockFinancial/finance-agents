@@ -1,0 +1,11 @@
+[project]
+name = "vantage-rock-finance-agents"
+version = "0.1.0"
+description = "Free, open-source FP&A agents: Claude skills backed by deterministic Python."
+readme = "README.md"
+license = "Apache-2.0"
+requires-python = ">=3.10"
+dependencies = ["pandas>=2.0", "openpyxl>=3.1"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

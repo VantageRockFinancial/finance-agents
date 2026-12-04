@@ -1,0 +1,463 @@
+period,account,account_name,category,department,amount
+2025-01,4000,Subscription revenue,revenue,,520500.39
+2025-01,4100,Professional services revenue,revenue,,69125.19
+2025-01,5000,Hosting and infrastructure,cogs,Engineering,60945.1
+2025-01,5100,Services delivery,cogs,Services,57696.2
+2025-01,5200,Customer support,cogs,Support,31981.12
+2025-01,6000,Salaries,opex,Engineering,100160.92
+2025-01,6000,Salaries,opex,G&A,31870.8
+2025-01,6000,Salaries,opex,Marketing,25983.33
+2025-01,6000,Salaries,opex,Sales,55396.04
+2025-01,6050,Payroll taxes and benefits,opex,Engineering,22035.4
+2025-01,6050,Payroll taxes and benefits,opex,G&A,7011.58
+2025-01,6050,Payroll taxes and benefits,opex,Marketing,5716.33
+2025-01,6050,Payroll taxes and benefits,opex,Sales,12187.13
+2025-01,6200,Contractors,opex,Engineering,23749.47
+2025-01,6300,Software subscriptions,opex,G&A,29359.2
+2025-01,6400,Paid search,opex,Marketing,37646.93
+2025-01,6410,Events and sponsorships,opex,Marketing,10732.96
+2025-01,6420,Content marketing,opex,Marketing,13500.77
+2025-01,6500,Rent and facilities,opex,G&A,34500.0
+2025-01,6600,Travel,opex,Sales,16846.46
+2025-01,6700,Professional fees,opex,G&A,11919.03
+2025-02,4000,Subscription revenue,revenue,,529940.76
+2025-02,4100,Professional services revenue,revenue,,73855.7
+2025-02,5000,Hosting and infrastructure,cogs,Engineering,59722.49
+2025-02,5100,Services delivery,cogs,Services,58529.28
+2025-02,5200,Customer support,cogs,Support,32908.06
+2025-02,6000,Salaries,opex,Engineering,103000.96
+2025-02,6000,Salaries,opex,G&A,33081.58
+2025-02,6000,Salaries,opex,Marketing,26363.66
+2025-02,6000,Salaries,opex,Sales,54982.17
+2025-02,6050,Payroll taxes and benefits,opex,Engineering,22660.21
+2025-02,6050,Payroll taxes and benefits,opex,G&A,7277.95
+2025-02,6050,Payroll taxes and benefits,opex,Marketing,5800.01
+2025-02,6050,Payroll taxes and benefits,opex,Sales,12096.08
+2025-02,6200,Contractors,opex,Engineering,27107.35
+2025-02,6300,Software subscriptions,opex,G&A,29304.17
+2025-02,6400,Paid search,opex,Marketing,37700.38
+2025-02,6410,Events and sponsorships,opex,Marketing,8215.83
+2025-02,6420,Content marketing,opex,Marketing,14901.65
+2025-02,6500,Rent and facilities,opex,G&A,34500.0
+2025-02,6600,Travel,opex,Sales,14514.15
+2025-02,6700,Professional fees,opex,G&A,8997.34
+2025-03,4000,Subscription revenue,revenue,,537957.9
+2025-03,4100,Professional services revenue,revenue,,75223.3
+2025-03,5000,Hosting and infrastructure,cogs,Engineering,59299.9
+2025-03,5100,Services delivery,cogs,Services,56756.1
+2025-03,5200,Customer support,cogs,Support,35426.02
+2025-03,6000,Salaries,opex,Engineering,102913.98
+2025-03,6000,Salaries,opex,G&A,33010.68
+2025-03,6000,Salaries,opex,Marketing,26377.25
+2025-03,6000,Salaries,opex,Sales,56509.4
+2025-03,6050,Payroll taxes and benefits,opex,Engineering,22641.08
+2025-03,6050,Payroll taxes and benefits,opex,G&A,7262.35
+2025-03,6050,Payroll taxes and benefits,opex,Marketing,5802.99
+2025-03,6050,Payroll taxes and benefits,opex,Sales,12432.07
+2025-03,6200,Contractors,opex,Engineering,24110.09
+2025-03,6300,Software subscriptions,opex,G&A,29610.08
+2025-03,6400,Paid search,opex,Marketing,37734.14
+2025-03,6410,Events and sponsorships,opex,Marketing,51695.01
+2025-03,6420,Content marketing,opex,Marketing,14411.61
+2025-03,6500,Rent and facilities,opex,G&A,34500.0
+2025-03,6600,Travel,opex,Sales,13962.5
+2025-03,6700,Professional fees,opex,G&A,40634.83
+2025-04,4000,Subscription revenue,revenue,,543493.94
+2025-04,4100,Professional services revenue,revenue,,73024.64
+2025-04,5000,Hosting and infrastructure,cogs,Engineering,58772.97
+2025-04,5100,Services delivery,cogs,Services,60860.85
+2025-04,5200,Customer support,cogs,Support,35073.13
+2025-04,6000,Salaries,opex,Engineering,101597.9
+2025-04,6000,Salaries,opex,G&A,32811.77
+2025-04,6000,Salaries,opex,Marketing,26758.79
+2025-04,6000,Salaries,opex,Sales,56310.08
+2025-04,6050,Payroll taxes and benefits,opex,Engineering,22351.54
+2025-04,6050,Payroll taxes and benefits,opex,G&A,7218.59
+2025-04,6050,Payroll taxes and benefits,opex,Marketing,5886.93
+2025-04,6050,Payroll taxes and benefits,opex,Sales,12388.22
+2025-04,6200,Contractors,opex,Engineering,23947.82
+2025-04,6300,Software subscriptions,opex,G&A,29174.66
+2025-04,6400,Paid search,opex,Marketing,40632.72
+2025-04,6410,Events and sponsorships,opex,Marketing,12019.97
+2025-04,6420,Content marketing,opex,Marketing,13522.94
+2025-04,6500,Rent and facilities,opex,G&A,34500.0
+2025-04,6600,Travel,opex,Sales,19252.95
+2025-04,6700,Professional fees,opex,G&A,12204.74
+2025-05,4000,Subscription revenue,revenue,,548486.13
+2025-05,4100,Professional services revenue,revenue,,68466.42
+2025-05,5000,Hosting and infrastructure,cogs,Engineering,64900.0
+2025-05,5100,Services delivery,cogs,Services,53335.77
+2025-05,5200,Customer support,cogs,Support,35018.55
+2025-05,6000,Salaries,opex,Engineering,103332.47
+2025-05,6000,Salaries,opex,G&A,32722.87
+2025-05,6000,Salaries,opex,Marketing,27249.06
+2025-05,6000,Salaries,opex,Sales,56218.21
+2025-05,6050,Payroll taxes and benefits,opex,Engineering,22733.14
+2025-05,6050,Payroll taxes and benefits,opex,G&A,7199.03
+2025-05,6050,Payroll taxes and benefits,opex,Marketing,5994.79
+2025-05,6050,Payroll taxes and benefits,opex,Sales,12368.01
+2025-05,6200,Contractors,opex,Engineering,26974.73
+2025-05,6300,Software subscriptions,opex,G&A,29491.3
+2025-05,6400,Paid search,opex,Marketing,37809.53
+2025-05,6410,Events and sponsorships,opex,Marketing,8716.68
+2025-05,6420,Content marketing,opex,Marketing,14594.45
+2025-05,6500,Rent and facilities,opex,G&A,34500.0
+2025-05,6600,Travel,opex,Sales,12039.3
+2025-05,6700,Professional fees,opex,G&A,11279.74
+2025-06,4000,Subscription revenue,revenue,,565331.88
+2025-06,4100,Professional services revenue,revenue,,82398.22
+2025-06,5000,Hosting and infrastructure,cogs,Engineering,69398.08
+2025-06,5100,Services delivery,cogs,Services,57331.85
+2025-06,5200,Customer support,cogs,Support,33731.8
+2025-06,6000,Salaries,opex,Engineering,103168.58
+2025-06,6000,Salaries,opex,G&A,33775.22
+2025-06,6000,Salaries,opex,Marketing,26873.94
+2025-06,6000,Salaries,opex,Sales,57438.44
+2025-06,6050,Payroll taxes and benefits,opex,Engineering,22697.09
+2025-06,6050,Payroll taxes and benefits,opex,G&A,7430.55
+2025-06,6050,Payroll taxes and benefits,opex,Marketing,5912.27
+2025-06,6050,Payroll taxes and benefits,opex,Sales,12636.46
+2025-06,6200,Contractors,opex,Engineering,24083.27
+2025-06,6300,Software subscriptions,opex,G&A,29835.26
+2025-06,6400,Paid search,opex,Marketing,41647.61
+2025-06,6410,Events and sponsorships,opex,Marketing,11033.34
+2025-06,6420,Content marketing,opex,Marketing,14528.8
+2025-06,6500,Rent and facilities,opex,G&A,34500.0
+2025-06,6600,Travel,opex,Sales,17603.46
+2025-06,6700,Professional fees,opex,G&A,10111.97
+2025-07,4000,Subscription revenue,revenue,,567514.52
+2025-07,4100,Professional services revenue,revenue,,78954.51
+2025-07,5000,Hosting and infrastructure,cogs,Engineering,62340.67
+2025-07,5100,Services delivery,cogs,Services,60736.19
+2025-07,5200,Customer support,cogs,Support,35323.86
+2025-07,6000,Salaries,opex,Engineering,104357.14
+2025-07,6000,Salaries,opex,G&A,33780.66
+2025-07,6000,Salaries,opex,Marketing,27343.08
+2025-07,6000,Salaries,opex,Sales,57714.17
+2025-07,6050,Payroll taxes and benefits,opex,Engineering,22958.57
+2025-07,6050,Payroll taxes and benefits,opex,G&A,7431.75
+2025-07,6050,Payroll taxes and benefits,opex,Marketing,6015.48
+2025-07,6050,Payroll taxes and benefits,opex,Sales,12697.12
+2025-07,6200,Contractors,opex,Engineering,23087.79
+2025-07,6300,Software subscriptions,opex,G&A,29754.87
+2025-07,6400,Paid search,opex,Marketing,40438.04
+2025-07,6410,Events and sponsorships,opex,Marketing,7214.76
+2025-07,6420,Content marketing,opex,Marketing,12914.2
+2025-07,6500,Rent and facilities,opex,G&A,34500.0
+2025-07,6600,Travel,opex,Sales,15279.19
+2025-07,6700,Professional fees,opex,G&A,9931.65
+2025-08,4000,Subscription revenue,revenue,,574700.72
+2025-08,4100,Professional services revenue,revenue,,74588.69
+2025-08,5000,Hosting and infrastructure,cogs,Engineering,63895.06
+2025-08,5100,Services delivery,cogs,Services,58206.08
+2025-08,5200,Customer support,cogs,Support,37299.35
+2025-08,6000,Salaries,opex,Engineering,106239.74
+2025-08,6000,Salaries,opex,G&A,34694.29
+2025-08,6000,Salaries,opex,Marketing,27676.43
+2025-08,6000,Salaries,opex,Sales,59364.1
+2025-08,6050,Payroll taxes and benefits,opex,Engineering,23372.74
+2025-08,6050,Payroll taxes and benefits,opex,G&A,7632.74
+2025-08,6050,Payroll taxes and benefits,opex,Marketing,6088.81
+2025-08,6050,Payroll taxes and benefits,opex,Sales,13060.1
+2025-08,6200,Contractors,opex,Engineering,25254.04
+2025-08,6300,Software subscriptions,opex,G&A,29169.49
+2025-08,6400,Paid search,opex,Marketing,40617.89
+2025-08,6410,Events and sponsorships,opex,Marketing,8665.13
+2025-08,6420,Content marketing,opex,Marketing,14655.15
+2025-08,6500,Rent and facilities,opex,G&A,34500.0
+2025-08,6600,Travel,opex,Sales,16512.29
+2025-08,6700,Professional fees,opex,G&A,9278.71
+2025-09,4000,Subscription revenue,revenue,,588583.62
+2025-09,4100,Professional services revenue,revenue,,81810.46
+2025-09,5000,Hosting and infrastructure,cogs,Engineering,67289.48
+2025-09,5100,Services delivery,cogs,Services,50091.57
+2025-09,5200,Customer support,cogs,Support,36259.51
+2025-09,6000,Salaries,opex,Engineering,107317.19
+2025-09,6000,Salaries,opex,G&A,33990.56
+2025-09,6000,Salaries,opex,Marketing,27756.29
+2025-09,6000,Salaries,opex,Sales,57396.49
+2025-09,6050,Payroll taxes and benefits,opex,Engineering,23609.78
+2025-09,6050,Payroll taxes and benefits,opex,G&A,7477.92
+2025-09,6050,Payroll taxes and benefits,opex,Marketing,6106.38
+2025-09,6050,Payroll taxes and benefits,opex,Sales,12627.23
+2025-09,6200,Contractors,opex,Engineering,23735.43
+2025-09,6300,Software subscriptions,opex,G&A,29427.79
+2025-09,6400,Paid search,opex,Marketing,39455.84
+2025-09,6410,Events and sponsorships,opex,Marketing,57988.68
+2025-09,6420,Content marketing,opex,Marketing,14178.44
+2025-09,6500,Rent and facilities,opex,G&A,34500.0
+2025-09,6600,Travel,opex,Sales,18438.19
+2025-09,6700,Professional fees,opex,G&A,10560.31
+2025-10,4000,Subscription revenue,revenue,,590390.03
+2025-10,4100,Professional services revenue,revenue,,79325.67
+2025-10,5000,Hosting and infrastructure,cogs,Engineering,69087.79
+2025-10,5100,Services delivery,cogs,Services,58395.51
+2025-10,5200,Customer support,cogs,Support,36995.67
+2025-10,6000,Salaries,opex,Engineering,108599.58
+2025-10,6000,Salaries,opex,G&A,34401.25
+2025-10,6000,Salaries,opex,Marketing,27945.43
+2025-10,6000,Salaries,opex,Sales,59564.33
+2025-10,6050,Payroll taxes and benefits,opex,Engineering,23891.91
+2025-10,6050,Payroll taxes and benefits,opex,G&A,7568.27
+2025-10,6050,Payroll taxes and benefits,opex,Marketing,6147.99
+2025-10,6050,Payroll taxes and benefits,opex,Sales,13104.15
+2025-10,6200,Contractors,opex,Engineering,23784.43
+2025-10,6300,Software subscriptions,opex,G&A,29307.29
+2025-10,6400,Paid search,opex,Marketing,41103.64
+2025-10,6410,Events and sponsorships,opex,Marketing,6491.77
+2025-10,6420,Content marketing,opex,Marketing,14139.55
+2025-10,6500,Rent and facilities,opex,G&A,34500.0
+2025-10,6600,Travel,opex,Sales,16672.62
+2025-10,6700,Professional fees,opex,G&A,9866.61
+2025-11,4000,Subscription revenue,revenue,,600175.7
+2025-11,4100,Professional services revenue,revenue,,79356.96
+2025-11,5000,Hosting and infrastructure,cogs,Engineering,68366.95
+2025-11,5100,Services delivery,cogs,Services,56553.25
+2025-11,5200,Customer support,cogs,Support,36606.38
+2025-11,6000,Salaries,opex,Engineering,106941.69
+2025-11,6000,Salaries,opex,G&A,34883.76
+2025-11,6000,Salaries,opex,Marketing,28263.36
+2025-11,6000,Salaries,opex,Sales,59253.7
+2025-11,6050,Payroll taxes and benefits,opex,Engineering,23527.17
+2025-11,6050,Payroll taxes and benefits,opex,G&A,7674.43
+2025-11,6050,Payroll taxes and benefits,opex,Marketing,6217.94
+2025-11,6050,Payroll taxes and benefits,opex,Sales,13035.81
+2025-11,6200,Contractors,opex,Engineering,22740.18
+2025-11,6300,Software subscriptions,opex,G&A,29382.93
+2025-11,6400,Paid search,opex,Marketing,42722.28
+2025-11,6410,Events and sponsorships,opex,Marketing,8114.82
+2025-11,6420,Content marketing,opex,Marketing,14582.59
+2025-11,6500,Rent and facilities,opex,G&A,34500.0
+2025-11,6600,Travel,opex,Sales,18519.62
+2025-11,6700,Professional fees,opex,G&A,11944.05
+2025-12,4000,Subscription revenue,revenue,,611080.45
+2025-12,4100,Professional services revenue,revenue,,82231.26
+2025-12,5000,Hosting and infrastructure,cogs,Engineering,67744.12
+2025-12,5100,Services delivery,cogs,Services,60614.53
+2025-12,5200,Customer support,cogs,Support,40051.49
+2025-12,6000,Salaries,opex,Engineering,108506.09
+2025-12,6000,Salaries,opex,G&A,34433.4
+2025-12,6000,Salaries,opex,Marketing,28674.4
+2025-12,6000,Salaries,opex,Sales,59599.29
+2025-12,6050,Payroll taxes and benefits,opex,Engineering,23871.34
+2025-12,6050,Payroll taxes and benefits,opex,G&A,7575.35
+2025-12,6050,Payroll taxes and benefits,opex,Marketing,6308.37
+2025-12,6050,Payroll taxes and benefits,opex,Sales,13111.84
+2025-12,6200,Contractors,opex,Engineering,22390.59
+2025-12,6300,Software subscriptions,opex,G&A,29458.03
+2025-12,6400,Paid search,opex,Marketing,43934.11
+2025-12,6410,Events and sponsorships,opex,Marketing,8393.3
+2025-12,6420,Content marketing,opex,Marketing,14299.88
+2025-12,6500,Rent and facilities,opex,G&A,34500.0
+2025-12,6600,Travel,opex,Sales,14503.79
+2025-12,6700,Professional fees,opex,G&A,10477.11
+2026-01,4000,Subscription revenue,revenue,,618765.17
+2026-01,4100,Professional services revenue,revenue,,75197.5
+2026-01,5000,Hosting and infrastructure,cogs,Engineering,72267.85
+2026-01,5100,Services delivery,cogs,Services,63912.76
+2026-01,5200,Customer support,cogs,Support,36424.21
+2026-01,6000,Salaries,opex,Engineering,110253.72
+2026-01,6000,Salaries,opex,G&A,34672.06
+2026-01,6000,Salaries,opex,Marketing,28527.32
+2026-01,6000,Salaries,opex,Sales,60886.7
+2026-01,6050,Payroll taxes and benefits,opex,Engineering,24255.82
+2026-01,6050,Payroll taxes and benefits,opex,G&A,7627.85
+2026-01,6050,Payroll taxes and benefits,opex,Marketing,6276.01
+2026-01,6050,Payroll taxes and benefits,opex,Sales,13395.07
+2026-01,6200,Contractors,opex,Engineering,24223.73
+2026-01,6300,Software subscriptions,opex,G&A,29987.12
+2026-01,6400,Paid search,opex,Marketing,43628.67
+2026-01,6410,Events and sponsorships,opex,Marketing,6903.03
+2026-01,6420,Content marketing,opex,Marketing,13623.45
+2026-01,6500,Rent and facilities,opex,G&A,36200.0
+2026-01,6600,Travel,opex,Sales,15809.3
+2026-01,6700,Professional fees,opex,G&A,10003.71
+2026-02,4000,Subscription revenue,revenue,,628726.8
+2026-02,4100,Professional services revenue,revenue,,80494.22
+2026-02,5000,Hosting and infrastructure,cogs,Engineering,70616.53
+2026-02,5100,Services delivery,cogs,Services,66356.25
+2026-02,5200,Customer support,cogs,Support,39464.96
+2026-02,6000,Salaries,opex,Engineering,112545.51
+2026-02,6000,Salaries,opex,G&A,35172.07
+2026-02,6000,Salaries,opex,Marketing,29044.84
+2026-02,6000,Salaries,opex,Sales,61060.67
+2026-02,6050,Payroll taxes and benefits,opex,Engineering,24760.01
+2026-02,6050,Payroll taxes and benefits,opex,G&A,7737.86
+2026-02,6050,Payroll taxes and benefits,opex,Marketing,6389.86
+2026-02,6050,Payroll taxes and benefits,opex,Sales,13433.35
+2026-02,6200,Contractors,opex,Engineering,26274.35
+2026-02,6300,Software subscriptions,opex,G&A,29538.14
+2026-02,6400,Paid search,opex,Marketing,41767.75
+2026-02,6410,Events and sponsorships,opex,Marketing,14169.07
+2026-02,6420,Content marketing,opex,Marketing,14507.28
+2026-02,6500,Rent and facilities,opex,G&A,36200.0
+2026-02,6600,Travel,opex,Sales,16848.42
+2026-02,6700,Professional fees,opex,G&A,9481.68
+2026-03,4000,Subscription revenue,revenue,,636389.19
+2026-03,4100,Professional services revenue,revenue,,77155.29
+2026-03,5000,Hosting and infrastructure,cogs,Engineering,70989.06
+2026-03,5100,Services delivery,cogs,Services,61477.37
+2026-03,5200,Customer support,cogs,Support,38661.25
+2026-03,6000,Salaries,opex,Engineering,110699.78
+2026-03,6000,Salaries,opex,G&A,35714.88
+2026-03,6000,Salaries,opex,Marketing,29628.96
+2026-03,6000,Salaries,opex,Sales,61393.19
+2026-03,6050,Payroll taxes and benefits,opex,Engineering,24353.95
+2026-03,6050,Payroll taxes and benefits,opex,G&A,7857.27
+2026-03,6050,Payroll taxes and benefits,opex,Marketing,6518.37
+2026-03,6050,Payroll taxes and benefits,opex,Sales,13506.5
+2026-03,6200,Contractors,opex,Engineering,24370.11
+2026-03,6300,Software subscriptions,opex,G&A,29093.8
+2026-03,6400,Paid search,opex,Marketing,45545.35
+2026-03,6410,Events and sponsorships,opex,Marketing,39403.09
+2026-03,6420,Content marketing,opex,Marketing,14879.38
+2026-03,6500,Rent and facilities,opex,G&A,36200.0
+2026-03,6600,Travel,opex,Sales,14604.38
+2026-03,6700,Professional fees,opex,G&A,39117.76
+2026-04,4000,Subscription revenue,revenue,,645771.83
+2026-04,4100,Professional services revenue,revenue,,79470.45
+2026-04,5000,Hosting and infrastructure,cogs,Engineering,71652.02
+2026-04,5100,Services delivery,cogs,Services,60406.33
+2026-04,5200,Customer support,cogs,Support,39119.13
+2026-04,6000,Salaries,opex,Engineering,113180.89
+2026-04,6000,Salaries,opex,G&A,35730.55
+2026-04,6000,Salaries,opex,Marketing,28921.68
+2026-04,6000,Salaries,opex,Sales,62292.78
+2026-04,6050,Payroll taxes and benefits,opex,Engineering,24899.8
+2026-04,6050,Payroll taxes and benefits,opex,G&A,7860.72
+2026-04,6050,Payroll taxes and benefits,opex,Marketing,6362.77
+2026-04,6050,Payroll taxes and benefits,opex,Sales,13704.41
+2026-04,6200,Contractors,opex,Engineering,31237.15
+2026-04,6300,Software subscriptions,opex,G&A,30107.14
+2026-04,6400,Paid search,opex,Marketing,42182.72
+2026-04,6410,Events and sponsorships,opex,Marketing,6427.61
+2026-04,6420,Content marketing,opex,Marketing,14885.79
+2026-04,6500,Rent and facilities,opex,G&A,36200.0
+2026-04,6600,Travel,opex,Sales,18337.15
+2026-04,6700,Professional fees,opex,G&A,13898.04
+2026-05,4000,Subscription revenue,revenue,,654775.78
+2026-05,4100,Professional services revenue,revenue,,80857.24
+2026-05,5000,Hosting and infrastructure,cogs,Engineering,72806.54
+2026-05,5100,Services delivery,cogs,Services,62885.19
+2026-05,5200,Customer support,cogs,Support,41718.09
+2026-05,6000,Salaries,opex,Engineering,112061.51
+2026-05,6000,Salaries,opex,G&A,37020.23
+2026-05,6000,Salaries,opex,Marketing,29693.14
+2026-05,6000,Salaries,opex,Sales,63497.86
+2026-05,6050,Payroll taxes and benefits,opex,Engineering,24653.53
+2026-05,6050,Payroll taxes and benefits,opex,G&A,8144.45
+2026-05,6050,Payroll taxes and benefits,opex,Marketing,6532.49
+2026-05,6050,Payroll taxes and benefits,opex,Sales,13969.53
+2026-05,6200,Contractors,opex,Engineering,32693.0
+2026-05,6300,Software subscriptions,opex,G&A,28960.82
+2026-05,6400,Paid search,opex,Marketing,42618.31
+2026-05,6410,Events and sponsorships,opex,Marketing,7877.88
+2026-05,6420,Content marketing,opex,Marketing,13950.39
+2026-05,6500,Rent and facilities,opex,G&A,36200.0
+2026-05,6600,Travel,opex,Sales,13825.07
+2026-05,6700,Professional fees,opex,G&A,11462.05
+2026-06,4000,Subscription revenue,revenue,,664801.59
+2026-06,4100,Professional services revenue,revenue,,81941.95
+2026-06,5000,Hosting and infrastructure,cogs,Engineering,73251.43
+2026-06,5100,Services delivery,cogs,Services,52538.44
+2026-06,5200,Customer support,cogs,Support,40842.77
+2026-06,6000,Salaries,opex,Engineering,113191.96
+2026-06,6000,Salaries,opex,G&A,37729.22
+2026-06,6000,Salaries,opex,Marketing,29926.43
+2026-06,6000,Salaries,opex,Sales,62585.41
+2026-06,6050,Payroll taxes and benefits,opex,Engineering,24902.23
+2026-06,6050,Payroll taxes and benefits,opex,G&A,8300.43
+2026-06,6050,Payroll taxes and benefits,opex,Marketing,6583.81
+2026-06,6050,Payroll taxes and benefits,opex,Sales,13768.79
+2026-06,6200,Contractors,opex,Engineering,26265.74
+2026-06,6300,Software subscriptions,opex,G&A,30258.47
+2026-06,6400,Paid search,opex,Marketing,47308.95
+2026-06,6410,Events and sponsorships,opex,Marketing,12208.61
+2026-06,6420,Content marketing,opex,Marketing,14197.85
+2026-06,6500,Rent and facilities,opex,G&A,36200.0
+2026-06,6600,Travel,opex,Sales,16738.14
+2026-06,6700,Professional fees,opex,G&A,9160.54
+2026-07,4000,Subscription revenue,revenue,,673705.04
+2026-07,4100,Professional services revenue,revenue,,78504.78
+2026-07,5000,Hosting and infrastructure,cogs,Engineering,79363.26
+2026-07,5100,Services delivery,cogs,Services,58246.61
+2026-07,5200,Customer support,cogs,Support,40802.18
+2026-07,6000,Salaries,opex,Engineering,114381.24
+2026-07,6000,Salaries,opex,G&A,37364.81
+2026-07,6000,Salaries,opex,Marketing,30287.17
+2026-07,6000,Salaries,opex,Sales,63557.9
+2026-07,6050,Payroll taxes and benefits,opex,Engineering,25163.87
+2026-07,6050,Payroll taxes and benefits,opex,G&A,8220.26
+2026-07,6050,Payroll taxes and benefits,opex,Marketing,6663.18
+2026-07,6050,Payroll taxes and benefits,opex,Sales,13982.74
+2026-07,6200,Contractors,opex,Engineering,29317.21
+2026-07,6300,Software subscriptions,opex,G&A,29740.2
+2026-07,6400,Paid search,opex,Marketing,44655.78
+2026-07,6410,Events and sponsorships,opex,Marketing,11480.17
+2026-07,6420,Content marketing,opex,Marketing,14505.11
+2026-07,6500,Rent and facilities,opex,G&A,36200.0
+2026-07,6600,Travel,opex,Sales,16998.28
+2026-07,6700,Professional fees,opex,G&A,12652.45
+2026-08,4000,Subscription revenue,revenue,,675573.51
+2026-08,4100,Professional services revenue,revenue,,71785.0
+2026-08,5000,Hosting and infrastructure,cogs,Engineering,75753.73
+2026-08,5100,Services delivery,cogs,Services,66790.77
+2026-08,5200,Customer support,cogs,Support,43349.76
+2026-08,6000,Salaries,opex,Engineering,116885.83
+2026-08,6000,Salaries,opex,G&A,36714.82
+2026-08,6000,Salaries,opex,Marketing,30464.73
+2026-08,6000,Salaries,opex,Sales,63087.0
+2026-08,6050,Payroll taxes and benefits,opex,Engineering,25714.88
+2026-08,6050,Payroll taxes and benefits,opex,G&A,8077.26
+2026-08,6050,Payroll taxes and benefits,opex,Marketing,6702.24
+2026-08,6050,Payroll taxes and benefits,opex,Sales,13879.14
+2026-08,6200,Contractors,opex,Engineering,30039.78
+2026-08,6300,Software subscriptions,opex,G&A,29659.02
+2026-08,6400,Paid search,opex,Marketing,46410.23
+2026-08,6410,Events and sponsorships,opex,Marketing,12679.67
+2026-08,6420,Content marketing,opex,Marketing,14247.47
+2026-08,6500,Rent and facilities,opex,G&A,36200.0
+2026-08,6600,Travel,opex,Sales,18476.24
+2026-08,6700,Professional fees,opex,G&A,10303.58
+2026-09,4000,Subscription revenue,revenue,,685041.45
+2026-09,4100,Professional services revenue,revenue,,73595.24
+2026-09,5000,Hosting and infrastructure,cogs,Engineering,77509.05
+2026-09,5100,Services delivery,cogs,Services,54599.23
+2026-09,5200,Customer support,cogs,Support,40575.13
+2026-09,6000,Salaries,opex,Engineering,118037.41
+2026-09,6000,Salaries,opex,G&A,36994.52
+2026-09,6000,Salaries,opex,Marketing,30547.97
+2026-09,6000,Salaries,opex,Sales,78433.66
+2026-09,6050,Payroll taxes and benefits,opex,Engineering,25968.23
+2026-09,6050,Payroll taxes and benefits,opex,G&A,8138.79
+2026-09,6050,Payroll taxes and benefits,opex,Marketing,6720.55
+2026-09,6050,Payroll taxes and benefits,opex,Sales,17255.41
+2026-09,6200,Contractors,opex,Engineering,27360.04
+2026-09,6300,Software subscriptions,opex,G&A,29300.67
+2026-09,6400,Paid search,opex,Marketing,46913.13
+2026-09,6410,Events and sponsorships,opex,Marketing,8576.26
+2026-09,6420,Content marketing,opex,Marketing,12818.04
+2026-09,6500,Rent and facilities,opex,G&A,36200.0
+2026-09,6600,Travel,opex,Sales,15962.07
+2026-09,6700,Professional fees,opex,G&A,8854.2
+2026-10,4000,Subscription revenue,revenue,,694565.83
+2026-10,4100,Professional services revenue,revenue,,116000.0
+2026-10,5000,Hosting and infrastructure,cogs,Engineering,80710.6
+2026-10,5100,Services delivery,cogs,Services,90833.27
+2026-10,5200,Customer support,cogs,Support,42819.51
+2026-10,6000,Salaries,opex,Engineering,119548.27
+2026-10,6000,Salaries,opex,G&A,38547.77
+2026-10,6000,Salaries,opex,Marketing,30693.29
+2026-10,6000,Salaries,opex,Sales,79218.0
+2026-10,6050,Payroll taxes and benefits,opex,Engineering,26300.62
+2026-10,6050,Payroll taxes and benefits,opex,G&A,8480.51
+2026-10,6050,Payroll taxes and benefits,opex,Marketing,6752.52
+2026-10,6050,Payroll taxes and benefits,opex,Sales,17427.96
+2026-10,6200,Contractors,opex,Engineering,71581.72
+2026-10,6300,Software subscriptions,opex,G&A,34896.87
+2026-10,6400,Paid search,opex,Marketing,47906.84
+2026-10,6410,Events and sponsorships,opex,Marketing,12104.68
+2026-10,6420,Content marketing,opex,Marketing,13947.78
+2026-10,6500,Rent and facilities,opex,G&A,36200.0
+2026-10,6600,Travel,opex,Sales,15641.15
+2026-10,6700,Professional fees,opex,G&A,11046.86

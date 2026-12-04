@@ -1,0 +1,5 @@
+account,account_name,category,current,prior,budget,vs_prior,vs_prior_pct,vs_budget,vs_budget_pct,flag_prior,flag_budget,direction,direction_vs_budget,drivers,reviewer_notes,explanation
+4100,Professional services revenue,revenue,116000.0,73595.24,80000.0,42404.76,57.6189,36000.0,45.0,True,True,fav,fav,Implementation projects +$42K [Services billed 2026-10],"Services revenue moves with implementation start dates, not new bookings. Say which projects started.",
+5100,Services delivery,cogs,90833.27,54599.23,59200.0,36234.04,66.3636,31633.27,53.4346,True,True,unfav,unfav,Services team payroll +$25K; Delivery partners +$11K,,
+6200,Contractors,opex,71581.72,27360.04,22000.0,44221.68,161.6287,49581.72,225.3715,True,True,unfav,unfav,Brightpath Consulting (new) +$41K [Systems migration - ERP cutover (one-off)]; Kestrel Dev Partners +$1.9K; Freelance engineers +$1.3K,,
+6410,Events and sponsorships,opex,12104.68,8576.26,28000.0,3528.42,41.1417,-15895.32,-56.769,False,True,unfav,fav,Trade show deposits +$2.5K; Event travel +$1.1K,,

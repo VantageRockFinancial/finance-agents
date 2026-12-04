@@ -1,0 +1,15 @@
+driver,value,note
+horizon_months,18,Board asked for 18 months
+recurring_revenue_accounts,4000,Subscription revenue
+expansion_rate_monthly,0.012,"Net seat growth, last 6 months"
+churn_rate_monthly,0.008,"Logo + downgrade churn, last 6 months"
+win_rate,0.3,"Trailing 4 quarters, qualified pipeline"
+ramp_months,1,Billing starts the month after signature
+new_mrr_monthly,3000,Self-serve sign-ups
+price_increase_pct,0.04,List price increase on renewal base
+price_increase_period,2027-01,Announced to customers in October
+services_revenue_monthly,82000,Booked implementation backlog
+services_growth_monthly,0.0,
+gross_margin_pct,auto,
+opex_monthly,auto,
+opex_growth_monthly,0.004,Inflation and tools

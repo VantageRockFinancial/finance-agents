@@ -1,0 +1,9 @@
+term,value,note
+opening_cash,2150000.0,Bank balance at 2026-10-31
+debt_balance,3500000.0,Term loan outstanding
+debt_service_monthly,95000.0,Principal and interest
+debt_amortization_monthly,70000.0,Principal part of debt service
+capex_monthly,25000.0,
+working_capital_pct_of_revenue_change,0.25,Receivables tie-up on growth
+max_net_leverage,3.0,Net debt / LTM EBITDA covenant
+min_cash,750000.0,Board-set cash floor

@@ -1,0 +1,14 @@
+account,account_name,current,average,prior_month,change_vs_avg,change_pct,trend_per_month,flagged,run_rate_change,one_off,annualised_run_rate,drivers
+5000,Hosting and infrastructure,80710.6,75056.005,77509.05,5654.595,7.5338,1395.8236,False,0.0,0.0,0.0,
+5100,Services delivery,90833.27,59244.4283,54599.23,31588.8417,53.3195,3177.1868,True,31588.8417,0.0,379066.1,Services team payroll +$22K (run-rate); Delivery partners +$9.5K (run-rate)
+5200,Customer support,42819.51,41067.8433,40575.13,1751.6667,4.2653,404.3646,False,0.0,0.0,0.0,
+6000,Salaries,268007.33,247098.12,264013.56,20909.21,8.4619,4673.0461,False,0.0,0.0,0.0,
+6050,Payroll taxes and benefits,58961.61,54361.585,58082.98,4600.025,8.4619,1028.0696,False,0.0,0.0,0.0,
+6200,Contractors,71581.72,29485.4867,27360.04,42096.2333,142.7693,4076.4939,True,1096.2333,41000.0,13154.8,Brightpath Consulting +$41K (one-off); Kestrel Dev Partners +$658 (run-rate)
+6300,Software subscriptions,34896.87,29671.0533,29300.67,5225.8167,17.6125,516.0514,True,5225.8167,0.0,62709.8,CloudCRM Inc. +$5.3K (run-rate)
+6400,Paid search,47906.84,45014.8533,46913.13,2891.9867,6.4245,887.9743,False,0.0,0.0,0.0,
+6410,Events and sponsorships,12104.68,9875.0333,8576.26,2229.6467,22.5786,674.9654,False,0.0,0.0,0.0,
+6420,Content marketing,13947.78,14100.775,12818.04,-152.995,-1.085,-179.6111,False,0.0,0.0,0.0,
+6500,Rent and facilities,36200.0,36200.0,36200.0,0.0,0.0,-0.0,False,0.0,0.0,0.0,
+6600,Travel,15641.15,16722.825,15962.07,-1081.675,-6.4683,-74.1393,False,0.0,0.0,0.0,
+6700,Professional fees,11046.86,11055.1433,8854.2,-8.2833,-0.0749,-450.9357,False,0.0,0.0,0.0,

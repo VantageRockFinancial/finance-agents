@@ -1,0 +1,10 @@
+req_id,role,department,planned_start,base_salary,status,expected_start
+R-201,Account Executive,Sales,2026-11-01,120000,open,2026-12-15
+R-202,Account Executive,Sales,2026-12-01,120000,open,2027-01-12
+R-203,Sales Development Rep,Sales,2027-01-04,70000,open,
+R-204,Senior Engineer,Engineering,2026-11-15,175000,offer,2026-12-01
+R-205,Engineer,Engineering,2027-01-04,150000,open,2027-02-15
+R-206,Product Designer,Engineering,2027-02-01,135000,open,
+R-207,Demand Gen Manager,Marketing,2027-01-04,125000,open,
+R-208,Senior Accountant,G&A,2026-12-01,105000,open,
+R-209,Customer Success Manager,Sales,2027-03-01,95000,open,

@@ -1,0 +1,6 @@
+period,account,type,note
+2026-09,4100,correction,"Services revenue moves with implementation start dates, not new bookings. Say which projects started."
+2026-09,6000,correction,Do not call Sales payroll growth 'overspend': the two AEs were in the plan from July.
+2026-09,6400,correction,"Paid search is managed to a return target, not a fixed budget. Report the return alongside spend."
+2026-09,5000,correction,"Hosting should be read as a % of subscription revenue (target 11-12%), not in dollars."
+2026-09,6600,explanation,Travel up on two customer onsites for Meridian Freight evaluation.
